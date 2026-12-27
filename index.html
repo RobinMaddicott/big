@@ -22,8 +22,10 @@
   .sticky { position: sticky; top: 0; z-index: 2; margin: 0 -16px; padding: max(10px, env(safe-area-inset-top)) 16px 10px; background: var(--blue); }
   input { width: 100%; min-height: 50px; padding: 0 18px; border: 3px solid var(--yellow); border-radius: 0; background: var(--night); color: #fff; font: inherit; font-size: 1.05rem; }
   input::placeholder { color: var(--pale); opacity: 1; }
-  [role=tablist] { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
-  [role=tab] { min-height: 46px; padding: 4px 2px; border: 0; background: var(--deep); color: #fff; font: inherit; font-size: .93rem; font-weight: 750; cursor: pointer; touch-action: manipulation; }
+  [role=tablist] { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; margin-top: 10px; }
+  /* Seven tabs on a phone: four on the first line and three wider ones below. */
+  [role=tab] { grid-column: span 3; min-height: 46px; padding: 4px 2px; border: 0; background: var(--deep); color: #fff; font: inherit; font-size: .93rem; font-weight: 750; cursor: pointer; touch-action: manipulation; }
+  [role=tab]:nth-child(n+5) { grid-column: span 4; }
   [role=tab][aria-selected=true] { background: var(--yellow); color: var(--night); }
   .searching [role=tab] { background: var(--deep); color: #fff; }
   :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
@@ -33,7 +35,7 @@
   .about .old { color: var(--yellow); font-weight: 650; }
   ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
   /* The strip behind each row is as long as the account is big, compared with number one. */
-  li a { position: relative; display: grid; grid-template-columns: 2.5em minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 62px; padding: 8px 14px 8px 12px; background: var(--deep); color: #fff; text-decoration: none; isolation: isolate; }
+  li a { position: relative; display: grid; grid-template-columns: 2.9em minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 62px; padding: 8px 14px 8px 12px; background: var(--deep); color: #fff; text-decoration: none; isolation: isolate; }
   li a::before { content: ""; position: absolute; inset: 0 auto 0 0; z-index: -1; width: var(--size); background: #2a4bff; }
   @media (hover: hover) { li a:hover .name { text-decoration: underline; text-decoration-thickness: 2px; } }
   .rank { font-size: 1.3rem; color: var(--yellow); font-variant-numeric: tabular-nums; }
@@ -45,7 +47,7 @@
   li.first .name { font-size: 1.5rem; font-weight: 850; } li.first .count { font-size: clamp(1.7rem, 9vw, 3rem); } li.first .where { color: inherit; }
   .empty { padding: 28px 20px; background: var(--deep); } .empty strong { display: block; font-size: 1.2rem; }
   footer { margin-top: 28px; padding-top: 16px; border-top: 3px solid var(--yellow); color: var(--pale); font-size: .93rem; } footer p { margin: 0 0 8px; } footer a { color: #fff; }
-  @media (min-width: 620px) { [role=tablist] { grid-template-columns: repeat(8, 1fr); } li a { min-height: 68px; } }
+  @media (min-width: 620px) { [role=tablist] { grid-template-columns: repeat(7, 1fr); } [role=tab]:nth-child(n) { grid-column: auto; } li a { min-height: 68px; } }
 </style>
 </head>
 <body>
@@ -57,7 +59,7 @@
   </div>
   <main id="panel" role="tabpanel" tabindex="-1"></main>
   <footer>
-    <p>We compare about 100 very big channels on YouTube, about 20 accounts on the other platforms and 10 on Kick, and show the top. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
+    <p>We compare at least 120 very big accounts on each platform, and show the top 100. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
     <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
   </footer>
 </div>
@@ -72,8 +74,7 @@
     { id: 'instagram', name: 'Instagram', unit: 'followers', url: 'https://www.instagram.com/' },
     { id: 'twitch', name: 'Twitch', unit: 'followers', url: 'https://www.twitch.tv/' },
     { id: 'x', name: 'X', unit: 'followers', url: 'https://x.com/' },
-    { id: 'facebook', name: 'Facebook', unit: 'followers', url: 'https://www.facebook.com/' },
-    { id: 'kick', name: 'Kick', unit: 'followers', url: 'https://kick.com/' }
+    { id: 'facebook', name: 'Facebook', unit: 'followers', url: 'https://www.facebook.com/' }
   ];
   var tabs = document.getElementById('tabs'), panel = document.getElementById('panel'), search = document.getElementById('search');
   var data = null, now = P.some(function (p) { return '#' + p.id === location.hash; }) ? location.hash.slice(1) : 'youtube';
@@ -94,7 +95,7 @@
     link.style.setProperty('--size', Math.round(a.count / top * 1000) / 10 + '%');
     var who = el('span', 'who'); who.append(el('span', 'name', a.name));
     // YouTube and Spotify use long codes instead of names, so there we do not show them.
-    var handle = p.id === 'youtube' || p.id === 'spotify' ? '' : p.id === 'facebook' || p.id === 'kick' ? a.id : '@' + a.id;
+    var handle = p.id === 'youtube' || p.id === 'spotify' ? '' : p.id === 'facebook' ? a.id : '@' + a.id;
     who.append(el('span', 'where', showPlatform ? p.name + ', number ' + rank : handle || p.unit));
     var count = el('span', 'count', short(a.count)); count.title = a.count.toLocaleString('en-GB') + ' ' + p.unit;
     link.append(el('span', 'rank', rank), who, count); li.append(link); return li;

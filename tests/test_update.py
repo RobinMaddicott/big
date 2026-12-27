@@ -68,7 +68,7 @@ class Tests(unittest.TestCase):
     def test_all_good(self):
         data, service = run()
         for p in big.ORDER:
-            self.assertEqual(len(data[p]["list"]), min(50 if p == "youtube" else 15, len(PEOPLE[p])), p)
+            self.assertEqual(len(data[p]["list"]), 100, p)
             counts = [a["count"] for a in data[p]["list"]]
             self.assertEqual(counts, sorted(counts, reverse=True))
             self.assertFalse(data[p]["failed"])
