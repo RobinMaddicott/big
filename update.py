@@ -21,12 +21,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TOP = 15
-TOP_YOUTUBE = 50                        # YouTube costs no credits, so its list can be longer
+TOP = 100
 WEEK = timedelta(days=6, hours=12)      # a little under 7 days, so a late start does not skip a day
 TRY_AGAIN = timedelta(days=2, hours=12)  # after a failed weekly update
 YOUTUBE_KEEP = timedelta(days=30)       # YouTube's rules: do not keep its numbers longer than this
-MAX_GONE = 3                            # this many accounts may be deleted before we distrust the list
+MAX_GONE = 5                            # this many accounts may be deleted before we distrust the list
 
 # For each SociaVault platform: address, how to ask, where the number is, where the name is, and
 # which field proves that we got the right account.
@@ -37,9 +36,8 @@ SOCIAVAULT = {
     "twitch": ("twitch/profile", "handle", "{id}", "data.followers", "data.displayName", "data.handle"),
     "x": ("twitter/profile", "handle", "{id}", "data.legacy.followers_count", "data.core.name", "data.core.screen_name"),
     "facebook": ("facebook/profile", "url", "https://www.facebook.com/{id}", "data.followerCount", "data.name", None),
-    "kick": ("kick/channel/follower-count", "url", "https://kick.com/{id}", "data.followers_count", None, None),
 }
-ORDER = ["youtube", "spotify", "tiktok", "instagram", "twitch", "x", "facebook", "kick"]
+ORDER = ["youtube", "spotify", "tiktok", "instagram", "twitch", "x", "facebook"]
 
 
 class Problem(Exception):
@@ -201,7 +199,7 @@ def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sle
                 if odd:
                     raise Problem(f"the number for {', '.join(odd)} looks wrong")
                 found.sort(key=lambda a: (-a["count"], a["name"]))
-                entry.update(list=found[:TOP_YOUTUBE if platform == "youtube" else TOP], updated=entry["tried"], failed=False)
+                entry.update(list=found[:TOP], updated=entry["tried"], failed=False)
                 print(f"{platform}: updated, {len(entry['list'])} accounts")
             except Problem as problem:
                 entry["failed"] = True

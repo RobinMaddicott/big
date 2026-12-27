@@ -1,15 +1,13 @@
 # BIG
 
-A phone-first web app: the 50 biggest channels on YouTube, the 15 biggest accounts on Spotify, TikTok, Instagram, Twitch,
-X and Facebook, and the top 10 on Kick. One tab per platform, a name search, and the date each list was last updated.
+A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Instagram, Twitch, X and Facebook. One tab per platform, a name search, and the date each list was last updated.
 
 ## Rules for this app
 - **Never invent or estimate a number.** A list only changes when the service really answered. When an update fails, the
   last good list and its old date stay.
 - Keys only live in GitHub Actions secrets: `YOUTUBE_API_KEY` and `SOCIAVAULT_API_KEY`. Never in the code, the chat or a log.
 - **Cost:** YouTube every day (official API). The other lists once a week through SociaVault: 1 credit per
-  account, about 134 a week, about 580 a month. Dad chose weekly, and chose a top 50 for
-  YouTube only (27 December 2026). Ask before making it cost more.
+  account, 720 a week, about 3,100 a month. Dad chose weekly. Ask before making it cost more.
 - **Live** at https://robinmaddicott.github.io/big/ since 27 December 2026. The repo is public (free GitHub Pages needs that),
   so never put anything private in it, and keep GitHub's private email address in this repo's git settings.
 - Every account in `accounts.json` must be checked before it is added (see `SOURCES.md`).
