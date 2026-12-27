@@ -20,4 +20,6 @@ SociaVault is not run by the platforms: it reads public profile pages.
 - TikTok, Instagram, Twitch, Facebook, Kick: Wikidata, or the name shown on the platform's own page.
 - X: Wikidata, except `justinbieber`, `ladygaga` and `YouTube`. For those we only know that the account exists, and they come from Wikipedia's list.
 - Left out: `easyliker`, `jadoreshayne`, `edu90`, `elspreen` (Twitch) and `nickiminaj` (Instagram). Their pages do not show an account any more.
+- Samsung on Facebook: Wikipedia says 162 million, but the pages we found show 44.6 million (`SamsungGlobal`) and 4.8 million
+  (`Samsung`), so it is not in our top 15. Netflix, Meta and Coca-Cola matched Facebook's own pages on 27 December 2026.
 - At every update `update.py` also checks that the answer is about the account we asked for (not possible for Facebook and Kick).

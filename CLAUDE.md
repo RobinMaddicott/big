@@ -9,8 +9,8 @@ top 10 on Kick. One tab per platform, a name search, and the date each list was 
 - Keys only live in GitHub Actions secrets: `YOUTUBE_API_KEY` and `SOCIAVAULT_API_KEY`. Never in the code, the chat or a log.
 - **Cost:** YouTube every day (official API). The other lists once a week through SociaVault: 1 credit per
   account, about 134 a week, about 580 a month. Dad chose weekly. Ask before making it cost more.
-- **Not online yet.** Isaac wanted it built on the computer first. Free GitHub Pages needs a public repo. Ask before
-  creating the repo or publishing.
+- **Live** at https://robinmaddicott.github.io/big/ since 27 December 2026. The repo is public (free GitHub Pages needs that),
+  so never put anything private in it, and keep GitHub's private email address in this repo's git settings.
 - Every account in `accounts.json` must be checked before it is added (see `SOURCES.md`).
 - YouTube's rules: numbers older than 30 days are removed, and the page links to the YouTube terms.
 - Bold blue and yellow, big "BIG". No platform logos. No emojis. Names go on the page with `textContent`.
@@ -34,5 +34,5 @@ top 10 on Kick. One tab per platform, a name search, and the date each list was 
 - Desktop copy: none (BIG is a website)
 - Start extras: none
 - Close extras: none
-- GitHub: `RobinMaddicott/big` (public, not created yet; ask first). One branch per task, PR, Isaac tests and merges. Only
+- GitHub: `RobinMaddicott/big` (public). One branch per task, PR, Isaac tests and merges. Only
   the daily robot saves `data.json` and `data.js` straight to `main`.
