@@ -1,7 +1,7 @@
 {
   "name": "BIG",
   "short_name": "BIG",
-  "description": "The 15 biggest accounts on each platform",
+  "description": "The biggest accounts on each platform",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

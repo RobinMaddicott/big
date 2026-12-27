@@ -22,6 +22,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TOP = 15
+TOP_YOUTUBE = 50                        # YouTube costs no credits, so its list can be longer
 WEEK = timedelta(days=6, hours=12)      # a little under 7 days, so a late start does not skip a day
 TRY_AGAIN = timedelta(days=2, hours=12)  # after a failed weekly update
 YOUTUBE_KEEP = timedelta(days=30)       # YouTube's rules: do not keep its numbers longer than this
@@ -77,6 +78,16 @@ def number(value):
 
 
 def youtube(accounts, key, get=fetch, wait=time.sleep):
+    """YouTube answers about 50 channels at a time."""
+    found = []
+    for start in range(0, len(accounts), 50):
+        found += ask_youtube(accounts[start:start + 50], key, get, wait)
+    if len(found) < len(accounts) - MAX_GONE:
+        raise Problem(f"YouTube only knew {len(found)} of {len(accounts)} channels")
+    return found
+
+
+def ask_youtube(accounts, key, get, wait):
     query = urllib.parse.urlencode({"part": "snippet,statistics", "id": ",".join(a["id"] for a in accounts), "maxResults": 50})
     for turn in range(3):
         # The key goes in a header, so it can never end up in a logged address.
@@ -92,8 +103,6 @@ def youtube(accounts, key, get=fetch, wait=time.sleep):
         count = None if stats.get("hiddenSubscriberCount") else number(stats.get("subscriberCount"))
         if count:
             found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count})
-    if len(found) < len(accounts) - MAX_GONE:
-        raise Problem(f"YouTube only knew {len(found)} of {len(accounts)} channels")
     return found
 
 
@@ -192,7 +201,7 @@ def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sle
                 if odd:
                     raise Problem(f"the number for {', '.join(odd)} looks wrong")
                 found.sort(key=lambda a: (-a["count"], a["name"]))
-                entry.update(list=found[:TOP], updated=entry["tried"], failed=False)
+                entry.update(list=found[:TOP_YOUTUBE if platform == "youtube" else TOP], updated=entry["tried"], failed=False)
                 print(f"{platform}: updated, {len(entry['list'])} accounts")
             except Problem as problem:
                 entry["failed"] = True

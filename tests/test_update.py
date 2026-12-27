@@ -11,6 +11,7 @@ import update as big  # noqa: E402
 
 NOW = datetime(2026, 12, 27, 5, 17, tzinfo=timezone.utc)
 PEOPLE = json.loads((ROOT / "accounts.json").read_text(encoding="utf-8"))
+YOUTUBE_CALLS = -(-len(PEOPLE["youtube"]) // 50)
 KEYS = {"youtube": "yt-key", "sociavault": "sv-key"}
 
 
@@ -39,7 +40,8 @@ class Service:
                 return what, None
         if "googleapis" in url:
             assert headers == {"X-Goog-Api-Key": "yt-key"}
-            reply = {"items": [{"id": a["id"], "snippet": {"title": a["name"]}, "statistics": {"subscriberCount": str(1000 + i), "hiddenSubscriberCount": False}} for i, a in enumerate(PEOPLE["youtube"])]}
+            reply = {"items": [{"id": a["id"], "snippet": {"title": a["name"]}, "statistics": {"subscriberCount": str(1000 + i), "hiddenSubscriberCount": False}} for i, a in enumerate(PEOPLE["youtube"]) if a["id"] in url]}
+            assert len(reply["items"]) <= 50
         else:
             assert headers == {"X-API-Key": "sv-key"}
             path, value = url.split("/scrape/")[1].split("?")
@@ -66,18 +68,18 @@ class Tests(unittest.TestCase):
     def test_all_good(self):
         data, service = run()
         for p in big.ORDER:
-            self.assertEqual(len(data[p]["list"]), min(15, len(PEOPLE[p])), p)
+            self.assertEqual(len(data[p]["list"]), min(50 if p == "youtube" else 15, len(PEOPLE[p])), p)
             counts = [a["count"] for a in data[p]["list"]]
             self.assertEqual(counts, sorted(counts, reverse=True))
             self.assertFalse(data[p]["failed"])
             self.assertEqual(data[p]["updated"], NOW.isoformat())
-        self.assertEqual(len(service.calls), 1 + sum(len(PEOPLE[p]) for p in big.SOCIAVAULT))
+        self.assertEqual(len(service.calls), YOUTUBE_CALLS + sum(len(PEOPLE[p]) for p in big.SOCIAVAULT))
 
     def test_weekly_lists_cost_nothing_on_other_days(self):
         data, _ = run()
         for days in range(1, 6):
             _, service = run(data, now=NOW + timedelta(days=days))
-            self.assertEqual(len(service.calls), 1)
+            self.assertEqual(len(service.calls), YOUTUBE_CALLS)
         _, service = run(data, now=NOW + timedelta(days=7) - timedelta(minutes=30))
         self.assertGreater(len(service.calls), 100)
         _, service = run(data, now=NOW + timedelta(days=1), everything=True)
@@ -100,6 +102,11 @@ class Tests(unittest.TestCase):
             self.keeps_old("googleapis", status, "youtube")
         self.keeps_old("handle=mrbeast", 500, "tiktok")
 
+    def test_half_an_answer_from_youtube_is_a_failure(self):
+        last = PEOPLE["youtube"][-1]["id"]  # only in the second question
+        self.keeps_old(last, 500, "youtube")
+        self.keeps_old(last, lambda r: r.update(items=[]), "youtube")
+
     def test_strange_answers(self):
         def set_count(value):
             return lambda r: r["data"].update(followers=value)
@@ -119,7 +126,7 @@ class Tests(unittest.TestCase):
     def test_no_credits_stops_quickly(self):
         for status in (401, 402):
             _, service = run(service=Service({"sociavault": status}))
-            self.assertEqual(len(service.calls), 1 + len(big.SOCIAVAULT))
+            self.assertEqual(len(service.calls), YOUTUBE_CALLS + len(big.SOCIAVAULT))
 
     def test_failed_weekly_list_waits_before_trying_again(self):
         new, _, _ = self.keeps_old("tiktok/", 500, "tiktok")
@@ -143,7 +150,6 @@ class Tests(unittest.TestCase):
         for p, people in PEOPLE.items():
             ids = [a["id"].lower() for a in people]
             self.assertEqual(len(ids), len(set(ids)), p)
-            self.assertLessEqual(len(ids), 50)
             self.assertTrue(all(a["name"].strip() for a in people))
 
 
