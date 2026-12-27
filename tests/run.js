@@ -12,7 +12,7 @@ check('data.js is the same as data.json', JSON.stringify(box.BIG_DATA) === JSON.
 Object.keys(people).forEach(p => {
   check(p + ' has a tab', html.includes("id: '" + p + "'"));
   const e = data[p] || {}, list = e.list || [];
-  check(p + ' list is in order and complete', list.length <= 15 && list.every((a, i) => Number.isInteger(a.count) && a.count > 0 && a.name && (!i || list[i - 1].count >= a.count)));
+  check(p + ' list is in order and complete', list.length <= (p === 'youtube' ? 50 : 15) && list.every((a, i) => Number.isInteger(a.count) && a.count > 0 && a.name && (!i || list[i - 1].count >= a.count)));
   check(p + ' has a date when it has a list', !list.length === !e.updated);
   check(p + ' only shows accounts we checked', list.every(a => people[p].some(b => b.id === a.id)));
 });

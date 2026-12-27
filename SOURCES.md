@@ -3,7 +3,7 @@
 ## Services
 | Platform | Service | Why |
 | --- | --- | --- |
-| YouTube | Official YouTube Data API | 1 of 10,000 daily units per update. Rounded to three digits by YouTube |
+| YouTube | Official YouTube Data API | 2 of 10,000 daily units per update. Rounded to three digits by YouTube |
 | Spotify | SociaVault | Spotify's own API stopped giving artist followers in February 2026, and never gave monthly listeners |
 | Twitch | SociaVault | The official API can give the total, but only with a logged-in user's token that must be renewed |
 | X | SociaVault | The official API costs 0.010 dollar per profile, about twice as much |
@@ -15,7 +15,7 @@ SociaVault is not run by the platforms: it reads public profile pages.
 
 ## Accounts
 - Who to compare: Wikipedia's lists of most-followed accounts and most monthly listeners. Kick: two lists from December 2026.
-- YouTube: every channel ID was checked with YouTube's own channel feed.
+- YouTube: 99 channels from Wikipedia's page, for the top 50. Every channel ID was checked with YouTube's own channel feed.
 - Spotify: every artist ID was checked with Spotify's own name lookup.
 - TikTok, Instagram, Twitch, Facebook, Kick: Wikidata, or the name shown on the platform's own page.
 - X: Wikidata, except `justinbieber`, `ladygaga` and `YouTube`. For those we only know that the account exists, and they come from Wikipedia's list.
