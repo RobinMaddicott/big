@@ -1,0 +1,53 @@
+name: Update BIG
+on:
+  schedule:
+    - cron: "17 5 * * *" # every day at 05:17 UTC
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Also update the weekly lists now (costs about 135 SociaVault credits)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: big
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test
+        run: python tests/test_update.py
+      - name: Update the lists
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
+          EVERYTHING: ${{ inputs.all && '--all' || '' }}
+        run: python update.py $EVERYTHING
+      - name: Save the lists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json data.js
+          git diff --cached --quiet || (git commit -m "Update the lists" && git push)
+      - name: Collect the website
+        run: |
+          mkdir -p _site
+          cp -r index.html data.json data.js manifest.webmanifest icons _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

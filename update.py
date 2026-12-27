@@ -1,0 +1,226 @@
+"""Updates data.json (and data.js, the same data for opening index.html by double-click).
+
+YouTube comes from the official YouTube Data API, every day.
+The other platforms come from SociaVault, which costs credits, so they are updated once a week.
+
+Rules: a number is only shown when the service really gave it. When a platform fails, its last good
+list and its old date stay. Keys are read from the environment and are never printed.
+
+Run: python update.py            (what is due today)
+     python update.py --all      (also the weekly lists; costs credits)
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+TOP = 15
+WEEK = timedelta(days=6, hours=12)      # a little under 7 days, so a late start does not skip a day
+TRY_AGAIN = timedelta(days=2, hours=12)  # after a failed weekly update
+YOUTUBE_KEEP = timedelta(days=30)       # YouTube's rules: do not keep its numbers longer than this
+MAX_GONE = 3                            # this many accounts may be deleted before we distrust the list
+
+# For each SociaVault platform: address, how to ask, where the number is, where the name is, and
+# which field proves that we got the right account.
+SOCIAVAULT = {
+    "spotify": ("spotify/artist", "id", "{id}", "data.stats.monthlyListeners", "data.profile.name", "data.id"),
+    "tiktok": ("tiktok/profile", "handle", "{id}", "data.stats.followerCount", "data.user.nickname", "data.user.uniqueId"),
+    "instagram": ("instagram/profile", "handle", "{id}", "data.data.user.edge_followed_by.count", "data.data.user.full_name", "data.data.user.username"),
+    "twitch": ("twitch/profile", "handle", "{id}", "data.followers", "data.displayName", "data.handle"),
+    "x": ("twitter/profile", "handle", "{id}", "data.legacy.followers_count", "data.core.name", "data.core.screen_name"),
+    "facebook": ("facebook/profile", "url", "https://www.facebook.com/{id}", "data.followerCount", "data.name", None),
+    "kick": ("kick/channel/follower-count", "url", "https://kick.com/{id}", "data.followers_count", None, None),
+}
+ORDER = ["youtube", "spotify", "tiktok", "instagram", "twitch", "x", "facebook", "kick"]
+
+
+class Problem(Exception):
+    """This platform cannot be updated now."""
+
+
+class Gone(Exception):
+    """This one account does not exist any more, or is private."""
+
+
+def fetch(url, headers=None):
+    """Returns (status, parsed JSON or None)."""
+    request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "big-top-lists/1.0", **(headers or {})})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as reply:
+            return reply.status, json.load(reply)
+    except urllib.error.HTTPError as error:
+        return error.code, None
+    except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
+        return 0, None
+
+
+def dig(value, path):
+    for part in path.split("."):
+        value = value.get(part) if isinstance(value, dict) else None
+    return value
+
+
+def number(value):
+    """A real, positive whole number, or None. Text such as '5.9M' is not accepted."""
+    if isinstance(value, bool):
+        return None
+    if isinstance(value, str) and value.isdigit():
+        value = int(value)
+    return value if isinstance(value, int) and value > 0 else None
+
+
+def youtube(accounts, key, get=fetch, wait=time.sleep):
+    query = urllib.parse.urlencode({"part": "snippet,statistics", "id": ",".join(a["id"] for a in accounts), "maxResults": 50})
+    for turn in range(3):
+        # The key goes in a header, so it can never end up in a logged address.
+        status, reply = get("https://www.googleapis.com/youtube/v3/channels?" + query, {"X-Goog-Api-Key": key})
+        if status == 200 or status in (400, 401, 403):
+            break
+        wait(5 * (turn + 1))
+    if status != 200 or not isinstance(reply, dict):
+        raise Problem(f"YouTube answered {status}")
+    found = []
+    for item in reply.get("items", []):
+        stats = item.get("statistics", {})
+        count = None if stats.get("hiddenSubscriberCount") else number(stats.get("subscriberCount"))
+        if count:
+            found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count})
+    if len(found) < len(accounts) - MAX_GONE:
+        raise Problem(f"YouTube only knew {len(found)} of {len(accounts)} channels")
+    return found
+
+
+def ask_sociavault(platform, account, key, get=fetch, wait=time.sleep):
+    path, param, form, count_at, name_at, proof_at = SOCIAVAULT[platform]
+    url = f"https://api.sociavault.com/v1/scrape/{path}?" + urllib.parse.urlencode({param: form.format(id=account["id"])})
+    for turn in range(3):
+        status, reply = get(url, {"X-API-Key": key})
+        if status == 200:
+            break
+        if status == 401:
+            raise Problem("SociaVault does not accept the key")
+        if status == 402:
+            raise Problem("the SociaVault credits are used up")
+        if status in (403, 404):
+            raise Gone(account["id"])
+        if status == 400:
+            raise Problem(f"SociaVault did not understand the question about {account['id']}")
+        wait(4 * 2 ** turn)
+    else:
+        raise Problem(f"SociaVault answered {status} for {account['id']}")
+    if proof_at:
+        got = dig(reply, proof_at)
+        if not isinstance(got, str) or got.lower() != account["id"].lower():
+            raise Problem(f"we asked for {account['id']} and got a different account")
+    count = number(dig(reply, count_at))
+    if count is None:
+        raise Problem(f"there was no number for {account['id']}")
+    name = dig(reply, name_at) if name_at else None
+    return {"id": account["id"], "name": name.strip() if isinstance(name, str) and name.strip() else account["name"], "count": count}
+
+
+def sociavault(platform, accounts, key, get=fetch, wait=time.sleep):
+    gone = []
+
+    def one(account):
+        try:
+            return ask_sociavault(platform, account, key, get, wait)
+        except Gone:
+            gone.append(account["id"])
+            return None
+
+    # The first one goes alone: with a wrong key or no credits we stop straight away.
+    found = [one(accounts[0])]
+    with ThreadPoolExecutor(4) as pool:
+        found += list(pool.map(one, accounts[1:]))
+    if len(gone) > MAX_GONE:
+        raise Problem(f"{len(gone)} accounts could not be found")
+    if gone:
+        print(f"  {platform}: not found, please check: {', '.join(sorted(gone))}")
+    return [f for f in found if f]
+
+
+def looks_wrong(new, old):
+    """A count that is suddenly less than half is more likely a mistake than the truth."""
+    before = {a["id"]: a["count"] for a in old}
+    return [a["id"] for a in new if a["id"] in before and a["count"] * 2 < before[a["id"]]]
+
+
+def when(text):
+    try:
+        return datetime.fromisoformat(text)
+    except (TypeError, ValueError):
+        return None
+
+
+def due(platform, entry, now, everything):
+    if platform == "youtube" or everything:
+        return True
+    updated, tried = when(entry.get("updated")), when(entry.get("tried"))
+    if entry.get("failed") and tried and now - tried < TRY_AGAIN:
+        return False
+    return not updated or now - updated >= WEEK
+
+
+def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sleep):
+    """Returns the new data. Never changes a good list because of a failure."""
+    result = {}
+    for platform in ORDER:
+        entry = dict(data.get(platform) or {})
+        entry.setdefault("updated", None)
+        entry.setdefault("list", [])
+        entry.setdefault("failed", False)
+        result[platform] = entry
+        key = keys["youtube" if platform == "youtube" else "sociavault"]
+        if not key:
+            print(f"{platform}: no key yet, nothing changed")
+        elif not due(platform, entry, now, everything):
+            print(f"{platform}: not due yet")
+        else:
+            entry["tried"] = now.isoformat(timespec="seconds")
+            try:
+                people = accounts[platform]
+                found = youtube(people, key, get, wait) if platform == "youtube" else sociavault(platform, people, key, get, wait)
+                odd = looks_wrong(found, entry["list"])
+                if odd:
+                    raise Problem(f"the number for {', '.join(odd)} looks wrong")
+                found.sort(key=lambda a: (-a["count"], a["name"]))
+                entry.update(list=found[:TOP], updated=entry["tried"], failed=False)
+                print(f"{platform}: updated, {len(entry['list'])} accounts")
+            except Problem as problem:
+                entry["failed"] = True
+                print(f"::warning::{platform}: not updated, the old list stays. Reason: {problem}")
+            except Exception as error:  # a strange answer on one platform must not stop the others
+                entry["failed"] = True
+                print(f"::warning::{platform}: not updated, the old list stays. Unexpected answer ({type(error).__name__})")
+        last = when(entry["updated"])
+        if platform == "youtube" and last and now - last > YOUTUBE_KEEP:
+            entry.update(list=[], updated=None)
+            print("youtube: the list was older than 30 days and is removed, as YouTube's rules ask")
+    return result
+
+
+def save(data):
+    text = json.dumps(data, ensure_ascii=False, indent=1)
+    (HERE / "data.json").write_text(text + "\n", encoding="utf-8")
+    (HERE / "data.js").write_text("window.BIG_DATA = " + text.replace("<", "\\u003c") + ";\n", encoding="utf-8")
+
+
+def main():
+    accounts = json.loads((HERE / "accounts.json").read_text(encoding="utf-8"))
+    path = HERE / "data.json"
+    # If data.json cannot be read we stop here, so a good list is never overwritten by an empty one.
+    data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    keys = {"youtube": os.environ.get("YOUTUBE_API_KEY", "").strip(), "sociavault": os.environ.get("SOCIAVAULT_API_KEY", "").strip()}
+    save(update(data, accounts, keys, datetime.now(timezone.utc), "--all" in sys.argv))
+
+
+if __name__ == "__main__":
+    main()

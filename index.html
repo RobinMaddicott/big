@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BIG: the biggest accounts right now</title>
+<meta name="description" content="The 15 biggest accounts on YouTube, Spotify, TikTok, Instagram, Twitch, X and more.">
+<meta name="theme-color" content="#1230e6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+  :root { --blue: #1230e6; --deep: #0a1c9c; --night: #060f52; --yellow: #ffdd00; --pale: #dfe5ff; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { background: var(--blue); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: #fff; font: 500 1rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-left)) 48px; }
+  h1, .count, .rank { font-family: "Arial Black", "Helvetica Neue", Roboto, system-ui, sans-serif; font-weight: 900; }
+  header { padding-top: max(10px, env(safe-area-inset-top)); overflow: hidden; }
+  h1 { margin: 0 0 0 -.045em; color: var(--yellow); font-size: min(46vw, 340px); line-height: .84; letter-spacing: -.075em; padding-top: .06em; }
+  header p { margin: 14px 0 18px; font-size: 1.12rem; font-weight: 650; text-wrap: balance; }
+  .sticky { position: sticky; top: 0; z-index: 2; margin: 0 -16px; padding: max(10px, env(safe-area-inset-top)) 16px 10px; background: var(--blue); }
+  input { width: 100%; min-height: 50px; padding: 0 18px; border: 3px solid var(--yellow); border-radius: 0; background: var(--night); color: #fff; font: inherit; font-size: 1.05rem; }
+  input::placeholder { color: var(--pale); opacity: 1; }
+  [role=tablist] { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+  [role=tab] { min-height: 46px; padding: 4px 2px; border: 0; background: var(--deep); color: #fff; font: inherit; font-size: .93rem; font-weight: 750; cursor: pointer; touch-action: manipulation; }
+  [role=tab][aria-selected=true] { background: var(--yellow); color: var(--night); }
+  .searching [role=tab] { background: var(--deep); color: #fff; }
+  :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .about { margin: 16px 0 12px; }
+  .about h2 { margin: 0; font-size: 1.35rem; font-weight: 850; line-height: 1.15; }
+  .about p { margin: 4px 0 0; color: var(--pale); }
+  .about .old { color: var(--yellow); font-weight: 650; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  /* The strip behind each row is as long as the account is big, compared with number one. */
+  li a { position: relative; display: grid; grid-template-columns: 2.5em minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 62px; padding: 8px 14px 8px 12px; background: var(--deep); color: #fff; text-decoration: none; isolation: isolate; }
+  li a::before { content: ""; position: absolute; inset: 0 auto 0 0; z-index: -1; width: var(--size); background: #2a4bff; }
+  @media (hover: hover) { li a:hover .name { text-decoration: underline; text-decoration-thickness: 2px; } }
+  .rank { font-size: 1.3rem; color: var(--yellow); font-variant-numeric: tabular-nums; }
+  .who { min-width: 0; } .name { display: block; font-size: 1.08rem; font-weight: 750; line-height: 1.2; overflow-wrap: anywhere; }
+  .where { display: block; font-size: .9rem; color: var(--pale); }
+  .count { font-size: 1.25rem; letter-spacing: -.02em; white-space: nowrap; }
+  li.first a { min-height: 128px; background: var(--yellow); color: var(--night); }
+  li.first a::before { display: none; } li.first .rank { color: inherit; font-size: 3.4rem; line-height: 1; letter-spacing: -.05em; }
+  li.first .name { font-size: 1.5rem; font-weight: 850; } li.first .count { font-size: clamp(1.7rem, 9vw, 3rem); } li.first .where { color: inherit; }
+  .empty { padding: 28px 20px; background: var(--deep); } .empty strong { display: block; font-size: 1.2rem; }
+  footer { margin-top: 28px; padding-top: 16px; border-top: 3px solid var(--yellow); color: var(--pale); font-size: .93rem; } footer p { margin: 0 0 8px; } footer a { color: #fff; }
+  @media (min-width: 620px) { [role=tablist] { grid-template-columns: repeat(8, 1fr); } li a { min-height: 68px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><h1>BIG</h1><p>The biggest accounts in the world, platform by platform.</p></header>
+  <div class="sticky">
+    <input type="search" id="search" placeholder="Search for a name" aria-label="Search for a name" autocomplete="off" enterkeyhint="search">
+    <div role="tablist" aria-label="Platforms" id="tabs"></div>
+  </div>
+  <main id="panel" role="tabpanel" tabindex="-1"></main>
+  <footer>
+    <p>We compare about 20 very big accounts on each platform (10 on Kick) and show the top. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
+    <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
+  </footer>
+</div>
+<!-- data.js is only used when the page is opened by double-click; online the page reads data.json. -->
+<script>
+(function () {
+  'use strict';
+  var P = [
+    { id: 'youtube', name: 'YouTube', unit: 'subscribers', url: 'https://www.youtube.com/channel/' },
+    { id: 'spotify', name: 'Spotify', unit: 'monthly listeners', url: 'https://open.spotify.com/artist/' },
+    { id: 'tiktok', name: 'TikTok', unit: 'followers', url: 'https://www.tiktok.com/@' },
+    { id: 'instagram', name: 'Instagram', unit: 'followers', url: 'https://www.instagram.com/' },
+    { id: 'twitch', name: 'Twitch', unit: 'followers', url: 'https://www.twitch.tv/' },
+    { id: 'x', name: 'X', unit: 'followers', url: 'https://x.com/' },
+    { id: 'facebook', name: 'Facebook', unit: 'followers', url: 'https://www.facebook.com/' },
+    { id: 'kick', name: 'Kick', unit: 'followers', url: 'https://kick.com/' }
+  ];
+  var tabs = document.getElementById('tabs'), panel = document.getElementById('panel'), search = document.getElementById('search');
+  var data = null, now = P.some(function (p) { return '#' + p.id === location.hash; }) ? location.hash.slice(1) : 'youtube';
+
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  // 681000000 becomes 681M, and 2009586 becomes 2.01M. Rounded down, so it never says more than is true.
+  function short(n) {
+    var u = n >= 1e9 ? [1e9, 'B'] : n >= 1e6 ? [1e6, 'M'] : n >= 1e3 ? [1e3, 'K'] : [1, ''], v = n / u[0], d = u[1] ? (v < 10 ? 100 : v < 100 ? 10 : 1) : 1;
+    return String(Math.floor(v * d + 1e-6) / d) + u[1];
+  }
+  function plain(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function entry(p) { return (data && data[p.id]) || { list: [], updated: null }; }
+  function day(text) { return new Date(text).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); }
+
+  function row(p, a, rank, top, showPlatform) {
+    var li = el('li', rank === 1 && !showPlatform ? 'first' : ''), link = el('a');
+    link.href = p.url + encodeURIComponent(a.id); link.target = '_blank'; link.rel = 'noopener';
+    link.style.setProperty('--size', Math.round(a.count / top * 1000) / 10 + '%');
+    var who = el('span', 'who'); who.append(el('span', 'name', a.name));
+    // YouTube and Spotify use long codes instead of names, so there we do not show them.
+    var handle = p.id === 'youtube' || p.id === 'spotify' ? '' : p.id === 'facebook' || p.id === 'kick' ? a.id : '@' + a.id;
+    who.append(el('span', 'where', showPlatform ? p.name + ', number ' + rank : handle || p.unit));
+    var count = el('span', 'count', short(a.count)); count.title = a.count.toLocaleString('en-GB') + ' ' + p.unit;
+    link.append(el('span', 'rank', rank), who, count); li.append(link); return li;
+  }
+  function empty(title, text) { var box = el('div', 'empty'); box.append(el('strong', '', title), text); return box; }
+
+  function draw() {
+    var words = plain(search.value.trim());
+    document.body.classList.toggle('searching', !!words);
+    Array.prototype.forEach.call(tabs.children, function (t) { var on = t.dataset.id === now; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    panel.replaceChildren();
+    var about = el('div', 'about'), list = el('ol');
+    if (words) {
+      P.forEach(function (p) {
+        var e = entry(p);
+        e.list.forEach(function (a, i) { if (plain(a.name).indexOf(words) >= 0 || plain(a.id).indexOf(words) >= 0 && !/youtube|spotify/.test(p.id)) list.append(row(p, a, i + 1, e.list[0].count, true)); });
+      });
+      about.append(el('h2', '', list.children.length === 1 ? '1 result' : list.children.length + ' results'), el('p', '', 'On all platforms.'));
+      about.setAttribute('role', 'status'); panel.append(about, list.children.length ? list : empty('Nobody found', 'Only the accounts on our lists can be found here.'));
+      return;
+    }
+    var p = P.find(function (x) { return x.id === now; }), e = entry(p);
+    panel.setAttribute('aria-labelledby', 'tab-' + p.id);
+    about.append(el('h2', '', e.list.length ? 'Top ' + e.list.length + ' on ' + p.name : p.name));
+    if (e.updated) about.append(el('p', '', 'By ' + p.unit + '. Last updated ' + day(e.updated) + '.'));
+    if (e.updated && e.failed) about.append(el('p', 'old', 'The newest update did not work, so this is the last good list.'));
+    panel.append(about);
+    if (e.list.length) { e.list.forEach(function (a, i) { list.append(row(p, a, i + 1, e.list[0].count, false)); }); panel.append(list); }
+    else panel.append(empty(data ? 'No list yet' : 'Loading', data ? 'This list appears after its first update.' : ''));
+  }
+  function choose(id, focus) {
+    now = id; search.value = ''; try { history.replaceState(null, '', '#' + id); } catch (e) { /* fine without */ }
+    draw(); if (focus) document.getElementById('tab-' + id).focus();
+    var top = document.querySelector('header').offsetHeight; if (scrollY > top) scrollTo(0, top);
+  }
+  P.forEach(function (p, i) {
+    var t = el('button', '', p.name); t.type = 'button'; t.id = 'tab-' + p.id; t.dataset.id = p.id; t.setAttribute('role', 'tab'); t.setAttribute('aria-controls', 'panel');
+    t.addEventListener('click', function () { choose(p.id); });
+    t.addEventListener('keydown', function (e) {
+      var to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: P.length - 1 }[e.key];
+      if (to != null) { e.preventDefault(); choose(P[(to + P.length) % P.length].id, true); }
+    });
+    tabs.append(t);
+  });
+  search.addEventListener('input', draw);
+
+  function ready(d) { data = d; draw(); }
+  function fallback() {
+    var s = el('script'); s.src = 'data.js';
+    s.onload = function () { ready(window.BIG_DATA || {}); };
+    s.onerror = function () { data = {}; panel.replaceChildren(empty('The lists did not load', 'Check your internet connection and open BIG again.')); };
+    document.body.append(s);
+  }
+  draw();
+  if (location.protocol === 'file:') fallback();
+  else fetch('data.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); }).then(ready).catch(fallback);
+})();
+</script>
+</body>
+</html>
