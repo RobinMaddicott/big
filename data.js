@@ -1,6 +1,6 @@
 window.BIG_DATA = {
  "youtube": {
-  "updated": "2026-12-27T16:52:23+00:00",
+  "updated": "2026-12-27T17:04:15+00:00",
   "list": [
    {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -79,41 +79,555 @@ window.BIG_DATA = {
    }
   ],
   "failed": false,
-  "tried": "2026-12-27T16:52:23+00:00"
+  "tried": "2026-12-27T17:04:15+00:00"
  },
  "spotify": {
-  "updated": null,
-  "list": [],
-  "failed": false
+  "updated": "2026-12-27T17:04:15+00:00",
+  "list": [
+   {
+    "id": "1uNFoZAHBGtllmzznpCI3s",
+    "name": "Justin Bieber",
+    "count": 135140940
+   },
+   {
+    "id": "66CXWjxzNUsdJxJ2JdwvnR",
+    "name": "Ariana Grande",
+    "count": 133372134
+   },
+   {
+    "id": "0du5cEVh5yTK9QJze8zA0C",
+    "name": "Bruno Mars",
+    "count": 122218546
+   },
+   {
+    "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+    "name": "The Weeknd",
+    "count": 121336186
+   },
+   {
+    "id": "5pKCCKE2ajJHZ9KAiaK11H",
+    "name": "Rihanna",
+    "count": 114419996
+   },
+   {
+    "id": "4iHNK0tOyZPYnBU7nGAgpQ",
+    "name": "Mariah Carey",
+    "count": 109686460
+   },
+   {
+    "id": "5WUlDfRSoLAfcVSX1WnrxN",
+    "name": "Sia",
+    "count": 104181951
+   },
+   {
+    "id": "06HL4z0CvFAxyc27GXpf02",
+    "name": "Taylor Swift",
+    "count": 102423597
+   },
+   {
+    "id": "6eUKZXaKkcviH0Ku9w2n3V",
+    "name": "Ed Sheeran",
+    "count": 99601523
+   },
+   {
+    "id": "3TVXtAsR1Inumwj472S9r4",
+    "name": "Drake",
+    "count": 96219652
+   },
+   {
+    "id": "1HY2Jd0NmPuamShAr6KMms",
+    "name": "Lady Gaga",
+    "count": 95311291
+   },
+   {
+    "id": "4q3ewBCX7sLwd24euuV69X",
+    "name": "Bad Bunny",
+    "count": 93220032
+   },
+   {
+    "id": "4gzpq5DPGxSnKTe4SA8HAU",
+    "name": "Coldplay",
+    "count": 92204009
+   },
+   {
+    "id": "6jJ0s89eD6GaHleKKya26X",
+    "name": "Katy Perry",
+    "count": 91212033
+   },
+   {
+    "id": "7tYKF4w9nC0nq9CsPZTHyP",
+    "name": "SZA",
+    "count": 86188055
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T17:04:15+00:00"
  },
  "tiktok": {
-  "updated": null,
-  "list": [],
-  "failed": false
+  "updated": "2026-12-27T17:04:15+00:00",
+  "list": [
+   {
+    "id": "khaby.lame",
+    "name": "Khabane lame",
+    "count": 162900000
+   },
+   {
+    "id": "charlidamelio",
+    "name": "charli d’amelio",
+    "count": 161000000
+   },
+   {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "count": 151200000
+   },
+   {
+    "id": "tiktok",
+    "name": "TikTok",
+    "count": 98300000
+   },
+   {
+    "id": "bellapoarch",
+    "name": "Bella Poarch",
+    "count": 91200000
+   },
+   {
+    "id": "addisonre",
+    "name": "Addison Rae",
+    "count": 87400000
+   },
+   {
+    "id": "zachking",
+    "name": "Zach King",
+    "count": 86900000
+   },
+   {
+    "id": "williesalim",
+    "name": "WILLIE SALIM",
+    "count": 86800000
+   },
+   {
+    "id": "kimberly.loaiza",
+    "name": "Kimberly Loaiza",
+    "count": 83500000
+   },
+   {
+    "id": "fifaworldcup",
+    "name": "FIFA World Cup",
+    "count": 82900000
+   },
+   {
+    "id": "bts_official_bighit",
+    "name": "BTS",
+    "count": 81900000
+   },
+   {
+    "id": "realmadrid",
+    "name": "Real Madrid C.F.",
+    "count": 81200000
+   },
+   {
+    "id": "therock",
+    "name": "The Rock",
+    "count": 80500000
+   },
+   {
+    "id": "willsmith",
+    "name": "Will Smith",
+    "count": 77400000
+   },
+   {
+    "id": "domelipa",
+    "name": "DOME",
+    "count": 74900000
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T17:04:15+00:00"
  },
  "instagram": {
-  "updated": null,
-  "list": [],
-  "failed": false
+  "updated": "2026-12-27T17:04:15+00:00",
+  "list": [
+   {
+    "id": "instagram",
+    "name": "Instagram",
+    "count": 684064781
+   },
+   {
+    "id": "cristiano",
+    "name": "Cristiano Ronaldo",
+    "count": 679273141
+   },
+   {
+    "id": "leomessi",
+    "name": "Leo Messi",
+    "count": 515259925
+   },
+   {
+    "id": "selenagomez",
+    "name": "Selena Gomez",
+    "count": 399692049
+   },
+   {
+    "id": "kyliejenner",
+    "name": "Kylie",
+    "count": 378854881
+   },
+   {
+    "id": "therock",
+    "name": "Dwayne Johnson",
+    "count": 378111201
+   },
+   {
+    "id": "arianagrande",
+    "name": "Ariana Grande",
+    "count": 359968777
+   },
+   {
+    "id": "kimkardashian",
+    "name": "Kim Kardashian",
+    "count": 341892734
+   },
+   {
+    "id": "beyonce",
+    "name": "Beyoncé",
+    "count": 296512657
+   },
+   {
+    "id": "nike",
+    "name": "Nike",
+    "count": 289462300
+   },
+   {
+    "id": "khloekardashian",
+    "name": "Khloé Kardashian",
+    "count": 289413075
+   },
+   {
+    "id": "lilbieber",
+    "name": "Justin Bieber",
+    "count": 283934671
+   },
+   {
+    "id": "kendalljenner",
+    "name": "Kendall",
+    "count": 275860805
+   },
+   {
+    "id": "taylorswift",
+    "name": "Taylor Swift",
+    "count": 270513775
+   },
+   {
+    "id": "virat.kohli",
+    "name": "Virat Kohli",
+    "count": 269922737
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T17:04:15+00:00"
  },
  "twitch": {
-  "updated": null,
-  "list": [],
-  "failed": false
+  "updated": "2026-12-27T17:04:15+00:00",
+  "list": [
+   {
+    "id": "kaicenat",
+    "name": "KaiCenat",
+    "count": 22303500
+   },
+   {
+    "id": "ibai",
+    "name": "ibai",
+    "count": 20322357
+   },
+   {
+    "id": "ninja",
+    "name": "Ninja",
+    "count": 19207022
+   },
+   {
+    "id": "auronplay",
+    "name": "auronplay",
+    "count": 17235135
+   },
+   {
+    "id": "rubius",
+    "name": "Rubius",
+    "count": 16944776
+   },
+   {
+    "id": "xqc",
+    "name": "xQc",
+    "count": 12746585
+   },
+   {
+    "id": "thegrefg",
+    "name": "TheGrefg",
+    "count": 12367065
+   },
+   {
+    "id": "jynxzi",
+    "name": "Jynxzi",
+    "count": 11980599
+   },
+   {
+    "id": "juansguarnizo",
+    "name": "juansguarnizo",
+    "count": 11706756
+   },
+   {
+    "id": "tfue",
+    "name": "Tfue",
+    "count": 11630830
+   },
+   {
+    "id": "shroud",
+    "name": "shroud",
+    "count": 11278590
+   },
+   {
+    "id": "elmariana",
+    "name": "ElMariana",
+    "count": 11270734
+   },
+   {
+    "id": "caseoh_",
+    "name": "caseoh_",
+    "count": 9564471
+   },
+   {
+    "id": "pokimane",
+    "name": "pokimane",
+    "count": 9414500
+   },
+   {
+    "id": "sodapoppin",
+    "name": "sodapoppin",
+    "count": 9019065
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T17:04:15+00:00"
  },
  "x": {
-  "updated": null,
-  "list": [],
-  "failed": false
+  "updated": "2026-12-27T17:04:15+00:00",
+  "list": [
+   {
+    "id": "elonmusk",
+    "name": "Elon Musk",
+    "count": 239327676
+   },
+   {
+    "id": "BarackObama",
+    "name": "Barack Obama",
+    "count": 118475995
+   },
+   {
+    "id": "Cristiano",
+    "name": "Cristiano Ronaldo",
+    "count": 114268368
+   },
+   {
+    "id": "realDonaldTrump",
+    "name": "Donald J. Trump",
+    "count": 111708606
+   },
+   {
+    "id": "narendramodi",
+    "name": "Narendra Modi",
+    "count": 106851218
+   },
+   {
+    "id": "rihanna",
+    "name": "Rihanna",
+    "count": 98690134
+   },
+   {
+    "id": "NASA",
+    "name": "NASA",
+    "count": 92019030
+   },
+   {
+    "id": "justinbieber",
+    "name": "Justin Bieber",
+    "count": 91736913
+   },
+   {
+    "id": "katyperry",
+    "name": "KATY PERRY",
+    "count": 89900404
+   },
+   {
+    "id": "taylorswift13",
+    "name": "Taylor Swift",
+    "count": 83910949
+   },
+   {
+    "id": "ladygaga",
+    "name": "Lady Gaga",
+    "count": 75454282
+   },
+   {
+    "id": "imVkohli",
+    "name": "Virat Kohli",
+    "count": 73216592
+   },
+   {
+    "id": "KimKardashian",
+    "name": "Kim Kardashian",
+    "count": 70809381
+   },
+   {
+    "id": "YouTube",
+    "name": "YouTube",
+    "count": 68573527
+   },
+   {
+    "id": "neymarjr",
+    "name": "Neymar Jr",
+    "count": 66203924
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T17:04:15+00:00"
  },
  "facebook": {
-  "updated": null,
-  "list": [],
-  "failed": false
+  "updated": "2026-12-27T17:04:15+00:00",
+  "list": [
+   {
+    "id": "netflix",
+    "name": "Netflix",
+    "count": 214821021
+   },
+   {
+    "id": "Cristiano",
+    "name": "Cristiano Ronaldo",
+    "count": 173598646
+   },
+   {
+    "id": "facebook",
+    "name": "Facebook",
+    "count": 155262673
+   },
+   {
+    "id": "5min.crafts",
+    "name": "5-Minute Crafts",
+    "count": 150593599
+   },
+   {
+    "id": "MrBean",
+    "name": "Mr Bean",
+    "count": 142810135
+   },
+   {
+    "id": "RealMadrid",
+    "name": "Real Madrid C.F.",
+    "count": 135680867
+   },
+   {
+    "id": "fcbarcelona",
+    "name": "FC Barcelona",
+    "count": 129572791
+   },
+   {
+    "id": "ChinaGlobalTVNetwork",
+    "name": "CGTN",
+    "count": 126114614
+   },
+   {
+    "id": "shakira",
+    "name": "Shakira",
+    "count": 125048058
+   },
+   {
+    "id": "LeoMessi",
+    "name": "Leo Messi",
+    "count": 117583638
+   },
+   {
+    "id": "WillSmith",
+    "name": "Will Smith",
+    "count": 112230217
+   },
+   {
+    "id": "chinadaily",
+    "name": "China Daily",
+    "count": 110283594
+   },
+   {
+    "id": "youtube",
+    "name": "YouTube",
+    "count": 108617442
+   },
+   {
+    "id": "Meta",
+    "name": "Meta",
+    "count": 107233991
+   },
+   {
+    "id": "cocacola",
+    "name": "Coca-Cola",
+    "count": 106839400
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T17:04:15+00:00"
  },
  "kick": {
-  "updated": null,
-  "list": [],
-  "failed": false
+  "updated": "2026-12-27T17:04:15+00:00",
+  "list": [
+   {
+    "id": "westcol",
+    "name": "WestCOL",
+    "count": 6013715
+   },
+   {
+    "id": "adinross",
+    "name": "Adin Ross",
+    "count": 3669000
+   },
+   {
+    "id": "lacobraaa",
+    "name": "LA COBRA",
+    "count": 3608148
+   },
+   {
+    "id": "davooxeneize",
+    "name": "Davoo Xeneize",
+    "count": 3368491
+   },
+   {
+    "id": "sxb",
+    "name": "SXB",
+    "count": 3361274
+   },
+   {
+    "id": "spreen",
+    "name": "Spreen",
+    "count": 2725840
+   },
+   {
+    "id": "elzeein",
+    "name": "ElZeein",
+    "count": 2511607
+   },
+   {
+    "id": "abodby",
+    "name": "abodby",
+    "count": 2469423
+   },
+   {
+    "id": "rraenee",
+    "name": "RRaenee",
+    "count": 2260981
+   },
+   {
+    "id": "mrstiventc",
+    "name": "MrStivenTC",
+    "count": 2213594
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T17:04:15+00:00"
  }
 };
