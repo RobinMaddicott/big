@@ -1,6 +1,6 @@
 {
  "youtube": {
-  "updated": "2026-12-27T18:22:30+00:00",
+  "updated": "2026-12-27T18:23:27+00:00",
   "list": [
    {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -504,10 +504,10 @@
    }
   ],
   "failed": false,
-  "tried": "2026-12-27T18:22:30+00:00"
+  "tried": "2026-12-27T18:23:27+00:00"
  },
  "spotify": {
-  "updated": "2026-12-27T17:04:15+00:00",
+  "updated": "2026-12-27T18:23:27+00:00",
   "list": [
    {
     "id": "1uNFoZAHBGtllmzznpCI3s",
@@ -580,16 +580,441 @@
     "count": 91212033
    },
    {
+    "id": "5lpH0xAS4fVfLkACg9DAuM",
+    "name": "Wham!",
+    "count": 88150031
+   },
+   {
     "id": "7tYKF4w9nC0nq9CsPZTHyP",
     "name": "SZA",
     "count": 86188055
+   },
+   {
+    "id": "1McMsnEElThX1knmY4oliG",
+    "name": "Olivia Rodrigo",
+    "count": 84998251
+   },
+   {
+    "id": "0EmeFodog0BfCgMzAIvKQp",
+    "name": "Shakira",
+    "count": 79323003
+   },
+   {
+    "id": "3fMbdgg4jU18AjLCKBhRSm",
+    "name": "Michael Jackson",
+    "count": 78108708
+   },
+   {
+    "id": "1Cs0zKBU1kc0i8ypK3B9ai",
+    "name": "David Guetta",
+    "count": 78102841
+   },
+   {
+    "id": "3BmGtnKgCSGYIUhmivXKWX",
+    "name": "Kelly Clarkson",
+    "count": 77963186
+   },
+   {
+    "id": "1GxkXlMwML1oSg5eLPiAz3",
+    "name": "Michael Bublé",
+    "count": 77691724
+   },
+   {
+    "id": "3PhoLpVuITZKcymswpck5b",
+    "name": "Elton John",
+    "count": 77032848
+   },
+   {
+    "id": "5INjqkS1o8h1imAzPqGZBb",
+    "name": "Tame Impala",
+    "count": 76243382
+   },
+   {
+    "id": "6qqNVTkY8uBg9cP3Jd7DAH",
+    "name": "Billie Eilish",
+    "count": 75983153
+   },
+   {
+    "id": "00FQb4jTyendYWaN8pK0wa",
+    "name": "Lana Del Rey",
+    "count": 75930010
+   },
+   {
+    "id": "04gDigrS5kc9YWfZHwBETP",
+    "name": "Maroon 5",
+    "count": 75624431
+   },
+   {
+    "id": "0TnOYISbd1XYRBk9myaseg",
+    "name": "Pitbull",
+    "count": 73715006
+   },
+   {
+    "id": "790FomKkXshlbRYZFtlgla",
+    "name": "KAROL G",
+    "count": 73133125
+   },
+   {
+    "id": "6M2wZ9GZgrQXHCFfjv46we",
+    "name": "Dua Lipa",
+    "count": 72883394
+   },
+   {
+    "id": "7dGJo4pcD2V6oG8kP0tJRR",
+    "name": "Eminem",
+    "count": 72749985
+   },
+   {
+    "id": "1vyhD5VmyZ7KMfW5gqLgo5",
+    "name": "J Balvin",
+    "count": 72292360
+   },
+   {
+    "id": "15o7qdDTBzs6xWRUYUtZc1",
+    "name": "Grand Theft Auto VI",
+    "count": 72161499
+   },
+   {
+    "id": "5K4W6rqBFWDnAN6FQUkS6x",
+    "name": "Kanye West",
+    "count": 71153863
+   },
+   {
+    "id": "4cPHsZM98sKzmV26wlwD2W",
+    "name": "Brenda Lee",
+    "count": 70980103
+   },
+   {
+    "id": "2YZyLoL8N0Wb9xBt1NhZWg",
+    "name": "Kendrick Lamar",
+    "count": 69411166
+   },
+   {
+    "id": "4VMYDCV2IEDYJArk749S6m",
+    "name": "Daddy Yankee",
+    "count": 68740153
+   },
+   {
+    "id": "7CajNmpbOovFoOoasH2HaY",
+    "name": "Calvin Harris",
+    "count": 68086325
+   },
+   {
+    "id": "0Y5tJX1MQlPlqiwlOH1tJY",
+    "name": "Travis Scott",
+    "count": 67593356
+   },
+   {
+    "id": "26dSoYclwsYLMAKD3tpOr4",
+    "name": "Britney Spears",
+    "count": 67420487
+   },
+   {
+    "id": "74KM79TiuVKeVCqs8QtB0B",
+    "name": "Sabrina Carpenter",
+    "count": 67101193
+   },
+   {
+    "id": "1dfeR4HaWDbWqFHLkxsg1d",
+    "name": "Queen",
+    "count": 65799632
+   },
+   {
+    "id": "1Mxqyy3pSjf8kZZL4QVxS0",
+    "name": "Frank Sinatra",
+    "count": 65270186
+   },
+   {
+    "id": "6KImCVD70vtIoJWnq6nGn3",
+    "name": "Harry Styles",
+    "count": 64881556
+   },
+   {
+    "id": "38EmEgXkgK51MT2tPY0EoC",
+    "name": "Bobby Helms",
+    "count": 64655323
+   },
+   {
+    "id": "00x1fYSGhdqScXBRpSj3DW",
+    "name": "Olivia Dean",
+    "count": 63405518
+   },
+   {
+    "id": "49e4v89VmlDcFCMyDv9wQ9",
+    "name": "Dean Martin",
+    "count": 61540409
+   },
+   {
+    "id": "1yxSLGMDHlW21z4YXirZDS",
+    "name": "Black Eyed Peas",
+    "count": 61290188
+   },
+   {
+    "id": "6vWDO969PvNqNYHIOW5v0m",
+    "name": "Beyoncé",
+    "count": 60815454
+   },
+   {
+    "id": "0ys2OFYzWYB5hRDLCsBqxt",
+    "name": "Fuerza Regida",
+    "count": 60574824
+   },
+   {
+    "id": "4dpARuHxo51G3z768sgnrY",
+    "name": "Adele",
+    "count": 60519076
+   },
+   {
+    "id": "246dkjvS1zLTtiykXe5h60",
+    "name": "Post Malone",
+    "count": 60179900
+   },
+   {
+    "id": "7Ln80lUS6He07XvHI8qqHH",
+    "name": "Arctic Monkeys",
+    "count": 59203021
+   },
+   {
+    "id": "7CyeXFnOrfC1N6z4naIpgo",
+    "name": "The Ronettes",
+    "count": 58974080
+   },
+   {
+    "id": "4G9NDjRyZFDlJKMRL8hx3S",
+    "name": "sombr",
+    "count": 58332515
+   },
+   {
+    "id": "0oOet2f43PA68X5RxKobEy",
+    "name": "Shreya Ghoshal",
+    "count": 58319742
+   },
+   {
+    "id": "2wY79sveU1sp5g7SokKOiI",
+    "name": "Sam Smith",
+    "count": 57454065
+   },
+   {
+    "id": "5cj0lLjcoR7YOSnhnX0Po5",
+    "name": "Doja Cat",
+    "count": 57423040
+   },
+   {
+    "id": "31TPClRtHm23RisEBtV3X7",
+    "name": "Justin Timberlake",
+    "count": 57140426
+   },
+   {
+    "id": "5YGY8feqx7naU7z4HrwZM6",
+    "name": "Miley Cyrus",
+    "count": 57118488
+   },
+   {
+    "id": "4sj6D0zlMOl25nprDJBiU9",
+    "name": "Andy Williams",
+    "count": 57064866
+   },
+   {
+    "id": "3Isy6kedDrgPYoTS1dazA9",
+    "name": "Sean Paul",
+    "count": 56986986
+   },
+   {
+    "id": "7bXgB6jMjp9ATFy66eO08Z",
+    "name": "Chris Brown",
+    "count": 56248424
+   },
+   {
+    "id": "7n2wHs1TKAczGzO7Dd2rGr",
+    "name": "Shawn Mendes",
+    "count": 56247468
+   },
+   {
+    "id": "1mcTU81TzQhprhouKaTkpq",
+    "name": "Rauw Alejandro",
+    "count": 56057577
+   },
+   {
+    "id": "4YRxDV8wJFPHPTeXepOstw",
+    "name": "Arijit Singh",
+    "count": 55975881
+   },
+   {
+    "id": "7K78lVZ8XzkjfRSI7570FF",
+    "name": "José Feliciano",
+    "count": 54982420
+   },
+   {
+    "id": "3DiDSECUqqY1AuBP8qtaIa",
+    "name": "Alicia Keys",
+    "count": 54381189
+   },
+   {
+    "id": "6XyY86QOPPrYVGvF9ch6wz",
+    "name": "Linkin Park",
+    "count": 53938722
+   },
+   {
+    "id": "7v4imS0moSyGdXyLgVTIV7",
+    "name": "Nat King Cole",
+    "count": 53772404
+   },
+   {
+    "id": "1i8SpTcr7yvPOmcqrbnVXY",
+    "name": "Ozuna",
+    "count": 53630703
+   },
+   {
+    "id": "26VFTg2z8YR0cCuwLzESi2",
+    "name": "Halsey",
+    "count": 53585114
+   },
+   {
+    "id": "3nFkdlSjzX9mRTtwJOzDYB",
+    "name": "JAŸ-Z",
+    "count": 53549710
+   },
+   {
+    "id": "2R21vXR83lH98kGeO99Y66",
+    "name": "Anuel AA",
+    "count": 53338864
+   },
+   {
+    "id": "4x1nvY2FN8jxqAFA0DA02H",
+    "name": "John Lennon",
+    "count": 53140310
+   },
+   {
+    "id": "4Gso3d4CscCijv0lmajZWs",
+    "name": "Don Toliver",
+    "count": 53126740
+   },
+   {
+    "id": "53XhwfbYqKCa1cC15pYq2q",
+    "name": "Imagine Dragons",
+    "count": 52790377
+   },
+   {
+    "id": "1Xylc3o4UrD53lo9CvFvVg",
+    "name": "Zara Larsson",
+    "count": 52489692
+   },
+   {
+    "id": "1RyvyyTE3xzB2ZywiAwp0i",
+    "name": "Future",
+    "count": 52140811
+   },
+   {
+    "id": "0ECwFtbIWEVNwjlrfc6xoL",
+    "name": "Eagles",
+    "count": 51703638
+   },
+   {
+    "id": "0X2BH1fck6amBIoJhDVmmJ",
+    "name": "Ellie Goulding",
+    "count": 51339915
+   },
+   {
+    "id": "6LuN9FCkKOj5PcnpouEgny",
+    "name": "Khalid",
+    "count": 51168814
+   },
+   {
+    "id": "64KEffDW9EtZ1y2vBYgq8T",
+    "name": "Marshmello",
+    "count": 51010191
+   },
+   {
+    "id": "45dkTj5sMRSjrmBSBeiHym",
+    "name": "Tate McRae",
+    "count": 50917889
+   },
+   {
+    "id": "1wRPtKGflJrBx9BmLsSwlU",
+    "name": "Pritam",
+    "count": 50915322
+   },
+   {
+    "id": "43ZHCT0cAZBISjO8DG9PnE",
+    "name": "Elvis Presley",
+    "count": 49747049
+   },
+   {
+    "id": "6tbjWDEIzxoDsBA1FuhfPW",
+    "name": "Madonna",
+    "count": 49694554
+   },
+   {
+    "id": "1r4hJ1h58CWwUQe3MxPuau",
+    "name": "Maluma",
+    "count": 49508777
+   },
+   {
+    "id": "77SW9BnxLY8rJ0RciFqkHh",
+    "name": "The Neighbourhood",
+    "count": 49201397
+   },
+   {
+    "id": "23zg3TcAtWQy7J6upgbUnj",
+    "name": "USHER",
+    "count": 48816248
+   },
+   {
+    "id": "69GGBxA162lTqCwzJG5jLp",
+    "name": "The Chainsmokers",
+    "count": 48810667
+   },
+   {
+    "id": "250b0Wlc5Vk0CoUsaCY84M",
+    "name": "JENNIE",
+    "count": 48684555
+   },
+   {
+    "id": "6VuMaDnrHyPL1p4EHjYLi7",
+    "name": "Charlie Puth",
+    "count": 48344438
+   },
+   {
+    "id": "55Aa2cqylxrFIXC767Z865",
+    "name": "Lil Wayne",
+    "count": 47921728
+   },
+   {
+    "id": "4nDoRrQiYLoBzwC5BhVJzF",
+    "name": "Camila Cabello",
+    "count": 47805848
+   },
+   {
+    "id": "5Pwc4xIPtQLFEnJriah9YJ",
+    "name": "OneRepublic",
+    "count": 47310520
+   },
+   {
+    "id": "4STHEaNw4mPZ2tzheohgXB",
+    "name": "Paul McCartney",
+    "count": 46983999
+   },
+   {
+    "id": "1KCSPY1glIKqW2TotWuXOR",
+    "name": "P!nk",
+    "count": 46946875
+   },
+   {
+    "id": "4Z8W4fKeB5YxbusRsdQVPb",
+    "name": "Radiohead",
+    "count": 46907339
+   },
+   {
+    "id": "08GQAI4eElDnROBrJRGE0X",
+    "name": "Fleetwood Mac",
+    "count": 46660706
    }
   ],
   "failed": false,
-  "tried": "2026-12-27T17:04:15+00:00"
+  "tried": "2026-12-27T18:23:27+00:00"
  },
  "tiktok": {
-  "updated": "2026-12-27T17:04:15+00:00",
+  "updated": "2026-12-27T18:23:27+00:00",
   "list": [
    {
     "id": "khaby.lame",
@@ -654,7 +1079,7 @@
    {
     "id": "therock",
     "name": "The Rock",
-    "count": 80500000
+    "count": 80400000
    },
    {
     "id": "willsmith",
@@ -665,13 +1090,438 @@
     "id": "domelipa",
     "name": "DOME",
     "count": 74900000
+   },
+   {
+    "id": "fcbarcelona",
+    "name": "fcbarcelona",
+    "count": 74900000
+   },
+   {
+    "id": "billieeilish",
+    "name": "BILLIE EILISH",
+    "count": 74400000
+   },
+   {
+    "id": "lamine.yamal",
+    "name": "Lamine Yamal",
+    "count": 74400000
+   },
+   {
+    "id": "vilmeijuga",
+    "name": "VILMEI 🌟",
+    "count": 73900000
+   },
+   {
+    "id": "cznburak",
+    "name": "cznburak",
+    "count": 72900000
+   },
+   {
+    "id": "jasonderulo",
+    "name": "Jason Derulo",
+    "count": 66800000
+   },
+   {
+    "id": "espn",
+    "name": "ESPN",
+    "count": 62700000
+   },
+   {
+    "id": "championsleague",
+    "name": "Champions League",
+    "count": 61600000
+   },
+   {
+    "id": "omari.to",
+    "name": "omari.to",
+    "count": 61200000
+   },
+   {
+    "id": "ishowspeed",
+    "name": "IShowSpeed",
+    "count": 60100000
+   },
+   {
+    "id": "kyliejenner",
+    "name": "Kylie Jenner",
+    "count": 59900000
+   },
+   {
+    "id": "selenagomez",
+    "name": "Selena Gomez",
+    "count": 58600000
+   },
+   {
+    "id": "youneszarou",
+    "name": "YZ.",
+    "count": 58300000
+   },
+   {
+    "id": "psg",
+    "name": "psg",
+    "count": 57500000
+   },
+   {
+    "id": "karolg",
+    "name": "Karol G",
+    "count": 57300000
+   },
+   {
+    "id": "shakira",
+    "name": "Shakira",
+    "count": 56200000
+   },
+   {
+    "id": "riaricis",
+    "name": "Ria Ricis",
+    "count": 55400000
+   },
+   {
+    "id": "netflix",
+    "name": "Netflix",
+    "count": 54600000
+   },
+   {
+    "id": "bayashi.tiktok",
+    "name": "バヤシ🥑Bayashi",
+    "count": 54300000
+   },
+   {
+    "id": "roses_are_rosie",
+    "name": "ROSÉ",
+    "count": 53900000
+   },
+   {
+    "id": "homm9k",
+    "name": "HOMA",
+    "count": 53700000
+   },
+   {
+    "id": "dixiedamelio",
+    "name": "dixie",
+    "count": 53300000
+   },
+   {
+    "id": "spencerx",
+    "name": "Spencer X",
+    "count": 53200000
+   },
+   {
+    "id": "bp_tiktok",
+    "name": "BLΛƆKPIИK",
+    "count": 52700000
+   },
+   {
+    "id": "lorengray",
+    "name": "Loren Gray",
+    "count": 52700000
+   },
+   {
+    "id": "brentrivera",
+    "name": "Brent Rivera",
+    "count": 51000000
+   },
+   {
+    "id": "kallmekris",
+    "name": "Kris HC",
+    "count": 50300000
+   },
+   {
+    "id": "laliga",
+    "name": "LALIGA",
+    "count": 50000000
+   },
+   {
+    "id": "barstoolsports",
+    "name": "Barstool Sports",
+    "count": 49600000
+   },
+   {
+    "id": "justmaiko",
+    "name": "Michael Le",
+    "count": 49500000
+   },
+   {
+    "id": "brookemonk_",
+    "name": "Brooke Monk",
+    "count": 49400000
+   },
+   {
+    "id": "neymarjr",
+    "name": "Enejota",
+    "count": 47100000
+   },
+   {
+    "id": "carlosferiag",
+    "name": "Carlos Feria",
+    "count": 47000000
+   },
+   {
+    "id": "nianaguerrero",
+    "name": "Niana Guerrero",
+    "count": 47000000
+   },
+   {
+    "id": "itsjojosiwa",
+    "name": "Joelle Siwa",
+    "count": 46000000
+   },
+   {
+    "id": "pongamoslo_a_prueba",
+    "name": "Pongámoslo a Prueba",
+    "count": 45900000
+   },
+   {
+    "id": "juventus",
+    "name": "juventus",
+    "count": 45400000
+   },
+   {
+    "id": "noelgoescrazy",
+    "name": "noelgoescrazy",
+    "count": 45100000
+   },
+   {
+    "id": "junya1gou",
+    "name": "Junya.じゅんや",
+    "count": 44700000
+   },
+   {
+    "id": "arianagrande",
+    "name": "arianagrande",
+    "count": 44700000
+   },
+   {
+    "id": "katteyes",
+    "name": "katteyes",
+    "count": 44700000
+   },
+   {
+    "id": "spursofficial",
+    "name": "spursofficial",
+    "count": 44200000
+   },
+   {
+    "id": "virginiafonseca",
+    "name": "Virginia",
+    "count": 44100000
+   },
+   {
+    "id": "tuzelitydance",
+    "name": "tuzelity",
+    "count": 44100000
+   },
+   {
+    "id": "joealbanese",
+    "name": "Joe Albanese",
+    "count": 44000000
+   },
+   {
+    "id": "netflixlat",
+    "name": "Netflix Latinoamérica",
+    "count": 43200000
+   },
+   {
+    "id": "elrodcontreras",
+    "name": "ROD👺👼🏻💋",
+    "count": 42600000
+   },
+   {
+    "id": "rubentuestaok",
+    "name": "Ruben Tuesta",
+    "count": 41400000
+   },
+   {
+    "id": "surthycooks",
+    "name": "Surthycooks",
+    "count": 41300000
+   },
+   {
+    "id": "miakhalifa",
+    "name": "mia k.",
+    "count": 41200000
+   },
+   {
+    "id": "badbunny",
+    "name": "Bad Bunny",
+    "count": 41100000
+   },
+   {
+    "id": "avani",
+    "name": "avani",
+    "count": 40900000
+   },
+   {
+    "id": "gordonramsayofficial",
+    "name": "Gordon Ramsay",
+    "count": 40800000
+   },
+   {
+    "id": "wwe",
+    "name": "WWE",
+    "count": 40800000
+   },
+   {
+    "id": "dobretwins",
+    "name": "Lucas and Marcus",
+    "count": 40600000
+   },
+   {
+    "id": "hotspanishmx",
+    "name": "HotSpanish",
+    "count": 40500000
+   },
+   {
+    "id": "xoteam",
+    "name": "XO TEAM",
+    "count": 40100000
+   },
+   {
+    "id": "bigchungus_oficial",
+    "name": "BigChungus",
+    "count": 40000000
+   },
+   {
+    "id": "anokhinalz",
+    "name": "Аnokhina Liza",
+    "count": 40000000
+   },
+   {
+    "id": "vinijr",
+    "name": "Vini Jr.",
+    "count": 39500000
+   },
+   {
+    "id": "fujiiian",
+    "name": "Fujiiian",
+    "count": 39300000
+   },
+   {
+    "id": "jamescharles",
+    "name": "James Charles",
+    "count": 39200000
+   },
+   {
+    "id": "jypestraykids",
+    "name": "Stray Kids",
+    "count": 38900000
+   },
+   {
+    "id": "mancity",
+    "name": "Manchester City",
+    "count": 38700000
+   },
+   {
+    "id": "keemokazi",
+    "name": "KEEMOKAZI",
+    "count": 38600000
+   },
+   {
+    "id": "montpantoja",
+    "name": "Montpantoja",
+    "count": 38600000
+   },
+   {
+    "id": "sabrinacarpenter",
+    "name": "Sabrina Carpenter",
+    "count": 38200000
+   },
+   {
+    "id": "emirabdulgani",
+    "name": "Emir Abdul Gani",
+    "count": 37900000
+   },
+   {
+    "id": "win.william_official",
+    "name": "Win William",
+    "count": 37700000
+   },
+   {
+    "id": "its.michhh",
+    "name": "Its.michhh🐈‍⬛",
+    "count": 37500000
+   },
+   {
+    "id": "iamcardib",
+    "name": "Cardi B",
+    "count": 37400000
+   },
+   {
+    "id": "baderalsafar",
+    "name": "Bader Al Safar",
+    "count": 37300000
+   },
+   {
+    "id": "qpark",
+    "name": "Q Park",
+    "count": 37300000
+   },
+   {
+    "id": "scottsreality",
+    "name": "Scott 🔥",
+    "count": 36900000
+   },
+   {
+    "id": "arnaldomangini",
+    "name": "Arnaldo Mangini",
+    "count": 36600000
+   },
+   {
+    "id": "rivelsumigar",
+    "name": "RIVEL",
+    "count": 36600000
+   },
+   {
+    "id": "babyariel",
+    "name": "BabyAriel",
+    "count": 36500000
+   },
+   {
+    "id": "roblox",
+    "name": "Roblox",
+    "count": 36300000
+   },
+   {
+    "id": "enhypen",
+    "name": "enhypen",
+    "count": 36300000
+   },
+   {
+    "id": "atleticodemadrid",
+    "name": "Atlético de Madrid",
+    "count": 36200000
+   },
+   {
+    "id": "briandadeyanara",
+    "name": "Brianda Deyanara",
+    "count": 35900000
+   },
+   {
+    "id": "spider_slack",
+    "name": "Cleyton spider slack",
+    "count": 35900000
+   },
+   {
+    "id": "wigofellas",
+    "name": "wigofellas",
+    "count": 35900000
+   },
+   {
+    "id": "ibnuwardani",
+    "name": "Ibnu Wardani",
+    "count": 35800000
+   },
+   {
+    "id": "kikakiim",
+    "name": "Kika Kim",
+    "count": 35800000
    }
   ],
   "failed": false,
-  "tried": "2026-12-27T17:04:15+00:00"
+  "tried": "2026-12-27T18:23:27+00:00"
  },
  "instagram": {
-  "updated": "2026-12-27T17:04:15+00:00",
+  "updated": "2026-12-27T18:23:27+00:00",
   "list": [
    {
     "id": "instagram",
@@ -686,89 +1536,514 @@
    {
     "id": "leomessi",
     "name": "Leo Messi",
-    "count": 515259925
+    "count": 515261771
    },
    {
     "id": "selenagomez",
     "name": "Selena Gomez",
-    "count": 399692049
+    "count": 399691213
    },
    {
     "id": "kyliejenner",
     "name": "Kylie",
-    "count": 378854881
+    "count": 378855691
    },
    {
     "id": "therock",
     "name": "Dwayne Johnson",
-    "count": 378111201
+    "count": 378110876
    },
    {
     "id": "arianagrande",
     "name": "Ariana Grande",
-    "count": 359968777
+    "count": 359968117
    },
    {
     "id": "kimkardashian",
     "name": "Kim Kardashian",
-    "count": 341892734
+    "count": 341893417
    },
    {
     "id": "beyonce",
     "name": "Beyoncé",
-    "count": 296512657
+    "count": 296512174
    },
    {
     "id": "nike",
     "name": "Nike",
-    "count": 289462300
+    "count": 289462528
    },
    {
     "id": "khloekardashian",
     "name": "Khloé Kardashian",
-    "count": 289413075
+    "count": 289413343
    },
    {
     "id": "lilbieber",
     "name": "Justin Bieber",
-    "count": 283934671
+    "count": 283934063
    },
    {
     "id": "kendalljenner",
     "name": "Kendall",
-    "count": 275860805
+    "count": 275861002
    },
    {
     "id": "taylorswift",
     "name": "Taylor Swift",
-    "count": 270513775
+    "count": 270513442
    },
    {
     "id": "virat.kohli",
     "name": "Virat Kohli",
-    "count": 269922737
+    "count": 269925204
+   },
+   {
+    "id": "natgeo",
+    "name": "National Geographic",
+    "count": 266980393
+   },
+   {
+    "id": "neymarjr",
+    "name": "Neymar Jr",
+    "count": 239741059
+   },
+   {
+    "id": "jlo",
+    "name": "Jennifer Lopez",
+    "count": 238338024
+   },
+   {
+    "id": "kourtneykardash",
+    "name": "Kourtney Kardashian Barker",
+    "count": 207494503
+   },
+   {
+    "id": "miley",
+    "name": "MILEY",
+    "count": 203991981
+   },
+   {
+    "id": "katyperry",
+    "name": "KATY PERRY",
+    "count": 193610909
+   },
+   {
+    "id": "realmadrid",
+    "name": "Real Madrid C.F.",
+    "count": 182612828
+   },
+   {
+    "id": "zendaya",
+    "name": "Zendaya",
+    "count": 177512654
+   },
+   {
+    "id": "kevinhart4real",
+    "name": "Kevin Hart",
+    "count": 170681781
+   },
+   {
+    "id": "iamcardib",
+    "name": "Cardi B",
+    "count": 160117393
+   },
+   {
+    "id": "kingjames",
+    "name": "👑",
+    "count": 152446255
+   },
+   {
+    "id": "fcbarcelona",
+    "name": "FC Barcelona",
+    "count": 149567898
+   },
+   {
+    "id": "ddlovato",
+    "name": "Demi Lovato",
+    "count": 146485837
+   },
+   {
+    "id": "badgalriri",
+    "name": "badgalriri",
+    "count": 144817224
+   },
+   {
+    "id": "champagnepapi",
+    "name": "champagnepapi",
+    "count": 139208384
+   },
+   {
+    "id": "chrisbrownofficial",
+    "name": "BROWN",
+    "count": 138905407
+   },
+   {
+    "id": "k.mbappe",
+    "name": "Kylian Mbappé",
+    "count": 137060440
+   },
+   {
+    "id": "ellendegeneres",
+    "name": "Ellen DeGeneres",
+    "count": 128659865
+   },
+   {
+    "id": "billieeilish",
+    "name": "BILLIE EILISH",
+    "count": 122889891
+   },
+   {
+    "id": "championsleague",
+    "name": "UEFA Champions League",
+    "count": 121086601
+   },
+   {
+    "id": "narendramodi",
+    "name": "Narendra Modi",
+    "count": 107422601
+   },
+   {
+    "id": "lalalalisa_m",
+    "name": "LISA",
+    "count": 105926777
+   },
+   {
+    "id": "nasa",
+    "name": "NASA",
+    "count": 104400373
+   },
+   {
+    "id": "vindiesel",
+    "name": "Vin Diesel",
+    "count": 102938219
+   },
+   {
+    "id": "gal_gadot",
+    "name": "Gal Gadot",
+    "count": 102573187
+   },
+   {
+    "id": "shakira",
+    "name": "Shakira",
+    "count": 102534161
+   },
+   {
+    "id": "shraddhakapoor",
+    "name": "Shraddha ✶",
+    "count": 93010891
+   },
+   {
+    "id": "priyankachopra",
+    "name": "Priyanka",
+    "count": 92362987
+   },
+   {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "count": 91899593
+   },
+   {
+    "id": "jennierubyjane",
+    "name": "J",
+    "count": 89187124
+   },
+   {
+    "id": "dualipa",
+    "name": "DUA LIPA",
+    "count": 88637633
+   },
+   {
+    "id": "nba",
+    "name": "NBA",
+    "count": 87479877
+   },
+   {
+    "id": "davidbeckham",
+    "name": "David Beckham",
+    "count": 87148996
+   },
+   {
+    "id": "snoopdogg",
+    "name": "snoopdogg",
+    "count": 86543164
+   },
+   {
+    "id": "aliaabhatt",
+    "name": "Alia Bhatt 💛",
+    "count": 84823963
+   },
+   {
+    "id": "roses_are_rosie",
+    "name": "ROSÉ",
+    "count": 82601209
+   },
+   {
+    "id": "bts.bighitofficial",
+    "name": "BTS official",
+    "count": 82219337
+   },
+   {
+    "id": "ronaldinho",
+    "name": "Ronaldo de Assis Moreira",
+    "count": 81490138
+   },
+   {
+    "id": "premierleague",
+    "name": "Premier League",
+    "count": 81188513
+   },
+   {
+    "id": "sooyaaa__",
+    "name": "JISOO🪐",
+    "count": 79644502
+   },
+   {
+    "id": "433",
+    "name": "433",
+    "count": 79434720
+   },
+   {
+    "id": "victoriassecret",
+    "name": "Victoria's Secret",
+    "count": 78989814
+   },
+   {
+    "id": "katrinakaif",
+    "name": "Katrina Kaif",
+    "count": 78385291
+   },
+   {
+    "id": "thv",
+    "name": "V",
+    "count": 78353231
+   },
+   {
+    "id": "deepikapadukone",
+    "name": "दीपिका पादुकोण",
+    "count": 77449275
+   },
+   {
+    "id": "khaby00",
+    "name": "Khabane Lame",
+    "count": 77309598
+   },
+   {
+    "id": "georginagio",
+    "name": "Georgina Rodríguez",
+    "count": 77198089
+   },
+   {
+    "id": "theweeknd",
+    "name": "Abel",
+    "count": 76613078
+   },
+   {
+    "id": "erling",
+    "name": "Erling Braut Haaland",
+    "count": 76018333
+   },
+   {
+    "id": "nehakakkar",
+    "name": "Neha Kakkar",
+    "count": 75471876
+   },
+   {
+    "id": "raffinagita1717",
+    "name": "Raffi Ahmad and Nagita Slavina",
+    "count": 74045185
+   },
+   {
+    "id": "karimbenzema",
+    "name": "Karim Benzema",
+    "count": 73955570
+   },
+   {
+    "id": "gigihadid",
+    "name": "Gigi Hadid",
+    "count": 73053480
+   },
+   {
+    "id": "beingsalmankhan",
+    "name": "Salman Khan",
+    "count": 72851099
+   },
+   {
+    "id": "emmawatson",
+    "name": "Emma Watson",
+    "count": 71029032
+   },
+   {
+    "id": "karolg",
+    "name": "KAROL G",
+    "count": 70474520
+   },
+   {
+    "id": "milliebobbybrown",
+    "name": "Millie Bobby Brown",
+    "count": 69933368
+   },
+   {
+    "id": "sergioramos",
+    "name": "Sergio Ramos",
+    "count": 69344766
+   },
+   {
+    "id": "tomholland2013",
+    "name": "Tom Holland",
+    "count": 68510813
+   },
+   {
+    "id": "justintimberlake",
+    "name": "Justin Timberlake",
+    "count": 68381198
+   },
+   {
+    "id": "shawnmendes",
+    "name": "Shawn Mendes",
+    "count": 68140141
+   },
+   {
+    "id": "mosalah",
+    "name": "Mohamed Salah",
+    "count": 67717214
+   },
+   {
+    "id": "psg",
+    "name": "Paris Saint-Germain",
+    "count": 67577727
+   },
+   {
+    "id": "jacquelienefernandez",
+    "name": "Jacqueline Fernandez",
+    "count": 67154847
+   },
+   {
+    "id": "marcelotwelve",
+    "name": "Marcelo Vieira",
+    "count": 67075189
+   },
+   {
+    "id": "willsmith",
+    "name": "Will Smith",
+    "count": 66901829
+   },
+   {
+    "id": "fifaworldcup",
+    "name": "FIFA World Cup",
+    "count": 66862529
+   },
+   {
+    "id": "anushkasharma",
+    "name": "AnushkaSharma1588",
+    "count": 66707256
+   },
+   {
+    "id": "urvashirautela",
+    "name": "Urvashi Rautela",
+    "count": 66423555
+   },
+   {
+    "id": "manutd",
+    "name": "Manchester United",
+    "count": 65993923
+   },
+   {
+    "id": "marvel",
+    "name": "Marvel Entertainment",
+    "count": 65968386
+   },
+   {
+    "id": "zlatan",
+    "name": "Zlatan Ibrahimović",
+    "count": 64732999
+   },
+   {
+    "id": "akshaykumar",
+    "name": "Akshay Kumar",
+    "count": 64270499
+   },
+   {
+    "id": "maluma",
+    "name": "MALUMA",
+    "count": 63721067
+   },
+   {
+    "id": "vinijr",
+    "name": "Vinicius Jr. ⚡️🇧🇷",
+    "count": 62984807
+   },
+   {
+    "id": "paulpogba",
+    "name": "Paul Labile Shakur Pogba",
+    "count": 62905343
+   },
+   {
+    "id": "zara",
+    "name": "ZARA",
+    "count": 61659108
+   },
+   {
+    "id": "chrishemsworth",
+    "name": "Chris Hemsworth",
+    "count": 61643709
+   },
+   {
+    "id": "robertdowneyjr",
+    "name": "Robert Downey Jr.",
+    "count": 61604809
+   },
+   {
+    "id": "j.m",
+    "name": "JIMIN",
+    "count": 61257178
+   },
+   {
+    "id": "camila_cabello",
+    "name": "⋆𐙚₊˚⊹♡ camila",
+    "count": 61063630
+   },
+   {
+    "id": "ladygaga",
+    "name": "Lady Gaga",
+    "count": 60922176
+   },
+   {
+    "id": "anitta",
+    "name": "Anitta 🎤",
+    "count": 60871262
+   },
+   {
+    "id": "dishapatani",
+    "name": "disha patani (paatni) 🦋",
+    "count": 60065676
+   },
+   {
+    "id": "lamineyamal",
+    "name": "Lamine Yamal",
+    "count": 59327184
    }
   ],
   "failed": false,
-  "tried": "2026-12-27T17:04:15+00:00"
+  "tried": "2026-12-27T18:23:27+00:00"
  },
  "twitch": {
-  "updated": "2026-12-27T17:04:15+00:00",
+  "updated": "2026-12-27T18:23:27+00:00",
   "list": [
    {
     "id": "kaicenat",
     "name": "KaiCenat",
-    "count": 22303500
+    "count": 22303548
    },
    {
     "id": "ibai",
     "name": "ibai",
-    "count": 20322357
+    "count": 20322335
    },
    {
     "id": "ninja",
     "name": "Ninja",
-    "count": 19207022
+    "count": 19206976
    },
    {
     "id": "auronplay",
@@ -778,224 +2053,1499 @@
    {
     "id": "rubius",
     "name": "Rubius",
-    "count": 16944776
+    "count": 16944793
    },
    {
     "id": "xqc",
     "name": "xQc",
-    "count": 12746585
+    "count": 12746647
    },
    {
     "id": "thegrefg",
     "name": "TheGrefg",
-    "count": 12367065
+    "count": 12367089
+   },
+   {
+    "id": "easyliker",
+    "name": "easyliker",
+    "count": 12300137
    },
    {
     "id": "jynxzi",
     "name": "Jynxzi",
-    "count": 11980599
+    "count": 11980714
    },
    {
     "id": "juansguarnizo",
     "name": "juansguarnizo",
-    "count": 11706756
+    "count": 11706743
    },
    {
     "id": "tfue",
     "name": "Tfue",
-    "count": 11630830
+    "count": 11630850
    },
    {
     "id": "shroud",
     "name": "shroud",
-    "count": 11278590
+    "count": 11278566
    },
    {
     "id": "elmariana",
     "name": "ElMariana",
-    "count": 11270734
+    "count": 11270756
+   },
+   {
+    "id": "edu90",
+    "name": "edu90",
+    "count": 10801652
+   },
+   {
+    "id": "elspreen",
+    "name": "ElSpreen",
+    "count": 9712888
    },
    {
     "id": "caseoh_",
     "name": "caseoh_",
-    "count": 9564471
+    "count": 9564662
    },
    {
     "id": "pokimane",
     "name": "pokimane",
-    "count": 9414500
+    "count": 9414465
    },
    {
     "id": "sodapoppin",
     "name": "sodapoppin",
-    "count": 9019065
+    "count": 9019055
+   },
+   {
+    "id": "clix",
+    "name": "Clix",
+    "count": 8789929
+   },
+   {
+    "id": "alanzoka",
+    "name": "alanzoka",
+    "count": 8372208
+   },
+   {
+    "id": "timthetatman",
+    "name": "TimTheTatman",
+    "count": 7617308
+   },
+   {
+    "id": "riotgames",
+    "name": "Riot Games",
+    "count": 7414753
+   },
+   {
+    "id": "coringa",
+    "name": "Coringa",
+    "count": 7298996
+   },
+   {
+    "id": "sypherpk",
+    "name": "SypherPK",
+    "count": 7273646
+   },
+   {
+    "id": "arigameplays",
+    "name": "AriGameplays",
+    "count": 7261053
+   },
+   {
+    "id": "myth",
+    "name": "Myth",
+    "count": 7249260
+   },
+   {
+    "id": "tommyinnit",
+    "name": "tommyinnit",
+    "count": 7200774
+   },
+   {
+    "id": "mongraal",
+    "name": "Mongraal",
+    "count": 7188292
+   },
+   {
+    "id": "rivers_gg",
+    "name": "rivers_gg",
+    "count": 7142688
+   },
+   {
+    "id": "adinross",
+    "name": "AdinRoss",
+    "count": 7113926
+   },
+   {
+    "id": "eslcs",
+    "name": "ESLCS",
+    "count": 6818461
+   },
+   {
+    "id": "nickmercs",
+    "name": "NICKMERCS",
+    "count": 6793087
+   },
+   {
+    "id": "ishowspeed",
+    "name": "IShowSpeed",
+    "count": 6752375
+   },
+   {
+    "id": "quackity",
+    "name": "Quackity",
+    "count": 6651794
+   },
+   {
+    "id": "fortnite",
+    "name": "Fortnite",
+    "count": 6613960
+   },
+   {
+    "id": "summit1g",
+    "name": "summit1g",
+    "count": 6421193
+   },
+   {
+    "id": "dream",
+    "name": "Dream",
+    "count": 6012945
+   },
+   {
+    "id": "amouranth",
+    "name": "AMOURANTH",
+    "count": 6010471
+   },
+   {
+    "id": "moistcr1tikal",
+    "name": "moistcr1tikal",
+    "count": 5993571
+   },
+   {
+    "id": "nickeh30",
+    "name": "NickEh30",
+    "count": 5988270
+   },
+   {
+    "id": "squeezie",
+    "name": "Squeezie",
+    "count": 5955104
+   },
+   {
+    "id": "its_j0schi",
+    "name": "Its_J0schi",
+    "count": 5953623
+   },
+   {
+    "id": "robleis",
+    "name": "Robleis",
+    "count": 5938789
+   },
+   {
+    "id": "montanablack88",
+    "name": "MontanaBlack88",
+    "count": 5872275
+   },
+   {
+    "id": "elded",
+    "name": "elded",
+    "count": 5675089
+   },
+   {
+    "id": "buster",
+    "name": "buster",
+    "count": 5603519
+   },
+   {
+    "id": "loltyler1",
+    "name": "loltyler1",
+    "count": 5508499
+   },
+   {
+    "id": "stableronaldo",
+    "name": "stableronaldo",
+    "count": 5499847
+   },
+   {
+    "id": "bugha",
+    "name": "Bugha",
+    "count": 5474719
+   },
+   {
+    "id": "tubbo",
+    "name": "Tubbo",
+    "count": 5240182
+   },
+   {
+    "id": "rocketleague",
+    "name": "RocketLeague",
+    "count": 4995266
+   },
+   {
+    "id": "carreraaa",
+    "name": "Carreraaa",
+    "count": 4956479
+   },
+   {
+    "id": "quackitytoo",
+    "name": "QuackityToo",
+    "count": 4940684
+   },
+   {
+    "id": "illojuan",
+    "name": "IlloJuan",
+    "count": 4936995
+   },
+   {
+    "id": "valorant",
+    "name": "VALORANT",
+    "count": 4934310
+   },
+   {
+    "id": "elraenn",
+    "name": "Elraenn",
+    "count": 4814396
+   },
+   {
+    "id": "georgenotfound",
+    "name": "GeorgeNotFound",
+    "count": 4749983
+   },
+   {
+    "id": "gotaga",
+    "name": "Gotaga",
+    "count": 4700459
+   },
+   {
+    "id": "mrsavage",
+    "name": "MrSavage",
+    "count": 4674098
+   },
+   {
+    "id": "slakuntv",
+    "name": "SLAKUNTV",
+    "count": 4670314
+   },
+   {
+    "id": "dakotaz",
+    "name": "Dakotaz",
+    "count": 4623015
+   },
+   {
+    "id": "tenz",
+    "name": "TenZ",
+    "count": 4622647
+   },
+   {
+    "id": "elxokas",
+    "name": "elxokas",
+    "count": 4451889
+   },
+   {
+    "id": "drlupo",
+    "name": "DrLupo",
+    "count": 4370937
+   },
+   {
+    "id": "fresh",
+    "name": "Fresh",
+    "count": 4360071
+   },
+   {
+    "id": "gaules",
+    "name": "Gaules",
+    "count": 4308656
+   },
+   {
+    "id": "philza",
+    "name": "Philza",
+    "count": 4282421
+   },
+   {
+    "id": "wilbursoot",
+    "name": "WilburSoot",
+    "count": 4267574
+   },
+   {
+    "id": "ranboolive",
+    "name": "RanbooLive",
+    "count": 4238146
+   },
+   {
+    "id": "missasinfonia",
+    "name": "MissaSinfonia",
+    "count": 4237041
+   },
+   {
+    "id": "s1mple",
+    "name": "s1mple",
+    "count": 4157187
+   },
+   {
+    "id": "symfuhny",
+    "name": "Symfuhny",
+    "count": 4137646
+   },
+   {
+    "id": "joe_bartolozzi",
+    "name": "Joe_Bartolozzi",
+    "count": 4115448
+   },
+   {
+    "id": "easportsfc",
+    "name": "easportsfc",
+    "count": 4103698
+   },
+   {
+    "id": "benjyfishy",
+    "name": "benjyfishy",
+    "count": 4099317
+   },
+   {
+    "id": "trymacs",
+    "name": "Trymacs",
+    "count": 4081929
+   },
+   {
+    "id": "fanum",
+    "name": "Fanum",
+    "count": 4059048
+   },
+   {
+    "id": "daequanwoco",
+    "name": "DaequanWoco",
+    "count": 4040018
+   },
+   {
+    "id": "edu90_",
+    "name": "edu90_",
+    "count": 4031974
+   },
+   {
+    "id": "casimito",
+    "name": "casimito",
+    "count": 3933394
+   },
+   {
+    "id": "bratishkinoff",
+    "name": "bratishkinOFF",
+    "count": 3870050
+   },
+   {
+    "id": "faker",
+    "name": "Faker",
+    "count": 3851084
+   },
+   {
+    "id": "coscu",
+    "name": "coscu",
+    "count": 3832534
+   },
+   {
+    "id": "ludwig",
+    "name": "Ludwig",
+    "count": 3830815
+   },
+   {
+    "id": "nobru",
+    "name": "NOBRU",
+    "count": 3789557
+   },
+   {
+    "id": "paulinholokobr",
+    "name": "PaulinhoLOKObr",
+    "count": 3735618
+   },
+   {
+    "id": "castro_1021",
+    "name": "Castro_1021",
+    "count": 3707734
+   },
+   {
+    "id": "lacy",
+    "name": "Lacy",
+    "count": 3677414
+   },
+   {
+    "id": "sykkuno",
+    "name": "Sykkuno",
+    "count": 3676530
+   },
+   {
+    "id": "cellbit",
+    "name": "Cellbit",
+    "count": 3673993
+   },
+   {
+    "id": "agent00",
+    "name": "Agent00",
+    "count": 3573101
+   },
+   {
+    "id": "staryuuki",
+    "name": "Staryuuki",
+    "count": 3555388
+   },
+   {
+    "id": "aminematue",
+    "name": "aminematue",
+    "count": 3536964
+   },
+   {
+    "id": "asmongold",
+    "name": "Asmongold",
+    "count": 3521623
+   },
+   {
+    "id": "duke",
+    "name": "Duke",
+    "count": 3496882
+   },
+   {
+    "id": "karljacobs",
+    "name": "karljacobs",
+    "count": 3485758
+   },
+   {
+    "id": "fernanfloo",
+    "name": "Fernanfloo",
+    "count": 3460064
+   },
+   {
+    "id": "deepins02",
+    "name": "deepins02",
+    "count": 3357917
+   },
+   {
+    "id": "vegetta777",
+    "name": "VEGETTA777",
+    "count": 3339485
+   },
+   {
+    "id": "rainbow6",
+    "name": "Rainbow6",
+    "count": 3326559
    }
   ],
   "failed": false,
-  "tried": "2026-12-27T17:04:15+00:00"
+  "tried": "2026-12-27T18:23:27+00:00"
  },
  "x": {
-  "updated": "2026-12-27T17:04:15+00:00",
+  "updated": "2026-12-27T18:23:27+00:00",
   "list": [
    {
     "id": "elonmusk",
     "name": "Elon Musk",
-    "count": 239327676
+    "count": 239328908
    },
    {
     "id": "BarackObama",
     "name": "Barack Obama",
-    "count": 118475995
+    "count": 118476051
    },
    {
     "id": "Cristiano",
     "name": "Cristiano Ronaldo",
-    "count": 114268368
+    "count": 114268482
    },
    {
     "id": "realDonaldTrump",
     "name": "Donald J. Trump",
-    "count": 111708606
+    "count": 111708731
    },
    {
     "id": "narendramodi",
     "name": "Narendra Modi",
-    "count": 106851218
+    "count": 106851127
    },
    {
     "id": "rihanna",
     "name": "Rihanna",
-    "count": 98690134
+    "count": 98690468
    },
    {
     "id": "NASA",
     "name": "NASA",
-    "count": 92019030
+    "count": 92019051
    },
    {
     "id": "justinbieber",
     "name": "Justin Bieber",
-    "count": 91736913
+    "count": 91737021
    },
    {
     "id": "katyperry",
     "name": "KATY PERRY",
-    "count": 89900404
+    "count": 89900505
    },
    {
     "id": "taylorswift13",
     "name": "Taylor Swift",
-    "count": 83910949
+    "count": 83911097
    },
    {
     "id": "ladygaga",
     "name": "Lady Gaga",
-    "count": 75454282
+    "count": 75454563
    },
    {
     "id": "imVkohli",
     "name": "Virat Kohli",
-    "count": 73216592
+    "count": 73217135
    },
    {
     "id": "KimKardashian",
     "name": "Kim Kardashian",
-    "count": 70809381
+    "count": 70809530
    },
    {
     "id": "YouTube",
     "name": "YouTube",
-    "count": 68573527
+    "count": 68573610
    },
    {
     "id": "neymarjr",
     "name": "Neymar Jr",
-    "count": 66203924
-   }
-  ],
-  "failed": false,
-  "tried": "2026-12-27T17:04:15+00:00"
- },
- "facebook": {
-  "updated": "2026-12-27T17:04:15+00:00",
-  "list": [
-   {
-    "id": "netflix",
-    "name": "Netflix",
-    "count": 214821021
+    "count": 66203898
    },
    {
-    "id": "Cristiano",
-    "name": "Cristiano Ronaldo",
-    "count": 173598646
+    "id": "BillGates",
+    "name": "Bill Gates",
+    "count": 65150227
    },
    {
-    "id": "facebook",
-    "name": "Facebook",
-    "count": 155262673
+    "id": "selenagomez",
+    "name": "Selena Gomez",
+    "count": 62988784
    },
    {
-    "id": "5min.crafts",
-    "name": "5-Minute Crafts",
-    "count": 150593599
+    "id": "TheEllenShow",
+    "name": "The Ellen Show",
+    "count": 62033858
    },
    {
-    "id": "MrBean",
-    "name": "Mr Bean",
-    "count": 142810135
+    "id": "CNN",
+    "name": "CNN",
+    "count": 61625604
    },
    {
-    "id": "RealMadrid",
+    "id": "X",
+    "name": "X",
+    "count": 60547014
+   },
+   {
+    "id": "cnnbrk",
+    "name": "CNN Breaking News",
+    "count": 59957370
+   },
+   {
+    "id": "espn",
+    "name": "ESPN",
+    "count": 58362606
+   },
+   {
+    "id": "PMOIndia",
+    "name": "PMO India",
+    "count": 58255260
+   },
+   {
+    "id": "KingJames",
+    "name": "LeBron James",
+    "count": 55241495
+   },
+   {
+    "id": "nytimes",
+    "name": "The New York Times",
+    "count": 53799525
+   },
+   {
+    "id": "ChampionsLeague",
+    "name": "UEFA Champions League",
+    "count": 53137661
+   },
+   {
+    "id": "BBCBreaking",
+    "name": "BBC Breaking News",
+    "count": 50162385
+   },
+   {
+    "id": "realmadrid",
     "name": "Real Madrid C.F.",
-    "count": 135680867
+    "count": 49528921
    },
    {
-    "id": "fcbarcelona",
+    "id": "jtimberlake",
+    "name": "Justin Timberlake",
+    "count": 47536745
+   },
+   {
+    "id": "BTS_twt",
+    "name": "방탄소년단",
+    "count": 47444997
+   },
+   {
+    "id": "NBA",
+    "name": "NBA",
+    "count": 47055190
+   },
+   {
+    "id": "FCBarcelona",
     "name": "FC Barcelona",
-    "count": 129572791
+    "count": 46767033
    },
    {
-    "id": "ChinaGlobalTVNetwork",
-    "name": "CGTN",
-    "count": 126114614
+    "id": "premierleague",
+    "name": "Premier League",
+    "count": 46244421
+   },
+   {
+    "id": "ddlovato",
+    "name": "Demi Lovato",
+    "count": 45924423
    },
    {
     "id": "shakira",
     "name": "Shakira",
-    "count": 125048058
+    "count": 45349696
+   },
+   {
+    "id": "bts_bighit",
+    "name": "BTS_official",
+    "count": 45308709
+   },
+   {
+    "id": "SrBachchan",
+    "name": "Amitabh Bachchan",
+    "count": 44623555
+   },
+   {
+    "id": "akshaykumar",
+    "name": "Akshay Kumar",
+    "count": 44117558
+   },
+   {
+    "id": "PlayStation",
+    "name": "PlayStation",
+    "count": 44033286
+   },
+   {
+    "id": "miley",
+    "name": "MILEY",
+    "count": 43736138
+   },
+   {
+    "id": "britneyspears",
+    "name": "Britney Spears 🌹🚀",
+    "count": 42861129
+   },
+   {
+    "id": "jimmyfallon",
+    "name": "Jimmy Fallon",
+    "count": 42797956
+   },
+   {
+    "id": "BBCWorld",
+    "name": "BBC News (World)",
+    "count": 42348331
+   },
+   {
+    "id": "BeingSalmanKhan",
+    "name": "Salman Khan",
+    "count": 42082995
+   },
+   {
+    "id": "SportsCenter",
+    "name": "SportsCenter",
+    "count": 41914145
+   },
+   {
+    "id": "SpaceX",
+    "name": "SpaceX",
+    "count": 41911781
+   },
+   {
+    "id": "iamsrk",
+    "name": "Shah Rukh Khan",
+    "count": 40020289
+   },
+   {
+    "id": "KylieJenner",
+    "name": "Kylie Jenner",
+    "count": 39755009
+   },
+   {
+    "id": "sachin_rt",
+    "name": "Sachin Tendulkar",
+    "count": 38902088
+   },
+   {
+    "id": "ManUtd",
+    "name": "Manchester United",
+    "count": 38141048
+   },
+   {
+    "id": "JoeBiden",
+    "name": "Joe Biden",
+    "count": 37674966
+   },
+   {
+    "id": "iamcardib",
+    "name": "Cardi B",
+    "count": 37476383
+   },
+   {
+    "id": "BrunoMars",
+    "name": "Bruno Mars",
+    "count": 37218723
+   },
+   {
+    "id": "NetflixBrasil",
+    "name": "Netflix Brasil",
+    "count": 37153964
+   },
+   {
+    "id": "NFL",
+    "name": "NFL",
+    "count": 36969249
+   },
+   {
+    "id": "AmitShah",
+    "name": "Amit Shah",
+    "count": 36649997
+   },
+   {
+    "id": "JLo",
+    "name": "jlo",
+    "count": 35415937
+   },
+   {
+    "id": "MrBeast",
+    "name": "MrBeast",
+    "count": 35110648
+   },
+   {
+    "id": "POTUS46Archive",
+    "name": "President Biden Archived",
+    "count": 35090952
+   },
+   {
+    "id": "Oprah",
+    "name": "Oprah Winfrey",
+    "count": 35001291
+   },
+   {
+    "id": "Drake",
+    "name": "Drizzy",
+    "count": 33843227
+   },
+   {
+    "id": "myogiadityanath",
+    "name": "Yogi Adityanath",
+    "count": 32685542
+   },
+   {
+    "id": "NiallOfficial",
+    "name": "Niall Horan",
+    "count": 32268444
+   },
+   {
+    "id": "Google",
+    "name": "Google",
+    "count": 31867489
+   },
+   {
+    "id": "KevinHart4real",
+    "name": "Kevin Hart",
+    "count": 31273108
+   },
+   {
+    "id": "wizkhalifa",
+    "name": "Wiz Khalifa",
+    "count": 31089763
+   },
+   {
+    "id": "kanyewest",
+    "name": "ye",
+    "count": 30879813
+   },
+   {
+    "id": "Harry_Styles",
+    "name": "Harry Styles.",
+    "count": 29859578
+   },
+   {
+    "id": "POTUS45",
+    "name": "President Trump 45 Archived",
+    "count": 29703237
+   },
+   {
+    "id": "LilTunechi",
+    "name": "Lil Wayne WEEZY F",
+    "count": 29559685
+   },
+   {
+    "id": "FoxNews",
+    "name": "Fox News",
+    "count": 29439048
+   },
+   {
+    "id": "netflix",
+    "name": "Netflix",
+    "count": 29374746
+   },
+   {
+    "id": "iHrithik",
+    "name": "Hrithik Roshan",
+    "count": 29347803
+   },
+   {
+    "id": "HillaryClinton",
+    "name": "Hillary Clinton",
+    "count": 29214062
+   },
+   {
+    "id": "FabrizioRomano",
+    "name": "Fabrizio Romano",
+    "count": 29151966
+   },
+   {
+    "id": "RahulGandhi",
+    "name": "Rahul Gandhi",
+    "count": 28647841
+   },
+   {
+    "id": "KendallJenner",
+    "name": "Kendall",
+    "count": 28575247
+   },
+   {
+    "id": "Louis_Tomlinson",
+    "name": "Louis Tomlinson",
+    "count": 28562966
+   },
+   {
+    "id": "rashtrapatibhvn",
+    "name": "President of India",
+    "count": 28326409
+   },
+   {
+    "id": "NatGeo",
+    "name": "National Geographic",
+    "count": 28083578
+   },
+   {
+    "id": "chrisbrown",
+    "name": "Chris Brown",
+    "count": 27719057
+   },
+   {
+    "id": "BCCI",
+    "name": "BCCI",
+    "count": 27589573
+   },
+   {
+    "id": "khloekardashian",
+    "name": "Khloé",
+    "count": 27545830
+   },
+   {
+    "id": "instagram",
+    "name": "Instagram",
+    "count": 27362631
+   },
+   {
+    "id": "BIGHIT_MUSIC",
+    "name": "BIGHIT MUSIC",
+    "count": 27162217
+   },
+   {
+    "id": "NICKIMINAJ",
+    "name": "Nicki Minaj",
+    "count": 26971359
+   },
+   {
+    "id": "FiersaBesari",
+    "name": "Fiersa Besari",
+    "count": 26728426
+   },
+   {
+    "id": "KDTrey5",
+    "name": "Kevin Durant",
+    "count": 26721510
+   },
+   {
+    "id": "LiamPayne",
+    "name": "Liam",
+    "count": 26642826
+   },
+   {
+    "id": "Reuters",
+    "name": "Reuters",
+    "count": 26469383
+   },
+   {
+    "id": "ArvindKejriwal",
+    "name": "Arvind Kejriwal",
+    "count": 26457909
+   },
+   {
+    "id": "TheEconomist",
+    "name": "The Economist",
+    "count": 26359903
+   },
+   {
+    "id": "XBOX",
+    "name": "XBOX",
+    "count": 26092891
+   },
+   {
+    "id": "ICC",
+    "name": "ICC",
+    "count": 26081137
+   },
+   {
+    "id": "zaynmalik",
+    "name": "zayn",
+    "count": 25747080
+   },
+   {
+    "id": "ChelseaFC",
+    "name": "Chelsea FC",
+    "count": 25499224
+   },
+   {
+    "id": "Tesla",
+    "name": "Tesla",
+    "count": 24902009
+   },
+   {
+    "id": "StephenCurry30",
+    "name": "Stephen Curry",
+    "count": 24651687
+   },
+   {
+    "id": "priyankachopra",
+    "name": "PRIYANKA",
+    "count": 24553427
+   },
+   {
+    "id": "LFC",
+    "name": "Liverpool FC",
+    "count": 24199675
+   }
+  ],
+  "failed": false,
+  "tried": "2026-12-27T18:23:27+00:00"
+ },
+ "facebook": {
+  "updated": "2026-12-27T18:23:27+00:00",
+  "list": [
+   {
+    "id": "netflix",
+    "name": "Netflix",
+    "count": 214827822
+   },
+   {
+    "id": "Cristiano",
+    "name": "Cristiano Ronaldo",
+    "count": 173599554
+   },
+   {
+    "id": "SamsungNZ",
+    "name": "Samsung",
+    "count": 162383564
+   },
+   {
+    "id": "facebook",
+    "name": "Facebook",
+    "count": 155235674
+   },
+   {
+    "id": "5min.crafts",
+    "name": "5-Minute Crafts",
+    "count": 150596171
+   },
+   {
+    "id": "MrBean",
+    "name": "Mr Bean",
+    "count": 142811001
+   },
+   {
+    "id": "RealMadrid",
+    "name": "Real Madrid C.F.",
+    "count": 135681571
+   },
+   {
+    "id": "fcbarcelona",
+    "name": "FC Barcelona",
+    "count": 129573226
+   },
+   {
+    "id": "ChinaGlobalTVNetwork",
+    "name": "CGTN",
+    "count": 126116842
+   },
+   {
+    "id": "shakira",
+    "name": "Shakira",
+    "count": 125047974
+   },
+   {
+    "id": "zuck",
+    "name": "Mark Zuckerberg",
+    "count": 122288375
    },
    {
     "id": "LeoMessi",
     "name": "Leo Messi",
-    "count": 117583638
+    "count": 117583900
    },
    {
     "id": "WillSmith",
     "name": "Will Smith",
-    "count": 112230217
+    "count": 112230147
    },
    {
     "id": "chinadaily",
     "name": "China Daily",
-    "count": 110283594
+    "count": 110270264
    },
    {
     "id": "youtube",
     "name": "YouTube",
-    "count": 108617442
+    "count": 108617667
    },
    {
     "id": "Meta",
     "name": "Meta",
-    "count": 107233991
+    "count": 107233157
    },
    {
     "id": "cocacola",
     "name": "Coca-Cola",
-    "count": 106839400
+    "count": 106857543
+   },
+   {
+    "id": "XinhuaNewsAgency",
+    "name": "China Xinhua News",
+    "count": 104464414
+   },
+   {
+    "id": "WWE",
+    "name": "WWE",
+    "count": 103756414
+   },
+   {
+    "id": "VinDiesel",
+    "name": "Vin Diesel",
+    "count": 101258692
+   },
+   {
+    "id": "rihanna",
+    "name": "Rihanna",
+    "count": 101069992
+   },
+   {
+    "id": "buzzfeedtasty",
+    "name": "Tasty",
+    "count": 100517262
+   },
+   {
+    "id": "LALIGA",
+    "name": "LaLiga",
+    "count": 96285934
+   },
+   {
+    "id": "ChampionsLeague",
+    "name": "UEFA Champions League",
+    "count": 96121003
+   },
+   {
+    "id": "neymarjr",
+    "name": "Neymar Jr.",
+    "count": 92050512
+   },
+   {
+    "id": "eminem",
+    "name": "Eminem",
+    "count": 91468599
+   },
+   {
+    "id": "manchesterunited",
+    "name": "Manchester United",
+    "count": 86764510
+   },
+   {
+    "id": "JustinBieber",
+    "name": "Justin Bieber",
+    "count": 85676428
+   },
+   {
+    "id": "tiktok",
+    "name": "TikTok",
+    "count": 84105577
+   },
+   {
+    "id": "PeoplesDaily",
+    "name": "People's Daily, China",
+    "count": 83957767
+   },
+   {
+    "id": "Selena",
+    "name": "Selena Gomez",
+    "count": 83077948
+   },
+   {
+    "id": "ngcpl",
+    "name": "National Geographic",
+    "count": 82839707
+   },
+   {
+    "id": "UFC",
+    "name": "UFC",
+    "count": 82262145
+   },
+   {
+    "id": "McDonalds",
+    "name": "McDonald's",
+    "count": 82202153
+   },
+   {
+    "id": "fifaworldcup",
+    "name": "FIFA World Cup",
+    "count": 79555794
+   },
+   {
+    "id": "HISTORY",
+    "name": "HISTORY",
+    "count": 77863047
+   },
+   {
+    "id": "globaltimesnews",
+    "name": "Global Times",
+    "count": 77559089
+   },
+   {
+    "id": "TaylorSwift",
+    "name": "Taylor Swift",
+    "count": 77044931
+   },
+   {
+    "id": "premierleague",
+    "name": "Premier League",
+    "count": 76671819
+   },
+   {
+    "id": "BadabunOficial",
+    "name": "Badabun",
+    "count": 74926555
+   },
+   {
+    "id": "FCBayernUS",
+    "name": "FC Bayern Munich",
+    "count": 73537513
+   },
+   {
+    "id": "JasonStatham",
+    "name": "Jason Statham",
+    "count": 72061779
+   },
+   {
+    "id": "FirstMediaBlossom",
+    "name": "Blossom",
+    "count": 70911286
+   },
+   {
+    "id": "RedBull",
+    "name": "Red Bull",
+    "count": 70875877
+   },
+   {
+    "id": "harrypotter",
+    "name": "Harry Potter",
+    "count": 69615913
+   },
+   {
+    "id": "michaeljackson",
+    "name": "Michael Jackson",
+    "count": 68269924
+   },
+   {
+    "id": "katyperry",
+    "name": "Katy Perry",
+    "count": 68220523
+   },
+   {
+    "id": "instagram",
+    "name": "Instagram",
+    "count": 67988242
+   },
+   {
+    "id": "jackie",
+    "name": "成龍 Jackie Chan",
+    "count": 67576098
+   },
+   {
+    "id": "adele",
+    "name": "Adele",
+    "count": 66991693
+   },
+   {
+    "id": "BobMarley",
+    "name": "Bob Marley",
+    "count": 66487189
+   },
+   {
+    "id": "DwayneJohnson",
+    "name": "Dwayne The Rock Johnson",
+    "count": 66265648
+   },
+   {
+    "id": "candycrushsaga",
+    "name": "Candy Crush Saga",
+    "count": 65374043
+   },
+   {
+    "id": "AdoroCinema",
+    "name": "AdoroCinema",
+    "count": 65114909
+   },
+   {
+    "id": "narendramodi",
+    "name": "Narendra Modi",
+    "count": 65087597
+   },
+   {
+    "id": "supercarblondie",
+    "name": "Supercar Blondie",
+    "count": 64749971
+   },
+   {
+    "id": "gottalentglobal",
+    "name": "Got Talent Global",
+    "count": 63961903
+   },
+   {
+    "id": "tseriesmusic",
+    "name": "T-Series",
+    "count": 62998565
+   },
+   {
+    "id": "bbcnews",
+    "name": "BBC News",
+    "count": 61919895
+   },
+   {
+    "id": "KFC",
+    "name": "KFC",
+    "count": 61794843
+   },
+   {
+    "id": "LiverpoolFC",
+    "name": "Liverpool FC",
+    "count": 61162330
+   },
+   {
+    "id": "mancity",
+    "name": "Manchester City",
+    "count": 60930297
+   },
+   {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "count": 60718906
+   },
+   {
+    "id": "jenniferlopez",
+    "name": "Jennifer Lopez",
+    "count": 60539979
+   },
+   {
+    "id": "ONEChampionship",
+    "name": "ONE Championship",
+    "count": 60425427
+   },
+   {
+    "id": "Disney",
+    "name": "Disney",
+    "count": 59693801
+   },
+   {
+    "id": "ChelseaFC",
+    "name": "Chelsea Football Club",
+    "count": 59307554
+   },
+   {
+    "id": "huaweimobile",
+    "name": "Huawei Mobile",
+    "count": 58843367
+   },
+   {
+    "id": "yrf",
+    "name": "YRF - Yash Raj Films",
+    "count": 58829562
+   },
+   {
+    "id": "barackobama",
+    "name": "Barack Obama",
+    "count": 58682091
+   },
+   {
+    "id": "CriminalCaseGame",
+    "name": "Criminal Case",
+    "count": 57956097
+   },
+   {
+    "id": "PrimeVideo",
+    "name": "Prime Video",
+    "count": 57286188
+   },
+   {
+    "id": "PSG",
+    "name": "PSG - Paris Saint-Germain",
+    "count": 57216582
+   },
+   {
+    "id": "Beckham",
+    "name": "David Beckham",
+    "count": 57161808
+   },
+   {
+    "id": "brunomars",
+    "name": "Bruno Mars",
+    "count": 56883305
+   },
+   {
+    "id": "TheFastSaga",
+    "name": "The Fast Saga",
+    "count": 56854107
+   },
+   {
+    "id": "LaRosaDeGuadalupeOf",
+    "name": "La Rosa de Guadalupe",
+    "count": 55311921
+   },
+   {
+    "id": "linkinpark",
+    "name": "Linkin Park",
+    "count": 55245057
+   },
+   {
+    "id": "ronaldinho",
+    "name": "Ronaldinho Gaúcho",
+    "count": 55039727
+   },
+   {
+    "id": "nba",
+    "name": "NBA",
+    "count": 54990386
+   },
+   {
+    "id": "beyonce",
+    "name": "Beyoncé",
+    "count": 54938305
+   },
+   {
+    "id": "IvanaAlawi",
+    "name": "Ivana Alawi",
+    "count": 54792456
+   },
+   {
+    "id": "TheSimpsons",
+    "name": "The Simpsons",
+    "count": 54725429
+   },
+   {
+    "id": "ladygaga",
+    "name": "Lady Gaga",
+    "count": 54595488
+   },
+   {
+    "id": "vonvon.me",
+    "name": "vonvon",
+    "count": 54288616
+   },
+   {
+    "id": "Sandler",
+    "name": "Adam Sandler",
+    "count": 54024893
+   },
+   {
+    "id": "johncena",
+    "name": "John Cena",
+    "count": 53606879
+   },
+   {
+    "id": "priyankachopra",
+    "name": "Priyanka Chopra",
+    "count": 53268730
+   },
+   {
+    "id": "thedodosite",
+    "name": "The Dodo",
+    "count": 52051418
+   },
+   {
+    "id": "virat.kohli",
+    "name": "Virat Kohli",
+    "count": 51990365
+   },
+   {
+    "id": "BeingSalmanKhan",
+    "name": "Salman Khan",
+    "count": 51554970
+   },
+   {
+    "id": "dharmannofficial",
+    "name": "Dhar Mann",
+    "count": 51081523
+   },
+   {
+    "id": "AKON",
+    "name": "AKON",
+    "count": 51002552
+   },
+   {
+    "id": "Arsenal",
+    "name": "Arsenal",
+    "count": 50754333
+   },
+   {
+    "id": "pitbull",
+    "name": "Pitbull",
+    "count": 50518187
+   },
+   {
+    "id": "usher",
+    "name": "Usher",
+    "count": 50450871
+   },
+   {
+    "id": "ideasen5minutos",
+    "name": "Ideas en 5 minutos",
+    "count": 50446778
+   },
+   {
+    "id": "snoopdogg",
+    "name": "Snoop Dogg",
+    "count": 50424743
+   },
+   {
+    "id": "icc",
+    "name": "ICC - International Cricket Council",
+    "count": 50378374
+   },
+   {
+    "id": "cctvcom.ar",
+    "name": "CCTV",
+    "count": 50262389
    }
   ],
   "failed": false,
-  "tried": "2026-12-27T17:04:15+00:00"
+  "tried": "2026-12-27T18:23:27+00:00"
  }
 }
