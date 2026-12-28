@@ -38,6 +38,8 @@
   .mic.on { background: #fff; } .mic.on svg { animation: hear 1s ease-in-out infinite alternate; } @keyframes hear { to { transform: scale(1.3); } }
   @media (prefers-reduced-motion: reduce) { .mic.on svg { animation: none; } }
   .about .heard { min-height: 1.4em; color: #fff; font-weight: 650; } .heard:empty { display: none; }
+  .byhand { margin-top: 10px; } .byhand label { display: block; margin-bottom: 8px; font-weight: 650; } .byhand div { display: flex; gap: 6px; }
+  .byhand input { flex: 1; min-width: 0; } .byhand button { min-height: 50px; padding: 0 20px; border: 0; background: var(--yellow); color: var(--night); font: inherit; font-weight: 800; cursor: pointer; }
   ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
   /* The strip behind each row is as long as the account is big, compared with number one. */
   li a { position: relative; display: grid; grid-template-columns: 2.9em minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 62px; padding: 8px 14px 8px 12px; background: var(--deep); color: #fff; text-decoration: none; isolation: isolate; }
@@ -198,35 +200,58 @@
     });
     icon.setAttribute('viewBox', '0 0 24 24'); icon.setAttribute('aria-hidden', 'true');
     b.type = 'button'; b.append(icon, label); heard.setAttribute('role', 'status');
+    // When a phone will not listen, there is a box. The microphone on the phone's own keyboard works there too.
+    var form = el('form', 'byhand'), ask = el('label', '', 'Type a number, or tap the microphone on your keyboard and say it.'), box = el('input'), line = el('div'), go = el('button', '', 'Open'), before = 0, soon;
+    form.hidden = true; box.type = 'text'; box.id = 'byhand'; ask.htmlFor = 'byhand'; box.autocomplete = 'off'; box.enterKeyHint = 'go'; line.append(box, go); form.append(ask, line);
+    function openNumber(n) { box.value = ''; before = 0; box.blur(); rest(); learn(p, list[n - 1], n); }
+    function inBox() { clearTimeout(soon); var n = spokenNumber(box.value); if (n >= 1 && n <= list.length) openNumber(n); else heard.textContent = 'That is not ' + range + '.'; }
+    form.addEventListener('submit', function (e) { e.preventDefault(); inBox(); });
+    box.addEventListener('input', function () {
+      clearTimeout(soon);
+      // A spoken number arrives in one go, so then nobody has to press Open. A typed one comes letter by letter.
+      if (box.value.length - before > 1 && spokenNumber(box.value) !== null) soon = setTimeout(function () { if (form.isConnected && !more.open) inBox(); }, 1200);
+      before = box.value.length;
+    });
+    var range = 'a number from 1 to ' + list.length;
     function rest(text) { stopListening(); b.classList.remove('on'); label.textContent = 'Say a number'; heard.textContent = text || ''; }
+    function failed(text) { rest(text); form.hidden = false; }
     b.addEventListener('click', function () {
       if (ears) return rest();
-      var Listen = window.SpeechRecognition || window.webkitSpeechRecognition, range = 'a number from 1 to ' + list.length;
-      if (!Listen) return rest('This browser cannot listen. Try BIG in Chrome or Safari.');
-      var mine = ears = new Listen();
-      mine.lang = 'en-US'; mine.maxAlternatives = 5; mine.interimResults = false; mine.continuous = false;
-      mine.onresult = function (e) {
+      var Listen = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!Listen) { failed('Listening does not work here, but this does:'); box.focus(); return; }
+      var mine = ears = new Listen(), said = [];
+      mine.lang = 'en-US'; mine.maxAlternatives = 5; mine.interimResults = true; mine.continuous = false;
+      function later(ms) { clearTimeout(mine.timer); mine.timer = setTimeout(finish, ms); }
+      function finish() {
         if (ears !== mine) return;
-        var said = Array.prototype.map.call(e.results[0], function (r) { return r.transcript; }), n = said.map(spokenNumber).filter(function (x) { return x !== null; });
+        if (!said.length) return failed('We did not hear a number. Try again, or use the box.');
+        var n = said.map(spokenNumber).filter(function (x) { return x !== null; });
         var good = n.find(function (x) { return x >= 1 && x <= list.length; });
         // The first guess decides: when that is 200, we do not open another number instead.
         if (n.length && spokenNumber(said[0]) === n[0] && n[0] !== good) good = undefined;
-        if (good) { rest(); learn(p, list[good - 1], good); }
-        else rest('We heard "' + said[0].trim() + '". Say ' + range + '.');
+        if (good) openNumber(good); else failed('We heard "' + said[0].trim() + '". Say ' + range + ', or use the box.');
+      }
+      mine.onresult = function (e) {
+        if (ears !== mine) return;
+        var last = e.results[e.results.length - 1], words = Array.prototype.map.call(last, function (x) { return x.transcript; });
+        if (words.length && words[0].trim()) said = words;
+        // Some phones never send a final answer. So when nothing new comes for a while, we use what we have.
+        if (last.isFinal) finish(); else later(1500);
       };
       mine.onerror = function (e) {
         if (ears !== mine) return;
-        rest({ 'not-allowed': 'The microphone is not allowed. You can allow it for BIG in the settings of your browser or phone.',
-          'service-not-allowed': 'Listening does not work here. Try BIG in the normal browser instead of the installed app.',
-          'audio-capture': 'We did not find a microphone.', network: 'Listening needs the internet. Check your connection and try again.' }[e.error] || 'We did not hear a number. Press the button and try again.');
+        if (said.length) return finish();
+        failed({ 'not-allowed': 'The microphone is not allowed here. You can use the box instead.',
+          'service-not-allowed': 'Listening does not work in this app, but this does:',
+          'audio-capture': 'We did not find a microphone. You can use the box instead.', network: 'Listening did not get a connection. You can use the box instead.' }[e.error] || 'We did not hear a number. Try again, or use the box.');
       };
-      mine.onend = function () { if (ears === mine) rest('We did not hear a number. Press the button and try again.'); };
+      mine.onend = finish;
       b.classList.add('on'); label.textContent = 'Listening...'; heard.textContent = 'Say ' + range + '.';
-      // Some phones never say that they stopped listening. Asking for permission can take a while, so the clock starts after that.
-      mine.onstart = function () { mine.timer = setTimeout(function () { if (ears === mine) rest('We did not hear a number. Press the button and try again.'); }, 12000); };
-      try { mine.start(); } catch (x) { rest('Listening did not start. Try again.'); }
+      // Some phones never start, or never say that they stopped.
+      later(20000); mine.onstart = function () { later(12000); };
+      try { mine.start(); } catch (x) { failed('Listening did not start. You can use the box instead.'); }
     });
-    return [b, heard];
+    return [b, heard, form];
   }
   function empty(title, text) { var box = el('div', 'empty'); box.append(el('strong', '', title), text); return box; }
 
@@ -279,9 +304,31 @@
     s.onerror = function () { data = {}; panel.replaceChildren(empty('The lists did not load', 'Check your internet connection and open BIG again.')); };
     document.body.append(s);
   }
+  function getData() { return fetch('data.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); }); }
+  // An installed app can stay open for days. So when somebody comes back, we look for a newer page and newer lists.
+  var code = document.currentScript.textContent, look = document.querySelector('style').textContent, checked = 0;
+  function busy() { return more.open || ears || search.value || /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName); }
+  function freshen(first) {
+    if (Date.now() - checked < 60000) return;
+    checked = Date.now();
+    fetch('./', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(); return r.text(); }).then(function (page) {
+      page = page.replace(/\r\n/g, '\n');
+      var last = 0; try { last = Number(sessionStorage.getItem('big-reload')) || 0; } catch (e) { return; }
+      // At most one reload in ten minutes, so it can never go round in circles.
+      if (page.indexOf('<h1>BIG</h1>') > 0 && (page.indexOf(code) < 0 || page.indexOf(look) < 0) && Date.now() - last > 600000) {
+        if (busy()) { checked = 0; return; }
+        sessionStorage.setItem('big-reload', String(Date.now())); location.reload(); return;
+      }
+      if (!first) return getData().then(function (d) { if (!busy() && JSON.stringify(d) !== JSON.stringify(data)) ready(d); });
+    }).catch(function () { /* no internet: what we have stays */ });
+  }
   draw();
   if (location.protocol === 'file:') fallback();
-  else fetch('data.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); }).then(ready).catch(fallback);
+  else {
+    getData().then(ready).catch(fallback); freshen(true);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) freshen(); });
+    addEventListener('pageshow', function (e) { if (e.persisted) freshen(); });
+  }
 })();
 </script>
 </body>
