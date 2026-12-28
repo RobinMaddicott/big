@@ -66,12 +66,12 @@
 
   function load() {
     main.disabled = true; main.textContent = 'Getting the listener. This can take a few minutes...'; var from = Date.now();
-    var s = document.createElement('script'); s.src = 'vosk.js';
+    var s = document.createElement('script'); s.src = '../voice/vosk.js';
     s.onerror = function () { fail('The listener did not download.'); };
     s.onload = function () {
       // The full address, because the tool looks for a short one in the wrong folder.
       new Promise(function (good, bad) {
-        var m = new window.Vosk.Model(new URL('model.tar.gz', location.href).href);
+        var m = new window.Vosk.Model(new URL('../voice/model.tar.gz', location.href).href);
         m.on('load', function (x) { if (x.result) good(m); else bad(new Error('the model did not load')); });
         m.on('error', function (x) { m.terminate(); bad(new Error(x.error)); });
       }).then(function (m) {

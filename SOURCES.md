@@ -39,7 +39,7 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
   numbers, so they cost nothing extra. Instagram does not let other websites show its pictures, and TikTok's links stop working
   after a while. Then the app shows the first letter of the name.
 
-## Voice test (28 December 2026)
+## Say a number (28 December 2026)
 - Tool: vosk-browser 0.0.8 (Apache 2.0) with `vosk-model-small-en-us-0.15` from alphacephei.com. Together about 47 MB. The sound stays on the phone.
 - `get-files.sh` downloads them when the website is made, and refuses a file that is not exactly the one we checked.
-- Tried with two computer voices, normal and higher: 398 of 398 numbers right. Real voices on a real iPhone still have to be tried.
+- Tried with two computer voices, normal and higher: 398 of 398 numbers right. Isaac's own voice in the iPhone app: 10 of 10.

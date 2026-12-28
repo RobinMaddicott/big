@@ -84,7 +84,7 @@
     <p>We compare at least 120 very big accounts on each platform, and show the top 100. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
     <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
     <p>Learn more: the descriptions come from Wikipedia. A picture is loaded from Wikipedia or from the platform when you open it.</p>
-    <p>Say a number: your browser turns your voice into text, and may send the sound to its maker (such as Google or Apple) to do that. BIG never gets or keeps the sound.</p>
+    <p>Say a number: BIG listens on your own device, and your voice is not sent anywhere. The microphone goes off after two minutes, or when you leave BIG. The listener is <a href="https://github.com/ccoreilly/vosk-browser">Vosk</a>, and it stays on your device after the first download.</p>
   </footer>
 </div>
 <dialog id="more" aria-labelledby="more-name"></dialog>
@@ -169,7 +169,6 @@
       pic.src = img;
     });
   }
-  more.addEventListener('close', function () { if (!search.value) renew(); });
   more.addEventListener('click', function (e) { if (e.target === more) more.close(); });
   // What somebody said, as a whole number, or null when we are not sure. "forty two", "42", "number 42" and "for" (4) all work.
   function spokenNumber(said) {
@@ -192,17 +191,62 @@
     if (n.length === 2 && n[0] > 0 && n[0] < 10 && n[1] < 10) return n[0] * 10 + n[1];
     return null;
   }
-  var ears = null, used = false, back = null;
-  // In an app on the home screen of an iPhone, listening works once and is deaf after that (WebKit bug 321436).
-  // So there the page starts fresh after every time the microphone was on. The tab and the place on the list stay.
-  try { back = JSON.parse(sessionStorage.getItem('big-back')); sessionStorage.removeItem('big-back'); } catch (e) { /* fine without */ }
-  if (back) history.scrollRestoration = 'manual';
-  function renew(note, misses) {
-    if (!used || navigator.standalone !== true || navigator.onLine === false) return false;
-    try { sessionStorage.setItem('big-back', JSON.stringify({ y: scrollY, note: note || '', misses: misses || 0 })); } catch (e) { return false; }
-    used = false; stopListening(); location.reload(); return true;
+  // The listener is Vosk. It works on the phone itself, so no sound is sent anywhere. (The browser's own listener went deaf in the
+  // iPhone app, WebKit bug 321436.) Its files are 47 MB: they are downloaded once, after asking, and the browser keeps them.
+  var ears = null, vox = { model: null, coming: null, sound: null, stream: null, node: null, rec: null, told: false };
+  var phrases = (function () {
+    var ones = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '), all = ['one hundred', 'a hundred', 'hundred', 'number', '[unk]'];
+    'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ').forEach(function (t) { all.push(t); ones.slice(0, 9).forEach(function (o) { all.push(t + ' ' + o); }); });
+    return JSON.stringify(ones.concat(all));
+  })();
+  function hasVoice() { try { return localStorage.getItem('big-voice') === '1'; } catch (e) { return false; } }
+  function getVoice() {
+    if (vox.coming) return vox.coming;
+    vox.coming = new Promise(function (good, bad) {
+      if (window.Vosk) return good();
+      var s = el('script'); s.src = 'voice/vosk.js'; s.onload = good; s.onerror = function () { s.remove(); bad(new Error('no tool')); }; document.body.append(s);
+    }).then(function () {
+      return new Promise(function (good, bad) {
+        // The full address, because the tool looks for a short one in the wrong folder.
+        var m = new window.Vosk.Model(new URL('voice/model.tar.gz', location.href).href);
+        m.on('load', function (x) { if (x.result) good(m); else bad(new Error('no model')); });
+        m.on('error', function (x) { m.terminate(); bad(new Error(x.error)); });
+      });
+    }).then(function (m) { vox.model = m; try { localStorage.setItem('big-voice', '1'); } catch (e) { /* then we ask again next time */ } });
+    vox.coming.catch(function () { vox.coming = null; });
+    return vox.coming;
   }
-  function stopListening() { var e = ears; ears = null; if (e) { clearTimeout(e.timer); if (!e.over) try { e.abort(); } catch (x) { /* already stopped */ } } }
+  // The microphone stays on for two minutes, because an iPhone can go deaf when it is switched on again and again.
+  function micOff() {
+    clearTimeout(vox.idle);
+    if (vox.node) { vox.node.onaudioprocess = null; vox.node.source.disconnect(); vox.node.disconnect(); vox.node = null; }
+    if (vox.stream) vox.stream.getTracks().forEach(function (t) { t.stop(); });
+    vox.stream = null;
+  }
+  function micOn() {
+    var track = vox.stream && vox.stream.getAudioTracks()[0], sound = vox.sound;
+    clearTimeout(vox.idle);
+    if (track && track.readyState === 'live' && !track.muted) return Promise.resolve();
+    micOff();
+    return navigator.mediaDevices.getUserMedia({ video: false, audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } }).then(function (stream) {
+      var node = sound.createScriptProcessor(4096, 1, 1);
+      micOff(); vox.stream = stream; vox.node = node;
+      node.onaudioprocess = function (e) {
+        if (!ears || !ears.rec) return;
+        var bits = new Float32Array(e.inputBuffer.getChannelData(0));
+        if (!ears.sound) ears.sound = bits.some(function (x) { return x !== 0; });
+        try { ears.rec.acceptWaveformFloat(bits, sound.sampleRate); } catch (x) { /* the clock ends it */ }
+      };
+      node.source = sound.createMediaStreamSource(stream); node.source.connect(node); node.connect(sound.destination);
+    });
+  }
+  function newSound() { vox.sound = new (window.AudioContext || window.webkitAudioContext)(); }
+  function stopListening() {
+    var e = ears; ears = null;
+    if (e) { clearTimeout(e.timer); clearTimeout(e.check); }
+    if (vox.stream) { clearTimeout(vox.idle); vox.idle = setTimeout(micOff, 120000); }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.hidden && vox.stream) { if (ears) ears.quit(); micOff(); } });
   function micButton(p, list) {
     var b = el('button', 'mic'), icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), label = el('span', '', 'Say a number'), heard = el('p', 'heard');
     [['rect', { x: 8.5, y: 2, width: 7, height: 12, rx: 3.5 }], ['path', { d: 'M5 11a7 7 0 0 0 14 0M12 18v4M8.5 22h7' }]].forEach(function (s) {
@@ -225,64 +269,54 @@
     var range = 'a number from 1 to ' + list.length;
     function rest(text) { stopListening(); b.classList.remove('on'); label.textContent = 'Say a number'; heard.textContent = text || ''; }
     function failed(text) { rest(text); form.hidden = false; }
-    var tries = 0, misses = back ? back.misses : 0;
-    if (back && back.note) { heard.textContent = back.note; form.hidden = misses < 2; }
-    // iPhones have a bug in apps on the home screen: listening starts, but goes deaf and never answers (WebKit bug 321436).
-    // So we notice silence ourselves and start again with a fresh listener, three times. Then the box comes.
-    function again(text) {
-      if (renew(text + (misses ? ' Try again, or use the box.' : ' Press the button and try again.'), misses + 1)) return;
-      if (tries >= 3) return failed(text + ' You can use the box. Closing BIG and opening it again can help too.');
-      stopListening(); label.textContent = 'One moment...'; b.classList.remove('on'); heard.textContent = text + ' Trying again.';
-      ears = { over: true, timer: setTimeout(listen, 400) };
+    function listen(mine, again) {
+      return micOn().then(function () {
+        if (ears !== mine) return stopListening();
+        if (vox.rec) vox.rec.remove();
+        var rec = vox.rec = mine.rec = new vox.model.KaldiRecognizer(vox.sound.sampleRate, phrases);
+        function clock(ms) { clearTimeout(mine.timer); mine.timer = setTimeout(function () { failed('We did not hear a number. Try again, or use the box.'); }, ms); }
+        rec.on('partialresult', function (m) {
+          var words = ears === mine && mine.rec === rec && m.result.partial.replace(/\[unk\]/g, '').trim();
+          if (words) heard.textContent = 'Hearing: ' + words;
+        });
+        rec.on('result', function (m) {
+          if (ears !== mine || mine.rec !== rec || !m.result.text) return;
+          var n = spokenNumber(m.result.text.replace(/\[unk\]/g, ' '));
+          if (n >= 1 && n <= list.length) return openNumber(n);
+          heard.textContent = 'That was not ' + range + '. Say it again.'; clock(8000);
+        });
+        b.classList.add('on'); label.textContent = 'Speak now'; heard.textContent = 'Say ' + range + '.'; clock(10000);
+        // Complete silence, not even a little noise, means that the microphone is deaf. Then we switch everything on again, once.
+        clearTimeout(mine.check);
+        mine.check = setTimeout(function () {
+          if (ears !== mine || mine.sound) return;
+          if (again) return failed('The microphone gives no sound. Close BIG and open it again, or use the box.');
+          b.classList.remove('on'); label.textContent = 'One moment...'; clearTimeout(mine.timer);
+          micOff(); vox.sound.close(); newSound(); vox.sound.resume(); listen(mine, true).catch(noMic);
+        }, 2500);
+      });
     }
-    function listen() {
-      var Listen = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!Listen) { failed('Listening does not work here, but this does:'); box.focus(); return; }
-      var mine = ears = new Listen(), said = [];
-      tries++;
-      mine.lang = 'en-US'; mine.maxAlternatives = 5; mine.interimResults = true; mine.continuous = false;
-      function later(ms) { clearTimeout(mine.timer); mine.timer = setTimeout(finish, ms); }
-      function speak() { // only now the microphone is really on
-        if (ears !== mine || b.classList.contains('on')) return;
-        used = true; b.classList.add('on'); label.textContent = 'Speak now'; heard.textContent = 'Say ' + range + '.'; later(6000);
-      }
-      function finish() {
-        if (ears !== mine) return;
-        if (!said.length) return again('We did not hear a number.');
-        var n = said.map(spokenNumber).filter(function (x) { return x !== null; });
-        var good = n.find(function (x) { return x >= 1 && x <= list.length; });
-        // The first guess decides: when that is 200, we do not open another number instead.
-        if (n.length && spokenNumber(said[0]) === n[0] && n[0] !== good) good = undefined;
-        if (good) openNumber(good); else again('We heard "' + said[0].trim() + '", but we need ' + range + '.');
-      }
-      mine.onstart = function () { if (ears === mine) { clearTimeout(mine.timer); mine.timer = setTimeout(speak, 800); } };
-      mine.onaudiostart = speak;
-      mine.onspeechstart = function () { if (ears === mine && !said.length) { speak(); later(7000); } };
-      mine.onresult = function (e) {
-        if (ears !== mine) return;
-        var last = e.results[e.results.length - 1], words = Array.prototype.map.call(last, function (x) { return x.transcript; });
-        if (words.length && words[0].trim()) said = words;
-        // Some phones never send a final answer. So when nothing new comes for a while, we use what we have.
-        if (last.isFinal) finish(); else later(1500);
-      };
-      mine.onerror = function (e) {
-        mine.over = true;
-        if (ears !== mine) return;
-        if (said.length) return finish();
-        var stop = { 'not-allowed': 'The microphone is not allowed here. You can use the box instead.',
-          'service-not-allowed': 'Listening does not work in this app, but this does:',
-          'audio-capture': 'We did not find a microphone. You can use the box instead.' }[e.error];
-        if (stop) failed(stop); else again(e.error === 'network' ? 'Listening did not get a connection.' : 'We did not hear a number.');
-      };
-      mine.onend = function () { mine.over = true; finish(); };
-      b.classList.remove('on'); label.textContent = 'One moment...';
-      later(20000); // long, because the phone can ask for permission first
-      try { mine.start(); } catch (x) { mine.over = true; again('Listening did not start.'); }
-    }
+    function noMic(e) { failed(e && e.name === 'NotAllowedError' ? 'The microphone is not allowed. You can allow it in the settings of your phone or browser, or use the box.' : 'The microphone did not start. Try again, or use the box.'); }
     b.addEventListener('click', function () {
-      if (ears) { rest(); renew(); return; }
-      if (renew('Press the button once more.')) return;
-      tries = 0; form.hidden = true; heard.textContent = ''; listen();
+      if (ears) return rest();
+      if (location.protocol === 'file:' || !navigator.mediaDevices || !window.WebAssembly || !(window.AudioContext || window.webkitAudioContext)) {
+        failed(location.protocol === 'file:' ? 'Listening only works on the website, but this works here:' : 'Listening does not work here, but this does:'); box.focus(); return;
+      }
+      form.hidden = true;
+      if (!vox.model && !vox.coming && !hasVoice() && !vox.told) {
+        vox.told = true; label.textContent = 'Get the listener';
+        heard.textContent = 'The first time, BIG has to download its listener. It is 47 MB, so use Wi-Fi. Press the button again to start.'; return;
+      }
+      var mine = ears = { quit: rest }, first = !vox.model && !hasVoice();
+      label.textContent = first ? 'Downloading...' : 'One moment...'; heard.textContent = first ? 'This can take a few minutes. Keep BIG open.' : '';
+      // The sound must be switched on straight from the press, or an iPhone refuses.
+      if (!vox.sound || vox.sound.state === 'closed') newSound();
+      var awake = vox.sound.resume();
+      getVoice().then(function () {
+        if (ears !== mine) return;
+        if (first) return rest('The listener is ready. Press the button and say a number.');
+        return Promise.resolve(awake).then(function () { return listen(mine, false); }).catch(function (e) { if (ears === mine) noMic(e); });
+      }, function () { if (ears === mine) failed('The listener did not download. Check your internet connection and try again, or use the box.'); });
     });
     return [b, heard, form];
   }
@@ -316,7 +350,6 @@
   }
   function choose(id, focus) {
     now = id; search.value = ''; try { history.replaceState(null, '', '#' + id); } catch (e) { /* fine without */ }
-    if (renew()) return;
     draw(); if (focus) document.getElementById('tab-' + id).focus();
     var top = document.querySelector('header').offsetHeight; if (scrollY > top) scrollTo(0, top);
   }
@@ -331,7 +364,7 @@
   });
   search.addEventListener('input', draw);
 
-  function ready(d) { data = d; draw(); if (back) { scrollTo(0, back.y); back = null; } }
+  function ready(d) { data = d; draw(); }
   function fallback() {
     var s = el('script'); s.src = 'data.js';
     s.onload = function () { ready(window.BIG_DATA || {}); };

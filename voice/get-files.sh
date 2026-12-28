@@ -1,7 +1,7 @@
 #!/bin/sh
-# Gets the listening tool (vosk-browser, Apache 2.0) and its small English model, and puts them next to the test page.
+# Gets the listening tool (vosk-browser, Apache 2.0) and its small English model, and puts them in a folder.
 # They are big, so they are not in the repo. A file that is not exactly the one we checked is refused.
-# Run: sh voice-test/get-files.sh <folder>
+# Run: sh voice/get-files.sh <folder>
 set -eu
 to=$1; work=$(mktemp -d); trap 'rm -rf "$work"' EXIT
 curl -fsSL --retry 2 -m 120 -o "$work/tool.tgz" https://registry.npmjs.org/vosk-browser/-/vosk-browser-0.0.8.tgz
