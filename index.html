@@ -169,6 +169,7 @@
       pic.src = img;
     });
   }
+  more.addEventListener('close', function () { if (!search.value) renew(); });
   more.addEventListener('click', function (e) { if (e.target === more) more.close(); });
   // What somebody said, as a whole number, or null when we are not sure. "forty two", "42", "number 42" and "for" (4) all work.
   function spokenNumber(said) {
@@ -191,7 +192,16 @@
     if (n.length === 2 && n[0] > 0 && n[0] < 10 && n[1] < 10) return n[0] * 10 + n[1];
     return null;
   }
-  var ears = null;
+  var ears = null, used = false, back = null;
+  // In an app on the home screen of an iPhone, listening works once and is deaf after that (WebKit bug 321436).
+  // So there the page starts fresh after every time the microphone was on. The tab and the place on the list stay.
+  try { back = JSON.parse(sessionStorage.getItem('big-back')); sessionStorage.removeItem('big-back'); } catch (e) { /* fine without */ }
+  if (back) history.scrollRestoration = 'manual';
+  function renew(note, misses) {
+    if (!used || navigator.standalone !== true || navigator.onLine === false) return false;
+    try { sessionStorage.setItem('big-back', JSON.stringify({ y: scrollY, note: note || '', misses: misses || 0 })); } catch (e) { return false; }
+    used = false; stopListening(); location.reload(); return true;
+  }
   function stopListening() { var e = ears; ears = null; if (e) { clearTimeout(e.timer); if (!e.over) try { e.abort(); } catch (x) { /* already stopped */ } } }
   function micButton(p, list) {
     var b = el('button', 'mic'), icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), label = el('span', '', 'Say a number'), heard = el('p', 'heard');
@@ -215,10 +225,12 @@
     var range = 'a number from 1 to ' + list.length;
     function rest(text) { stopListening(); b.classList.remove('on'); label.textContent = 'Say a number'; heard.textContent = text || ''; }
     function failed(text) { rest(text); form.hidden = false; }
-    var tries = 0;
+    var tries = 0, misses = back ? back.misses : 0;
+    if (back && back.note) { heard.textContent = back.note; form.hidden = misses < 2; }
     // iPhones have a bug in apps on the home screen: listening starts, but goes deaf and never answers (WebKit bug 321436).
     // So we notice silence ourselves and start again with a fresh listener, three times. Then the box comes.
     function again(text) {
+      if (renew(text + (misses ? ' Try again, or use the box.' : ' Press the button and try again.'), misses + 1)) return;
       if (tries >= 3) return failed(text + ' You can use the box. Closing BIG and opening it again can help too.');
       stopListening(); label.textContent = 'One moment...'; b.classList.remove('on'); heard.textContent = text + ' Trying again.';
       ears = { over: true, timer: setTimeout(listen, 400) };
@@ -232,7 +244,7 @@
       function later(ms) { clearTimeout(mine.timer); mine.timer = setTimeout(finish, ms); }
       function speak() { // only now the microphone is really on
         if (ears !== mine || b.classList.contains('on')) return;
-        b.classList.add('on'); label.textContent = 'Speak now'; heard.textContent = 'Say ' + range + '.'; later(6000);
+        used = true; b.classList.add('on'); label.textContent = 'Speak now'; heard.textContent = 'Say ' + range + '.'; later(6000);
       }
       function finish() {
         if (ears !== mine) return;
@@ -268,7 +280,8 @@
       try { mine.start(); } catch (x) { mine.over = true; again('Listening did not start.'); }
     }
     b.addEventListener('click', function () {
-      if (ears) return rest();
+      if (ears) { rest(); renew(); return; }
+      if (renew('Press the button once more.')) return;
       tries = 0; form.hidden = true; heard.textContent = ''; listen();
     });
     return [b, heard, form];
@@ -303,6 +316,7 @@
   }
   function choose(id, focus) {
     now = id; search.value = ''; try { history.replaceState(null, '', '#' + id); } catch (e) { /* fine without */ }
+    if (renew()) return;
     draw(); if (focus) document.getElementById('tab-' + id).focus();
     var top = document.querySelector('header').offsetHeight; if (scrollY > top) scrollTo(0, top);
   }
@@ -317,7 +331,7 @@
   });
   search.addEventListener('input', draw);
 
-  function ready(d) { data = d; draw(); }
+  function ready(d) { data = d; draw(); if (back) { scrollTo(0, back.y); back = null; } }
   function fallback() {
     var s = el('script'); s.src = 'data.js';
     s.onload = function () { ready(window.BIG_DATA || {}); };

@@ -15,8 +15,9 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - **Learn more** never guesses who somebody is: a description belongs to the exact account ID, or to a page checked by hand
   (`"wiki"` in `accounts.json`). Without one the app says so. Always show where the text and the picture come from.
 - **Say a number** uses the browser's own speech recognition: free, no key, and BIG never gets the sound. It opens nothing when it is
-  not sure of the number. Isaac wants it to listen directly, also in the iPhone app. There
-  it can go deaf (WebKit bug 321436), so it tries three times with a fresh listener and then shows a number box.
+  not sure of the number. Isaac wants it to listen directly, also in the iPhone app.
+  There it works once per page load and is deaf after that (WebKit bug 321436), so the page reloads after each use (`renew`).
+  Elsewhere it tries three times. After misses a number box appears.
 - YouTube's rules: numbers older than 30 days are removed, and the page links to the YouTube terms.
 - Bold blue and yellow, big "BIG". No platform logos. No emojis. Names go on the page with `textContent`.
 
