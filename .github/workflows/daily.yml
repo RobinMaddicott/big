@@ -47,6 +47,18 @@ jobs:
         run: |
           mkdir -p _site
           cp -r index.html data.json data.js about.js manifest.webmanifest icons _site/
+      # The voice test page is an extra. When its files do not arrive, BIG still goes online.
+      - uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: voice-files
+          key: voice-${{ hashFiles('voice-test/get-files.sh') }}
+      - name: Add the voice test page
+        continue-on-error: true
+        run: |
+          [ -f voice-files/model.tar.gz ] || sh voice-test/get-files.sh voice-files
+          mkdir -p _site/voice-test
+          cp voice-files/vosk.js voice-files/model.tar.gz voice-test/index.html voice-test/manifest.webmanifest _site/voice-test/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

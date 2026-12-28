@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>BIG voice test</title>
+<meta name="theme-color" content="#1230e6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<style>
+  * { box-sizing: border-box; } html { background: #1230e6; color-scheme: dark; }
+  body { max-width: 520px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) 18px 40px; color: #fff; font: 500 1.05rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1 { margin: 0; color: #ffdd00; font-size: 1.8rem; font-weight: 900; line-height: 1.1; } p { margin: 12px 0; }
+  .card { margin: 18px 0; padding: 18px; background: #0a1c9c; text-align: center; } .card p { margin: 0; }
+  #target { font: 900 6rem/1.1 "Arial Black", "Helvetica Neue", system-ui, sans-serif; color: #ffdd00; } #heard { min-height: 1.5em; font-weight: 700; }
+  button { width: 100%; min-height: 60px; border: 0; background: #ffdd00; color: #060f52; font: inherit; font-size: 1.2rem; font-weight: 800; cursor: pointer; touch-action: manipulation; }
+  button:disabled { background: #0a1c9c; color: #dfe5ff; } button.on { background: #fff; } button + button { margin-top: 10px; } :focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  #second { min-height: 48px; background: #060f52; color: #ffdd00; font-size: 1rem; }
+  #bar { height: 18px; margin: 14px 0; background: #060f52; } #bar div { width: 0; height: 100%; background: #ffdd00; }
+  #scores { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 16px 0; padding: 0; } #scores li { padding: 8px 2px; background: #0a1c9c; text-align: center; font-size: .95rem; } #scores .good { background: #ffdd00; color: #060f52; font-weight: 800; }
+  #facts { color: #dfe5ff; font-size: .82rem; overflow-wrap: anywhere; } [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<h1>BIG voice test</h1>
+<p id="intro">This page tests a new listener for BIG. It works on your phone itself: your voice is not sent anywhere. The first time it downloads about 47 MB, so use Wi-Fi.</p>
+<div class="card" id="card" hidden><p id="task">Say this number</p><p id="target"></p><p id="heard" role="status"></p></div>
+<div id="bar" hidden aria-hidden="true"><div></div></div>
+<button type="button" id="main">Get the listener</button>
+<button type="button" id="second" hidden>Skip this number</button>
+<ol id="scores"></ol>
+<p id="facts"></p>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); }, main = $('main'), second = $('second'), heard = $('heard'), level = $('bar').firstChild;
+  var small = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
+  var tens = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' '), says = {};
+  for (var n = 1; n < 100; n++) says[n < 20 ? small[n - 1] : tens[Math.floor(n / 10) - 2] + (n % 10 ? ' ' + small[n % 10 - 1] : '')] = n;
+  says['one hundred'] = says['a hundred'] = says.hundred = 100;
+  function number(text) { return says[text.replace(/\[unk\]|\bnumber\b/g, ' ').replace(/\s+/g, ' ').trim()] || null; }
+
+  var model = null, recognizer = null, sound = null, stream = null, node = null, listening = false, quiet = null, loudest = 0, presses = 0, results = [], targets = [], turn = 0, loadTime = 0, asked = 0;
+  function newTargets() {
+    var all = Object.keys(says).map(function (k) { return says[k]; }).filter(function (x, i, l) { return l.indexOf(x) === i; });
+    targets = []; while (targets.length < 10) targets.push(all.splice(Math.floor(Math.random() * all.length), 1)[0]);
+  }
+  function facts(more) {
+    var phone = (navigator.userAgent.match(/OS (\d+[_\d]*) like Mac/) || [])[1];
+    $('facts').textContent = ['Facts for Claude: ' + (phone ? 'iOS ' + phone.replace(/_/g, '.') : 'not an iPhone'), navigator.standalone === true || matchMedia('(display-mode: standalone)').matches ? 'app' : 'browser',
+      'loading took ' + loadTime + ' s', 'presses ' + presses, 'microphone asked ' + asked + ' times', 'sound ' + (sound ? sound.state + ' ' + sound.sampleRate : 'off'), 'loudest ' + Math.round(loudest * 100), more || ''].filter(Boolean).join(', ') + '.';
+  }
+  function draw() {
+    var done = turn >= targets.length, good = results.filter(function (r) { return r.good; }).length;
+    $('task').textContent = done ? 'You are done. It worked' : 'Number ' + (turn + 1) + ' of 10. Say this:';
+    $('target').textContent = done ? good + '/10' : targets[turn];
+    second.hidden = done;
+    $('scores').replaceChildren.apply($('scores'), results.map(function (r) { var li = document.createElement('li'); li.textContent = r.target + (r.good ? ' yes' : r.got ? ' no: ' + r.got : ' skipped'); if (r.good) li.className = 'good'; return li; }));
+    main.textContent = done ? 'Test again' : listening ? 'Listening... speak now' : 'Press and say it'; main.classList.toggle('on', listening);
+    facts();
+  }
+  function stop(text) { listening = false; clearTimeout(quiet); level.style.width = '0'; heard.textContent = text || ''; draw(); }
+  function next(got) { results.push({ target: targets[turn], got: got, good: got === targets[turn] }); var t = targets[turn]; turn++; stop(got ? 'You said ' + t + ', it heard ' + got + (got === t ? '. Right!' : '.') : ''); if (turn >= 10) heard.textContent = 'Please make a screenshot of this page.'; }
+
+  function load() {
+    main.disabled = true; main.textContent = 'Getting the listener. This can take a few minutes...'; var from = Date.now();
+    var s = document.createElement('script'); s.src = 'vosk.js';
+    s.onerror = function () { fail('The listener did not download.'); };
+    s.onload = function () {
+      // The full address, because the tool looks for a short one in the wrong folder.
+      new Promise(function (good, bad) {
+        var m = new window.Vosk.Model(new URL('model.tar.gz', location.href).href);
+        m.on('load', function (x) { if (x.result) good(m); else bad(new Error('the model did not load')); });
+        m.on('error', function (x) { m.terminate(); bad(new Error(x.error)); });
+      }).then(function (m) {
+        model = m; loadTime = Math.round((Date.now() - from) / 1000); main.disabled = false; $('intro').textContent = 'Press the button, wait until it says "speak now", and say the number. Do all ten.';
+        $('card').hidden = $('bar').hidden = false; newTargets(); draw();
+      }).catch(function (e) { fail('The listener did not start.', e); });
+    };
+    document.body.append(s);
+  }
+  function fail(text, e) { main.disabled = false; main.textContent = 'Try again'; $('intro').textContent = text + ' Check your internet connection and try again.'; facts('problem: ' + (e && (e.message || e.name) || text)); }
+
+  // The microphone stays on between numbers while this page is open, because an iPhone can go deaf when it is switched on again.
+  function microphone() {
+    var track = stream && stream.getAudioTracks()[0];
+    if (track && track.readyState === 'live' && !track.muted) return Promise.resolve();
+    release(); asked++;
+    return navigator.mediaDevices.getUserMedia({ video: false, audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } }).then(function (got) {
+      stream = got; node = sound.createScriptProcessor(4096, 1, 1);
+      node.onaudioprocess = function (e) {
+        if (!listening) return;
+        var data = e.inputBuffer.getChannelData(0), top = 0; for (var i = 0; i < data.length; i += 8) top = Math.max(top, Math.abs(data[i]));
+        loudest = Math.max(loudest, top); level.style.width = Math.min(100, Math.round(top * 250)) + '%';
+        try { recognizer.acceptWaveformFloat(new Float32Array(data), sound.sampleRate); } catch (x) { facts('problem: ' + x.message); }
+      };
+      node.source = sound.createMediaStreamSource(stream); node.source.connect(node); node.connect(sound.destination);
+    });
+  }
+  function release() { if (node) { node.onaudioprocess = null; node.source.disconnect(); node.disconnect(); node = null; } if (stream) stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; }
+  function fresh() {
+    if (recognizer) recognizer.remove();
+    var mine = recognizer = new model.KaldiRecognizer(sound.sampleRate, JSON.stringify(Object.keys(says).concat(['number', '[unk]'])));
+    mine.on('partialresult', function (m) { if (listening && mine === recognizer && m.result.partial) heard.textContent = 'Hearing: ' + m.result.partial.replace(/\[unk\]/g, '...'); });
+    mine.on('result', function (m) {
+      if (!listening || mine !== recognizer || !m.result.text) return;
+      var got = number(m.result.text); if (got) next(got); else heard.textContent = 'That was not a number from 1 to 100. Say it again.';
+    });
+  }
+  function press() {
+    if (!model) return load();
+    if (turn >= 10) { newTargets(); results = []; turn = 0; loudest = 0; heard.textContent = ''; return draw(); }
+    if (listening) return stop();
+    presses++; main.disabled = true; main.textContent = 'One moment...';
+    // The sound must be switched on straight from the press, or an iPhone refuses.
+    if (!sound || sound.state === 'closed') sound = new (window.AudioContext || window.webkitAudioContext)();
+    Promise.resolve(sound.resume()).then(microphone).then(function () {
+      fresh(); main.disabled = false; listening = true; draw(); heard.textContent = '';
+      quiet = setTimeout(function () { if (listening) stop('It did not hear a number. Press the button and try again.'); }, 10000);
+    }).catch(function (e) { main.disabled = false; stop(e.name === 'NotAllowedError' ? 'The microphone is not allowed. Allow it and press again.' : 'The microphone did not start. Press again.'); facts('problem: ' + e.name); });
+  }
+  main.addEventListener('click', press);
+  second.addEventListener('click', function () { next(null); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden && stream) { if (listening) stop(); release(); } });
+  facts();
+})();
+</script>
+</body>
+</html>
