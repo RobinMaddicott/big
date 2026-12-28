@@ -18,9 +18,10 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   and only after asking. Do not go back to the browser's own speech recognition: it went deaf in Isaac's iPhone app (WebKit bug
   321436). The microphone stays on for two minutes on purpose. When listening fails, a number box appears.
 - YouTube's rules: numbers older than 30 days are removed, and the page links to the YouTube terms.
-- **Analytics** is not on the page yet: BIG first collects numbers in `history.js`. It may only show real numbers, never a guess for a missing
-  day. YouTube's rules are unclear about gained/lost and views per day (policy III.E.4.h against their own guide). Isaac chose to
-  show them (28 December 2026), and only YouTube's totals when YouTube objects. The other lists stay weekly.
+- **Analytics** is one sentence and one simple chart. Isaac found the first version hard to understand and too empty (28 December 2026), so
+  keep it simple. The button only appears when there is a real week of numbers. Only real numbers, never a guess for a missing day.
+  YouTube's rules are unclear about views per week (policy III.E.4.h against their own guide). Isaac chose to show them; if YouTube
+  objects, set `YOUTUBE_CHANGES` in `index.html` to `false` and only YouTube's totals are shown. The other lists stay weekly.
 - Bold blue and yellow, big "BIG". No platform logos. No emojis. Names go on the page with `textContent`.
 
 ## Files
@@ -32,7 +33,7 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `about.py` | Gets the Learn more descriptions and pictures from Wikipedia (free) and writes `about.js`, once a week or when somebody new is on a list |
 | `about.js` | The descriptions. Loaded when somebody presses Learn more |
 | `data.json`, `data.js` | The lists. `data.js` is the same data, for opening the page by double-click |
-| `history.js` | Older numbers for Analytics: 9 days of YouTube, 35 days of the others. `update.py` writes it. The page does not use it yet |
+| `history.js` | Older numbers for Analytics: 9 days of YouTube, 35 days of the others. `update.py` writes it |
 | `.github/workflows/daily.yml` | Runs the tests and the update every day, and puts the page online |
 | `voice/get-files.sh` | Downloads the listener (Vosk) when the website is made. The files are too big for the repo |
 | `voice-test/` | The page where Isaac tested the listener on his iPhone (10 out of 10). BIG does not need it |
