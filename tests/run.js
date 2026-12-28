@@ -35,11 +35,14 @@ for (let n = 1; n <= 100; n++) {
 }
 [['for', 4], ['Too', 2], ['won', 1], ['ate', 8], ['a hundred', 100], ['20 1', 21], ['four two', 42], ['two hundred', 200], ['1,000', 1000], ['one hundred and five', 105], ['zero', 0],
   ['', null], ['hello', null], ['Mr Beast', null], ['4.5', null], ['fifty sixty', null], ['one two three', null], ['constructor', null]].forEach(t => check('hears "' + t[0] + '" as ' + t[1], spoken(t[0]) === t[1]));
+const voice = read('voice-test/index.html');
+try { new Function(voice.match(/<script>([\s\S]*)<\/script>/)[1]); check('the voice test code can be read', true); } catch (e) { check('the voice test code can be read: ' + e.message, false); }
+check('voice test never uses innerHTML', !/innerHTML/.test(voice));
 const manifest = JSON.parse(read('manifest.webmanifest'));
 manifest.icons.concat({ src: 'icons/apple-touch-icon.png', sizes: '180x180' }).forEach(i => {
   const png = fs.readFileSync(path.join(root, i.src)); check(i.src + ' is ' + i.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20) === i.sizes);
 });
-const files = ['index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
+const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
 files.forEach(f => { const t = read(f); check('no key in ' + f, !/AIza[\w-]{20}|sk_live_\w/.test(t)); if (f !== 'data.json') check('no emojis in ' + f, !/\p{Extended_Pictographic}/u.test(t)); });
 check('page never uses innerHTML', !/innerHTML/.test(html));
 

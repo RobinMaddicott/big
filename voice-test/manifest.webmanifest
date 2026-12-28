@@ -1,0 +1,10 @@
+{
+  "name": "BIG voice test",
+  "short_name": "Voice test",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1230e6",
+  "theme_color": "#1230e6",
+  "icons": [{ "src": "../icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+}

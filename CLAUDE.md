@@ -31,6 +31,7 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `about.js` | The descriptions. Loaded when somebody presses Learn more |
 | `data.json`, `data.js` | The lists. `data.js` is the same data, for opening the page by double-click |
 | `.github/workflows/daily.yml` | Runs the tests and the update every day, and puts the page online |
+| `voice-test/` | A separate page to try a listener that works on the phone itself (Vosk). Dad said yes to the test. Not used by BIG yet |
 | `manifest.webmanifest`, `icons/` | Lets a phone install BIG on the home screen |
 | `SOURCES.md` | How the accounts and services were checked, and why Threads is not in it |
 | `tests/test_update.py`, `tests/test_about.py`, `tests/run.js` | Automatic tests |
