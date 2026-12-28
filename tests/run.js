@@ -38,6 +38,7 @@ for (let n = 1; n <= 100; n++) {
 const voice = read('voice-test/index.html');
 try { new Function(voice.match(/<script>([\s\S]*)<\/script>/)[1]); check('the voice test code can be read', true); } catch (e) { check('the voice test code can be read: ' + e.message, false); }
 check('voice test never uses innerHTML', !/innerHTML/.test(voice));
+check('the browser listener stays out', !/SpeechRecognition/.test(html));
 const manifest = JSON.parse(read('manifest.webmanifest'));
 manifest.icons.concat({ src: 'icons/apple-touch-icon.png', sizes: '180x180' }).forEach(i => {
   const png = fs.readFileSync(path.join(root, i.src)); check(i.src + ' is ' + i.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20) === i.sizes);

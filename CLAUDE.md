@@ -14,10 +14,9 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - Every account in `accounts.json` must be checked before it is added (see `SOURCES.md`).
 - **Learn more** never guesses who somebody is: a description belongs to the exact account ID, or to a page checked by hand
   (`"wiki"` in `accounts.json`). Without one the app says so. Always show where the text and the picture come from.
-- **Say a number** uses the browser's own speech recognition: free, no key, and BIG never gets the sound. It opens nothing when it is
-  not sure of the number. Isaac wants it to listen directly, also in the iPhone app.
-  There it works once per page load and is deaf after that (WebKit bug 321436), so the page reloads after each use (`renew`).
-  Elsewhere it tries three times. After misses a number box appears.
+- **Say a number** uses Vosk, a listener that works on the device itself: free, no key, the sound goes nowhere. 47 MB, downloaded once
+  and only after asking. Do not go back to the browser's own speech recognition: it went deaf in Isaac's iPhone app (WebKit bug
+  321436). The microphone stays on for two minutes on purpose. When listening fails, a number box appears.
 - YouTube's rules: numbers older than 30 days are removed, and the page links to the YouTube terms.
 - Bold blue and yellow, big "BIG". No platform logos. No emojis. Names go on the page with `textContent`.
 
@@ -31,7 +30,8 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `about.js` | The descriptions. Loaded when somebody presses Learn more |
 | `data.json`, `data.js` | The lists. `data.js` is the same data, for opening the page by double-click |
 | `.github/workflows/daily.yml` | Runs the tests and the update every day, and puts the page online |
-| `voice-test/` | A separate page to try a listener that works on the phone itself (Vosk). Dad said yes to the test. Not used by BIG yet |
+| `voice/get-files.sh` | Downloads the listener (Vosk) when the website is made. The files are too big for the repo |
+| `voice-test/` | The page where Isaac tested the listener on his iPhone (10 out of 10). BIG does not need it |
 | `manifest.webmanifest`, `icons/` | Lets a phone install BIG on the home screen |
 | `SOURCES.md` | How the accounts and services were checked, and why Threads is not in it |
 | `tests/test_update.py`, `tests/test_about.py`, `tests/run.js` | Automatic tests |
