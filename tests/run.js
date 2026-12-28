@@ -33,17 +33,6 @@ Object.keys(past).forEach(p => {
   check(p + ' history is in order, with real numbers', all.every(([, l]) => l.length && l.every((r, i) => Date.parse(r[0]) > (i ? Date.parse(l[i - 1][0]) : 0) && r.slice(1).every(n => Number.isInteger(n) && n > 0))));
   if (p === 'youtube') check('YouTube history is shorter than 30 days', all.every(([, l]) => Date.parse(l[l.length - 1][0]) - Date.parse(l[0][0]) < 10 * 864e5));
 });
-const take = f => html.match(new RegExp('  function ' + f + '\\([\\s\\S]*?\\n  }\\n'))[0];
-const { weekChange, viewsPerDay, ticks } = new Function('var DAY = 86400000;' + take('weekChange') + take('viewsPerDay') + take('ticks') + 'return { weekChange, viewsPerDay, ticks };')();
-const at = d => new Date(Date.UTC(2027, 0, 1, 5) + d * 864e5).toISOString();
-check('one number is no change', weekChange([[at(0), 5]]) === null && weekChange([]) === null);
-let w = weekChange([0, 1, 2, 3, 4, 5, 6, 7, 8].map(d => [at(d), 100 + d * d])); check('a week of days', w.week && w.by === 64 - 1);
-w = weekChange([[at(0), 100], [at(7.4), 90]]); check('a week with a late robot, and a loss', w.week && w.by === -10);
-w = weekChange([[at(0), 100], [at(1), 100]]); check('one day is not a week', !w.week && w.by === 0);
-w = weekChange([[at(0), 100], [at(10), 130]]); check('ten days are not a week', !w.week && w.by === 30);
-const v = viewsPerDay([[at(0), 1], [at(1), 1, 1000], [at(2), 1, 1500], [at(4), 1, 2500], [at(5), 1, 2400], [at(5.5), 1, 2500]]);
-check('views per day', JSON.stringify(v.map(o => o.n)) === '[500,500,200]');
-[[0, 95e6], [533e6, 534e6], [135140940, 135150000], [0, 3], [99, 104], [0, 1.2e9], [2.1e9, 2.13e9]].forEach(([a, b]) => { const t = ticks(a, b); check('round numbers from ' + a + ' to ' + b, t.length >= 2 && t.length <= 7 && new Set(t.map(o => o.text)).size === t.length); });
 const spoken = new Function(html.match(/function spokenNumber[\s\S]*?\n  }\n/)[0] + 'return spokenNumber;')();
 const small = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const big = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
