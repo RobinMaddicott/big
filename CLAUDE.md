@@ -14,6 +14,8 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - Every account in `accounts.json` must be checked before it is added (see `SOURCES.md`).
 - **Learn more** never guesses who somebody is: a description belongs to the exact account ID, or to a page checked by hand
   (`"wiki"` in `accounts.json`). Without one the app says so. Always show where the text and the picture come from.
+- **Say a number** uses the browser's own speech recognition: free, no key, and BIG never gets the sound. It opens nothing when it is
+  not sure of the number.
 - YouTube's rules: numbers older than 30 days are removed, and the page links to the YouTube terms.
 - Bold blue and yellow, big "BIG". No platform logos. No emojis. Names go on the page with `textContent`.
 

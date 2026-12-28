@@ -26,6 +26,15 @@ Object.keys(people).forEach(p => {
   check(p + ' pictures have a safe address', (data[p].list || []).every(a => a.pic === undefined || web(a.pic)));
 });
 Object.values(about.pages).forEach(a => check('description of ' + a.title, a.text.length >= 30 && a.text.length < 490 && web(a.link) && !/<\w/.test(a.text) && (!a.img || web(a.img) && web(a.file) && a.by && a.license)));
+const spoken = new Function(html.match(/function spokenNumber[\s\S]*?\n  }\n/)[0] + 'return spokenNumber;')();
+const small = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
+const big = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+for (let n = 1; n <= 100; n++) {
+  const word = n === 100 ? 'one hundred' : n < 20 ? small[n - 1] : big[Math.floor(n / 10) - 2] + (n % 10 ? '-' + small[n % 10 - 1] : '');
+  check('hears ' + n, [String(n), n + '.', 'Number ' + n, word, word.replace('-', ' '), 'number ' + word + ' please'].every(s => spoken(s) === n));
+}
+[['for', 4], ['Too', 2], ['won', 1], ['ate', 8], ['a hundred', 100], ['20 1', 21], ['four two', 42], ['two hundred', 200], ['1,000', 1000], ['one hundred and five', 105], ['zero', 0],
+  ['', null], ['hello', null], ['Mr Beast', null], ['4.5', null], ['fifty sixty', null], ['one two three', null], ['constructor', null]].forEach(t => check('hears "' + t[0] + '" as ' + t[1], spoken(t[0]) === t[1]));
 const manifest = JSON.parse(read('manifest.webmanifest'));
 manifest.icons.concat({ src: 'icons/apple-touch-icon.png', sizes: '180x180' }).forEach(i => {
   const png = fs.readFileSync(path.join(root, i.src)); check(i.src + ' is ' + i.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20) === i.sizes);
