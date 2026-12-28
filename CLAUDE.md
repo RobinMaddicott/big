@@ -12,6 +12,8 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - **Live** at https://robinmaddicott.github.io/big/ since 27 December 2026. The repo is public (free GitHub Pages needs that),
   so never put anything private in it, and keep GitHub's private email address in this repo's git settings.
 - Every account in `accounts.json` must be checked before it is added (see `SOURCES.md`).
+- **Learn more** never guesses who somebody is: a description belongs to the exact account ID, or to a page checked by hand
+  (`"wiki"` in `accounts.json`). Without one the app says so. Always show where the text and the picture come from.
 - YouTube's rules: numbers older than 30 days are removed, and the page links to the YouTube terms.
 - Bold blue and yellow, big "BIG". No platform logos. No emojis. Names go on the page with `textContent`.
 
@@ -21,11 +23,13 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `index.html` | The whole page: look and code |
 | `accounts.json` | The accounts we compare on each platform |
 | `update.py` | Gets the numbers and writes `data.json` and `data.js` |
+| `about.py` | Gets the Learn more descriptions and pictures from Wikipedia (free) and writes `about.js`, once a week or when somebody new is on a list |
+| `about.js` | The descriptions. Loaded when somebody presses Learn more |
 | `data.json`, `data.js` | The lists. `data.js` is the same data, for opening the page by double-click |
 | `.github/workflows/daily.yml` | Runs the tests and the update every day, and puts the page online |
 | `manifest.webmanifest`, `icons/` | Lets a phone install BIG on the home screen |
 | `SOURCES.md` | How the accounts and services were checked, and why Threads is not in it |
-| `tests/test_update.py`, `tests/run.js` | Automatic tests |
+| `tests/test_update.py`, `tests/test_about.py`, `tests/run.js` | Automatic tests |
 
 ## Session commands (used by /start-session and /close-session)
 - Test: `node tests/run.js` (must end with `ALL OK`). It also runs the Python tests when Python is installed (or set
@@ -35,4 +39,4 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - Start extras: none
 - Close extras: none
 - GitHub: `RobinMaddicott/big` (public). One branch per task, PR, Isaac tests and merges. Only
-  the daily robot saves `data.json` and `data.js` straight to `main`.
+  the daily robot saves `data.json`, `data.js` and `about.js` straight to `main`.

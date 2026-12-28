@@ -28,3 +28,13 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
   no account any more. `mileycyrus` (Instagram) shows 0 followers. `riyaz.14` and `ox_zung` (TikTok) now show another name.
 - Kick was removed on 27 December 2026, because Isaac did not want it any more.
 - At every update `update.py` also checks that the answer is about the account we asked for (not possible for Facebook).
+
+## Learn more (28 December 2026)
+- Text: the first sentences of the English Wikipedia page (CC BY-SA 4.0, so the app names it and says it is shortened).
+- Which page: Wikidata links account IDs to pages. When an ID leads to two pages we use neither, unless we checked one by hand.
+- By hand: 67 accounts have `"wiki"` in `accounts.json`. We read the start of each page to see that it is the right one. For a second or
+  fan-made channel it is the page of the person or company it is about.
+- Picture: the free one from the Wikipedia page, with the maker and the license. A picture without a known license is not used.
+- No free picture: the account's own profile picture, straight from the platform (we keep no copy). Those links come with the
+  numbers, so they cost nothing extra. Instagram does not let other websites show its pictures, and TikTok's links stop working
+  after a while. Then the app shows the first letter of the name.

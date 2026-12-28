@@ -37,6 +37,9 @@ SOCIAVAULT = {
     "x": ("twitter/profile", "handle", "{id}", "data.legacy.followers_count", "data.core.name", "data.core.screen_name"),
     "facebook": ("facebook/profile", "url", "https://www.facebook.com/{id}", "data.followerCount", "data.name", None),
 }
+# Where each platform's answer has the profile picture. Instagram is not here: it does not let other websites show its pictures.
+PICTURE = {"spotify": "data.visuals.avatarImage.sources", "tiktok": "data.user.avatarMedium", "twitch": "data.profileImageURL",
+           "x": "data.avatar.image_url", "facebook": "data.profilePicLarge"}
 ORDER = ["youtube", "spotify", "tiktok", "instagram", "twitch", "x", "facebook"]
 
 
@@ -75,6 +78,16 @@ def number(value):
     return value if isinstance(value, int) and value > 0 else None
 
 
+def picture(value):
+    """{"pic": address}, or nothing. A picture is only an extra: without one the account still counts."""
+    if isinstance(value, list):  # Spotify gives a few sizes
+        sizes = [v for v in value if isinstance(v, dict) and isinstance(v.get("height"), int)]
+        value = max(sizes, key=lambda v: v["height"]).get("url") if sizes else None
+    if not isinstance(value, str) or not value.startswith("https://") or len(value) > 1000:
+        return {}
+    return {"pic": value.replace("_normal.", "_400x400.") if value.startswith("https://pbs.twimg.com/") else value}
+
+
 def youtube(accounts, key, get=fetch, wait=time.sleep):
     """YouTube answers about 50 channels at a time."""
     found = []
@@ -100,7 +113,7 @@ def ask_youtube(accounts, key, get, wait):
         stats = item.get("statistics", {})
         count = None if stats.get("hiddenSubscriberCount") else number(stats.get("subscriberCount"))
         if count:
-            found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count})
+            found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count, **picture(dig(item, "snippet.thumbnails.medium.url"))})
     return found
 
 
@@ -130,7 +143,8 @@ def ask_sociavault(platform, account, key, get=fetch, wait=time.sleep):
     if count is None:
         raise Problem(f"there was no number for {account['id']}")
     name = dig(reply, name_at) if name_at else None
-    return {"id": account["id"], "name": name.strip() if isinstance(name, str) and name.strip() else account["name"], "count": count}
+    return {"id": account["id"], "name": name.strip() if isinstance(name, str) and name.strip() else account["name"], "count": count,
+            **picture(dig(reply, PICTURE.get(platform, "none")))}
 
 
 def sociavault(platform, accounts, key, get=fetch, wait=time.sleep):

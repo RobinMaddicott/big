@@ -145,6 +145,16 @@ class Tests(unittest.TestCase):
         self.assertEqual((new["youtube"]["list"], new["youtube"]["updated"]), ([], None))
         self.assertTrue(new["spotify"]["list"])
 
+    def test_pictures(self):
+        good = "https://i.scdn.co/big"
+        self.assertEqual(big.picture([{"height": 64, "url": "https://i.scdn.co/small"}, {"height": 640, "url": good}, "odd"]), {"pic": good})
+        self.assertEqual(big.picture("https://pbs.twimg.com/profile_images/1/a_normal.jpg"), {"pic": "https://pbs.twimg.com/profile_images/1/a_400x400.jpg"})
+        for value in (None, "", "http://a.b/c.jpg", "javascript:alert(1)", 5, [], [{"url": good}], {}):
+            self.assertEqual(big.picture(value), {})
+        data, _ = run(service=Service({"twitch/": lambda r: r["data"].update(profileImageURL="https://static-cdn.jtvnw.net/a.png")}))
+        self.assertTrue(all(a["pic"] == "https://static-cdn.jtvnw.net/a.png" for a in data["twitch"]["list"]))
+        self.assertTrue(all("pic" not in a for a in data["x"]["list"]))  # no picture is fine too
+
     def test_accounts_file(self):
         self.assertEqual(list(PEOPLE), big.ORDER)
         for p, people in PEOPLE.items():

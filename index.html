@@ -45,6 +45,21 @@
   li.first a { min-height: 128px; background: var(--yellow); color: var(--night); }
   li.first a::before { display: none; } li.first .rank { color: inherit; font-size: 3.4rem; line-height: 1; letter-spacing: -.05em; }
   li.first .name { font-size: 1.5rem; font-weight: 850; } li.first .count { font-size: clamp(1.7rem, 9vw, 3rem); } li.first .where { color: inherit; }
+  /* The Learn more button lies on top of the row, under the number. The rest of the row opens the account. */
+  li { position: relative; } li a { min-height: 104px; padding-bottom: 56px; } li a .rank { align-self: start; }
+  li.first a { min-height: 164px; padding-bottom: 60px; }
+  .more { position: absolute; right: 8px; bottom: 8px; min-height: 44px; padding: 0 14px; border: 0; background: var(--night); color: var(--yellow); font: inherit; font-size: .95rem; font-weight: 750; cursor: pointer; touch-action: manipulation; }
+  @media (hover: hover) { .more:hover { background: var(--yellow); color: var(--night); } li.first .more:hover { background: var(--blue); color: #fff; } }
+  dialog { width: min(480px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 4px solid var(--yellow); background: var(--deep); color: #fff; overflow: auto; overscroll-behavior: contain; }
+  dialog::backdrop { background: rgba(6, 15, 82, .82); }
+  .close { position: absolute; top: 10px; right: 10px; z-index: 1; min-height: 44px; padding: 0 16px; border: 0; background: var(--night); color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
+  .face { position: relative; display: grid; place-items: center; height: min(340px, 36vh); height: min(340px, 36dvh); background: var(--yellow); color: var(--blue); overflow: hidden; font: 900 9rem/1 "Arial Black", "Helvetica Neue", Roboto, system-ui, sans-serif; }
+  .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; background: var(--night); }
+  .face img.whole { object-fit: contain; padding: 24px; background: #fff; }
+  .story { padding: 18px 20px 20px; } .story h2 { margin: 0; font-size: 1.6rem; font-weight: 850; line-height: 1.15; overflow-wrap: anywhere; }
+  .story p { margin: 12px 0 0; } .story .place { margin-top: 4px; color: var(--yellow); font-weight: 650; }
+  .story .go { display: block; margin-top: 18px; padding: 13px 16px; background: var(--yellow); color: var(--night); font-weight: 800; text-align: center; text-decoration: none; }
+  .story .from { color: var(--pale); font-size: .85rem; overflow-wrap: anywhere; } .story .from a { color: #fff; }
   .empty { padding: 28px 20px; background: var(--deep); } .empty strong { display: block; font-size: 1.2rem; }
   footer { margin-top: 28px; padding-top: 16px; border-top: 3px solid var(--yellow); color: var(--pale); font-size: .93rem; } footer p { margin: 0 0 8px; } footer a { color: #fff; }
   @media (min-width: 620px) { [role=tablist] { grid-template-columns: repeat(7, 1fr); } [role=tab]:nth-child(n) { grid-column: auto; } li a { min-height: 68px; } }
@@ -61,8 +76,10 @@
   <footer>
     <p>We compare at least 120 very big accounts on each platform, and show the top 100. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
     <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
+    <p>Learn more: the descriptions come from Wikipedia. A picture is loaded from Wikipedia or from the platform when you open it.</p>
   </footer>
 </div>
+<dialog id="more" aria-labelledby="more-name"></dialog>
 <!-- data.js is only used when the page is opened by double-click; online the page reads data.json. -->
 <script>
 (function () {
@@ -77,6 +94,7 @@
     { id: 'facebook', name: 'Facebook', unit: 'followers', url: 'https://www.facebook.com/' }
   ];
   var tabs = document.getElementById('tabs'), panel = document.getElementById('panel'), search = document.getElementById('search');
+  var more = document.getElementById('more'), about = null, open = 0;
   var data = null, now = P.some(function (p) { return '#' + p.id === location.hash; }) ? location.hash.slice(1) : 'youtube';
 
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
@@ -98,8 +116,52 @@
     var handle = p.id === 'youtube' || p.id === 'spotify' ? '' : p.id === 'facebook' ? a.id : '@' + a.id;
     who.append(el('span', 'where', showPlatform ? p.name + ', number ' + rank : handle || p.unit));
     var count = el('span', 'count', short(a.count)); count.title = a.count.toLocaleString('en-GB') + ' ' + p.unit;
-    link.append(el('span', 'rank', rank), who, count); li.append(link); return li;
+    link.append(el('span', 'rank', rank), who, count);
+    var button = el('button', 'more', 'Learn more'); button.type = 'button'; button.setAttribute('aria-label', 'Learn more about ' + a.name);
+    button.addEventListener('click', function () { learn(p, a, rank); });
+    li.append(link, button); return li;
   }
+  function out(text, url) { var n = el('a', '', text); n.href = url; n.target = '_blank'; n.rel = 'noopener'; return n; }
+  // The descriptions are a big file, so we only get them when somebody wants to learn more.
+  function getAbout(done) {
+    if (about) return done(about);
+    var s = el('script'); s.src = 'about.js';
+    s.onload = function () { about = window.BIG_ABOUT || null; s.remove(); done(about); };
+    s.onerror = function () { s.remove(); done(null); };
+    document.body.append(s);
+  }
+  function learn(p, a, rank) {
+    var mine = ++open, close = el('button', 'close', 'Close'), face = el('div', 'face'), story = el('div', 'story'), name = el('h2', '', a.name);
+    close.type = 'button'; close.addEventListener('click', function () { more.close(); });
+    name.id = 'more-name';
+    var letter = a.name.match(/[\p{L}\p{N}]/u) || a.id.match(/[a-z0-9]/i) || ['?'];
+    var first = el('span', '', letter[0].toUpperCase()); first.setAttribute('aria-hidden', 'true'); face.append(first);
+    var text = el('p', '', 'Loading...'), go = out('Open on ' + p.name, p.url + encodeURIComponent(a.id)); go.className = 'go';
+    text.setAttribute('role', 'status');
+    story.append(name, el('p', 'place', 'Number ' + rank + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit), text, go);
+    more.replaceChildren(close, face, story); more.showModal(); more.scrollTop = 0;
+    getAbout(function (all) {
+      if (mine !== open || !more.open) return;
+      var title = all && all.accounts[p.id] && all.accounts[p.id][a.id], page = title && all.pages[title];
+      text.textContent = page ? page.text : all ? 'We do not have a description of ' + a.name + ' yet. You can see what they make on ' + p.name + '.'
+        : 'The description did not load. Check your internet connection and try again.';
+      if (page) { var from = el('p', 'from', 'Text: '); from.append(out('Wikipedia', page.link), ', shortened (', out('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'), ').'); story.append(from); }
+      var img = page && page.img || a.pic;
+      if (!img) return;
+      // The letter stays until the picture is really there, and also when it does not load.
+      var pic = new Image(); pic.alt = page && page.img ? 'Picture of ' + page.title : 'Profile picture of ' + a.name; pic.referrerPolicy = 'no-referrer';
+      if (/\.svg/i.test(img)) pic.className = 'whole';
+      pic.onload = function () {
+        if (mine !== open) return;
+        face.append(pic); var by = el('p', 'from', 'Picture: ');
+        if (page && page.img) by.append(out(page.by, page.file), ', ', page.licenseLink ? out(page.license, page.licenseLink) : page.license, '.');
+        else by.append('their profile picture on ' + p.name + '.');
+        story.append(by);
+      };
+      pic.src = img;
+    });
+  }
+  more.addEventListener('click', function (e) { if (e.target === more) more.close(); });
   function empty(title, text) { var box = el('div', 'empty'); box.append(el('strong', '', title), text); return box; }
 
   function draw() {
@@ -107,22 +169,22 @@
     document.body.classList.toggle('searching', !!words);
     Array.prototype.forEach.call(tabs.children, function (t) { var on = t.dataset.id === now; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
     panel.replaceChildren();
-    var about = el('div', 'about'), list = el('ol');
+    var top = el('div', 'about'), list = el('ol');
     if (words) {
       P.forEach(function (p) {
         var e = entry(p);
         e.list.forEach(function (a, i) { if (plain(a.name).indexOf(words) >= 0 || plain(a.id).indexOf(words) >= 0 && !/youtube|spotify/.test(p.id)) list.append(row(p, a, i + 1, e.list[0].count, true)); });
       });
-      about.append(el('h2', '', list.children.length === 1 ? '1 result' : list.children.length + ' results'), el('p', '', 'On all platforms.'));
-      about.setAttribute('role', 'status'); panel.append(about, list.children.length ? list : empty('Nobody found', 'Only the accounts on our lists can be found here.'));
+      top.append(el('h2', '', list.children.length === 1 ? '1 result' : list.children.length + ' results'), el('p', '', 'On all platforms.'));
+      top.setAttribute('role', 'status'); panel.append(top, list.children.length ? list : empty('Nobody found', 'Only the accounts on our lists can be found here.'));
       return;
     }
     var p = P.find(function (x) { return x.id === now; }), e = entry(p);
     panel.setAttribute('aria-labelledby', 'tab-' + p.id);
-    about.append(el('h2', '', e.list.length ? 'Top ' + e.list.length + ' on ' + p.name : p.name));
-    if (e.updated) about.append(el('p', '', 'By ' + p.unit + '. Last updated ' + day(e.updated) + '.'));
-    if (e.updated && e.failed) about.append(el('p', 'old', 'The newest update did not work, so this is the last good list.'));
-    panel.append(about);
+    top.append(el('h2', '', e.list.length ? 'Top ' + e.list.length + ' on ' + p.name : p.name));
+    if (e.updated) top.append(el('p', '', 'By ' + p.unit + '. Last updated ' + day(e.updated) + '.'));
+    if (e.updated && e.failed) top.append(el('p', 'old', 'The newest update did not work, so this is the last good list.'));
+    panel.append(top);
     if (e.list.length) { e.list.forEach(function (a, i) { list.append(row(p, a, i + 1, e.list[0].count, false)); }); panel.append(list); }
     else panel.append(empty(data ? 'No list yet' : 'Loading', data ? 'This list appears after its first update.' : ''));
   }
