@@ -26,6 +26,13 @@ Object.keys(people).forEach(p => {
   check(p + ' pictures have a safe address', (data[p].list || []).every(a => a.pic === undefined || web(a.pic)));
 });
 Object.values(about.pages).forEach(a => check('description of ' + a.title, a.text.length >= 30 && a.text.length < 490 && web(a.link) && !/<\w/.test(a.text) && (!a.img || web(a.img) && web(a.file) && a.by && a.license)));
+const old = {}; new Function('window', read('history.js'))(old); const past = old.BIG_HISTORY;
+Object.keys(past).forEach(p => {
+  const all = Object.entries(past[p]);
+  check(p + ' history belongs to accounts we know', people[p] && all.every(([id]) => people[p].some(a => a.id === id)));
+  check(p + ' history is in order, with real numbers', all.every(([, l]) => l.length && l.every((r, i) => Date.parse(r[0]) > (i ? Date.parse(l[i - 1][0]) : 0) && r.slice(1).every(n => Number.isInteger(n) && n > 0))));
+  if (p === 'youtube') check('YouTube history is shorter than 30 days', all.every(([, l]) => Date.parse(l[l.length - 1][0]) - Date.parse(l[0][0]) < 10 * 864e5));
+});
 const spoken = new Function(html.match(/function spokenNumber[\s\S]*?\n  }\n/)[0] + 'return spokenNumber;')();
 const small = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const big = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
@@ -43,8 +50,8 @@ const manifest = JSON.parse(read('manifest.webmanifest'));
 manifest.icons.concat({ src: 'icons/apple-touch-icon.png', sizes: '180x180' }).forEach(i => {
   const png = fs.readFileSync(path.join(root, i.src)); check(i.src + ' is ' + i.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20) === i.sizes);
 });
-const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
-files.forEach(f => { const t = read(f); check('no key in ' + f, !/AIza[\w-]{20}|sk_live_\w/.test(t)); if (f !== 'data.json') check('no emojis in ' + f, !/\p{Extended_Pictographic}/u.test(t)); });
+const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', 'history.js', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
+files.forEach(f => { const t = read(f); check('no key in ' + f, !/AIza[\w-]{20}|sk_live_\w/.test(t)); if (!/^(data.json|history.js)$/.test(f)) check('no emojis in ' + f, !/\p{Extended_Pictographic}/u.test(t)); });
 check('the list itself cannot get the white outline', !/<main[^>]*tabindex/.test(html));
 check('page never uses innerHTML', !/innerHTML/.test(html));
 

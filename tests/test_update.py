@@ -1,6 +1,7 @@
 """Tests for update.py. No internet and no keys needed. Run: python tests/test_update.py (ends with ALL OK)"""
 import json
 import sys
+import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -40,7 +41,7 @@ class Service:
                 return what, None
         if "googleapis" in url:
             assert headers == {"X-Goog-Api-Key": "yt-key"}
-            reply = {"items": [{"id": a["id"], "snippet": {"title": a["name"]}, "statistics": {"subscriberCount": str(1000 + i), "hiddenSubscriberCount": False}} for i, a in enumerate(PEOPLE["youtube"]) if a["id"] in url]}
+            reply = {"items": [{"id": a["id"], "snippet": {"title": a["name"]}, "statistics": {"subscriberCount": str(1000 + i), "viewCount": str(900000 + i), "hiddenSubscriberCount": False}} for i, a in enumerate(PEOPLE["youtube"]) if a["id"] in url]}
             assert len(reply["items"]) <= 50
         else:
             assert headers == {"X-API-Key": "sv-key"}
@@ -59,9 +60,9 @@ class Service:
         return 200, reply
 
 
-def run(data=None, service=None, now=NOW, everything=False, keys=KEYS):
+def run(data=None, service=None, now=NOW, everything=False, keys=KEYS, history=None):
     service = service or Service()
-    return big.update(data or {}, PEOPLE, keys, now, everything, service, lambda s: None), service
+    return big.update(data or {}, PEOPLE, keys, now, everything, service, lambda s: None, history), service
 
 
 class Tests(unittest.TestCase):
@@ -144,6 +145,40 @@ class Tests(unittest.TestCase):
         new, _ = run(old, Service({"googleapis": 500}), NOW + timedelta(days=31))
         self.assertEqual((new["youtube"]["list"], new["youtube"]["updated"]), ([], None))
         self.assertTrue(new["spotify"]["list"])
+
+    def test_history(self):
+        history, data = {}, {}
+        first = PEOPLE["youtube"][0]["id"]
+        for day in range(15):
+            data, _ = run(data, now=NOW + timedelta(days=day), history=history)
+            run(data, now=NOW + timedelta(days=day, hours=3), history=history)  # an extra update is not remembered
+        self.assertEqual(history["youtube"][first][-1], [(NOW + timedelta(days=14)).isoformat(timespec="minutes"), 1000, 900000])
+        self.assertEqual(len(history["youtube"][first]), 9)
+        self.assertEqual({len(r) for r in history["spotify"].values()}, {3})
+        self.assertEqual({len(one) for r in history["spotify"].values() for one in r}, {2})
+        self.assertEqual(set(history["youtube"]), {a["id"] for a in PEOPLE["youtube"]})  # also those just below the top 100
+        self.assertFalse(any("views" in a for a in data["youtube"]["list"]))
+
+    def test_history_when_updates_fail(self):
+        history = {}
+        data, _ = run(history=history)
+        before = json.dumps(history["tiktok"])
+        run(data, Service({"tiktok/": 500, "googleapis": 500}), NOW + timedelta(days=8), history=history)
+        self.assertEqual(json.dumps(history["tiktok"]), before)
+        run(data, Service({"googleapis": 500, "sociavault": 500}), NOW + timedelta(days=10), history=history)
+        self.assertEqual(history["youtube"], {})  # YouTube's numbers do not stay
+        self.assertTrue(history["tiktok"])
+
+    def test_history_file(self):
+        history = {}
+        run(history=history)
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "history.js"
+            self.assertEqual(big.read_history(path), {})
+            for h in ({}, {"youtube": {}}, history):
+                big.save_history(h, path)
+                self.assertEqual(big.read_history(path), h)
+        big.read_history(ROOT / "history.js")
 
     def test_pictures(self):
         good = "https://i.scdn.co/big"
