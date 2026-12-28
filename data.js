@@ -1,6 +1,6 @@
 window.BIG_DATA = {
  "youtube": {
-  "updated": "2026-12-28T08:41:40+00:00",
+  "updated": "2026-12-28T14:17:22+00:00",
   "list": [
    {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -141,16 +141,16 @@ window.BIG_DATA = {
     "pic": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
    },
    {
+    "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
+    "name": "Fede Vigevani",
+    "count": 87000000,
+    "pic": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
+   },
+   {
     "id": "UCLkAepWjdylmXSltofFvsYQ",
     "name": "BANGTANTV",
     "count": 86900000,
     "pic": "https://yt3.ggpht.com/J3Cj1Pc8AIDgTnVrOEv8lnYTTu3uYFpj6al0boNBHjLS0SRyiKy75XkC_O3ocsBN4_sg9Q_cEA=s240-c-k-c0x00ffffff-no-rj"
-   },
-   {
-    "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
-    "name": "Fede Vigevani",
-    "count": 86900000,
-    "pic": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
    },
    {
     "id": "UCcdwLMPsaU2ezNSJU1nFoBQ",
@@ -563,7 +563,7 @@ window.BIG_DATA = {
    {
     "id": "UCuz_0MPcY5O0vsIfFPKFpGg",
     "name": "Lucan Pevidor",
-    "count": 53800000,
+    "count": 53900000,
     "pic": "https://yt3.ggpht.com/dr0_2_JblFcTUiV7YyGrnYRbv6FippzoLj6ok1V47beNQkflxiDEpLf4ycIreksjxaxEf9AZ=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -604,7 +604,7 @@ window.BIG_DATA = {
    }
   ],
   "failed": false,
-  "tried": "2026-12-28T08:41:40+00:00"
+  "tried": "2026-12-28T14:17:22+00:00"
  },
  "spotify": {
   "updated": "2026-12-27T18:23:27+00:00",
