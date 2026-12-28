@@ -45,6 +45,7 @@ manifest.icons.concat({ src: 'icons/apple-touch-icon.png', sizes: '180x180' }).f
 });
 const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
 files.forEach(f => { const t = read(f); check('no key in ' + f, !/AIza[\w-]{20}|sk_live_\w/.test(t)); if (f !== 'data.json') check('no emojis in ' + f, !/\p{Extended_Pictographic}/u.test(t)); });
+check('the list itself cannot get the white outline', !/<main[^>]*tabindex/.test(html));
 check('page never uses innerHTML', !/innerHTML/.test(html));
 
 const tries = [process.env.PYTHON, 'python3', 'python', 'py'].filter(Boolean);
