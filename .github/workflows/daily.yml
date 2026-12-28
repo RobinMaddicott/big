@@ -41,12 +41,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json data.js about.js
+          git add data.json data.js about.js history.js
           git diff --cached --quiet || (git commit -m "Update the lists" && git push)
       - name: Collect the website
         run: |
           mkdir -p _site
-          cp -r index.html data.json data.js about.js manifest.webmanifest icons _site/
+          cp -r index.html data.json data.js about.js history.js manifest.webmanifest icons _site/
       # The listener for Say a number. When its files do not arrive, BIG still goes online.
       - uses: actions/cache@v4
         continue-on-error: true

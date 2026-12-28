@@ -1,4 +1,4 @@
-"""Updates data.json (and data.js, the same data for opening index.html by double-click).
+"""Updates data.json (and data.js, the same data for opening index.html by double-click), and history.js for Analytics.
 
 YouTube comes from the official YouTube Data API, every day.
 The other platforms come from SociaVault, which costs credits, so they are updated once a week.
@@ -25,6 +25,10 @@ TOP = 100
 WEEK = timedelta(days=6, hours=12)      # a little under 7 days, so a late start does not skip a day
 TRY_AGAIN = timedelta(days=2, hours=12)  # after a failed weekly update
 YOUTUBE_KEEP = timedelta(days=30)       # YouTube's rules: do not keep its numbers longer than this
+# history.js: how long we remember old numbers. YouTube allows 30 days at most, and Analytics needs only a week.
+REMEMBER = {"youtube": timedelta(days=9)}
+REMEMBER_OTHERS = timedelta(days=35)
+APART = timedelta(hours=12)             # an extra update on the same day is not remembered
 MAX_GONE = 5                            # this many accounts may be deleted before we distrust the list
 
 # For each SociaVault platform: address, how to ask, where the number is, where the name is, and
@@ -113,7 +117,7 @@ def ask_youtube(accounts, key, get, wait):
         stats = item.get("statistics", {})
         count = None if stats.get("hiddenSubscriberCount") else number(stats.get("subscriberCount"))
         if count:
-            found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count, **picture(dig(item, "snippet.thumbnails.medium.url"))})
+            found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count, "views": number(stats.get("viewCount")), **picture(dig(item, "snippet.thumbnails.medium.url"))})
     return found
 
 
@@ -190,8 +194,30 @@ def due(platform, entry, now, everything):
     return not updated or now - updated >= WEEK
 
 
-def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sleep):
-    """Returns the new data. Never changes a good list because of a failure."""
+def remember(history, platform, found, now):
+    """Adds today's numbers to history: {platform: {account: [[time, count, views on YouTube], ...]}}, oldest first."""
+    past = history.setdefault(platform, {})
+    newest = max((when(readings[-1][0]) for readings in past.values() if readings), default=None)
+    if newest and now - newest < APART:
+        return
+    for a in found:
+        reading = [now.isoformat(timespec="minutes"), a["count"]]
+        past.setdefault(a["id"], []).append(reading + [a["views"]] if a.get("views") else reading)
+
+
+def forget(history, now):
+    """Removes numbers that are too old, also when an update failed."""
+    for platform, past in history.items():
+        oldest = now - REMEMBER.get(platform, REMEMBER_OTHERS)
+        for account in list(past):
+            past[account] = [r for r in past[account] if when(r[0]) >= oldest]
+            if not past[account]:
+                del past[account]
+
+
+def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sleep, history=None):
+    """Returns the new data, and adds the new numbers to history. Never changes a good list because of a failure."""
+    history = {} if history is None else history
     result = {}
     for platform in ORDER:
         entry = dict(data.get(platform) or {})
@@ -212,6 +238,9 @@ def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sle
                 odd = looks_wrong(found, entry["list"])
                 if odd:
                     raise Problem(f"the number for {', '.join(odd)} looks wrong")
+                remember(history, platform, found, now)
+                for a in found:
+                    a.pop("views", None)  # only for history.js
                 found.sort(key=lambda a: (-a["count"], a["name"]))
                 entry.update(list=found[:TOP], updated=entry["tried"], failed=False)
                 print(f"{platform}: updated, {len(entry['list'])} accounts")
@@ -225,6 +254,7 @@ def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sle
         if platform == "youtube" and last and now - last > YOUTUBE_KEEP:
             entry.update(list=[], updated=None)
             print("youtube: the list was older than 30 days and is removed, as YouTube's rules ask")
+    forget(history, now)
     return result
 
 
@@ -234,13 +264,25 @@ def save(data):
     (HERE / "data.js").write_text("window.BIG_DATA = " + text.replace("<", "\\u003c") + ";\n", encoding="utf-8")
 
 
+def read_history(path):
+    return json.loads(path.read_text(encoding="utf-8").split("=", 1)[1].strip().rstrip(";")) if path.exists() else {}
+
+
+def save_history(history, path):
+    lines = [json.dumps(p) + ": {\n" + ",\n".join(json.dumps(a) + ": " + json.dumps(r, separators=(",", ":")) for a, r in past.items()) + "\n}"
+             for p, past in history.items()]
+    path.write_text("window.BIG_HISTORY = {\n" + ",\n".join(lines).replace("<", "\\u003c") + "\n};\n", encoding="utf-8")
+
+
 def main():
     accounts = json.loads((HERE / "accounts.json").read_text(encoding="utf-8"))
     path = HERE / "data.json"
-    # If data.json cannot be read we stop here, so a good list is never overwritten by an empty one.
+    # If data.json or history.js cannot be read we stop here, so good numbers are never overwritten by nothing.
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     keys = {"youtube": os.environ.get("YOUTUBE_API_KEY", "").strip(), "sociavault": os.environ.get("SOCIAVAULT_API_KEY", "").strip()}
-    save(update(data, accounts, keys, datetime.now(timezone.utc), "--all" in sys.argv))
+    history = read_history(HERE / "history.js")
+    save(update(data, accounts, keys, datetime.now(timezone.utc), "--all" in sys.argv, history=history))
+    save_history(history, HERE / "history.js")
 
 
 if __name__ == "__main__":

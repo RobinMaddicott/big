@@ -52,10 +52,11 @@
   li.first a { min-height: 128px; background: var(--yellow); color: var(--night); }
   li.first a::before { display: none; } li.first .rank { color: inherit; font-size: 3.4rem; line-height: 1; letter-spacing: -.05em; }
   li.first .name { font-size: 1.5rem; font-weight: 850; } li.first .count { font-size: clamp(1.7rem, 9vw, 3rem); } li.first .where { color: inherit; }
-  /* The Learn more button lies on top of the row, under the number. The rest of the row opens the account. */
+  /* The two buttons lie on top of the row, under the number. The rest of the row opens the account. */
   li { position: relative; } li a { min-height: 104px; padding-bottom: 56px; } li a .rank { align-self: start; }
   li.first a { min-height: 164px; padding-bottom: 60px; }
-  .more { position: absolute; right: 8px; bottom: 8px; min-height: 44px; padding: 0 14px; border: 0; background: var(--night); color: var(--yellow); font: inherit; font-size: .95rem; font-weight: 750; cursor: pointer; touch-action: manipulation; }
+  .buttons { position: absolute; right: 8px; bottom: 8px; display: flex; gap: 6px; }
+  .more { min-height: 44px; padding: 0 14px; border: 0; background: var(--night); color: var(--yellow); font: inherit; font-size: .95rem; font-weight: 750; cursor: pointer; touch-action: manipulation; }
   @media (hover: hover) { .more:hover { background: var(--yellow); color: var(--night); } li.first .more:hover { background: var(--blue); color: #fff; } }
   dialog { width: min(480px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 4px solid var(--yellow); background: var(--deep); color: #fff; overflow: auto; overscroll-behavior: contain; }
   dialog::backdrop { background: rgba(6, 15, 82, .82); }
@@ -67,6 +68,14 @@
   .story p { margin: 12px 0 0; } .story .place { margin-top: 4px; color: var(--yellow); font-weight: 650; }
   .story .go { display: block; margin-top: 18px; padding: 13px 16px; background: var(--yellow); color: var(--night); font-weight: 800; text-align: center; text-decoration: none; }
   .story .from { color: var(--pale); font-size: .85rem; overflow-wrap: anywhere; } .story .from a { color: #fff; }
+  .numbers { padding-top: 64px; } .change { margin: 18px 0 0; font: 900 2.6rem/1 "Arial Black", "Helvetica Neue", Roboto, system-ui, sans-serif; letter-spacing: -.03em; color: var(--yellow); }
+  .story .change + p { margin-top: 6px; font-weight: 650; } .story h3 { margin: 26px 0 0; font-size: 1.1rem; font-weight: 800; }
+  .chart { margin-top: 10px; } .chart svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+  .chart text { fill: var(--pale); font-size: 12px; font-variant-numeric: tabular-nums; } .chart .grid { stroke: rgba(223, 229, 255, .22); }
+  .chart .line { fill: none; stroke: var(--yellow); stroke-width: 2.5; stroke-linejoin: round; } .chart .dot { fill: var(--yellow); stroke: var(--deep); stroke-width: 2; } .chart .bar { fill: var(--yellow); }
+  .chart .on { fill: #fff; } .story .read { min-height: 2.8em; margin-top: 6px; font-size: .95rem; font-weight: 650; }
+  details { font-size: .95rem; } summary { padding: 10px 0; color: var(--pale); cursor: pointer; } table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 6px 0; border-top: 1px solid rgba(223, 229, 255, .22); font-weight: 500; text-align: left; } td { text-align: right; font-variant-numeric: tabular-nums; }
   .empty { padding: 28px 20px; background: var(--deep); } .empty strong { display: block; font-size: 1.2rem; }
   footer { margin-top: 28px; padding-top: 16px; border-top: 3px solid var(--yellow); color: var(--pale); font-size: .93rem; } footer p { margin: 0 0 8px; } footer a { color: #fff; }
   @media (min-width: 620px) { [role=tablist] { grid-template-columns: repeat(7, 1fr); } [role=tab]:nth-child(n) { grid-column: auto; } li a { min-height: 68px; } }
@@ -84,11 +93,12 @@
     <p>We compare at least 120 very big accounts on each platform, and show the top 100. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
     <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
     <p>Learn more: the descriptions come from Wikipedia. A picture is loaded from Wikipedia or from the platform when you open it.</p>
+    <p>Analytics: BIG works out the changes and the views per day itself, from the numbers it got on each date. They are not official numbers of the platforms.</p>
     <p>Say a number: BIG listens on your own device, and your voice is not sent anywhere. The microphone goes off after two minutes, or when you leave BIG. The listener is <a href="https://github.com/ccoreilly/vosk-browser">Vosk</a>, and it stays on your device after the first download.</p>
   </footer>
 </div>
 <dialog id="more" aria-labelledby="more-name"></dialog>
-<!-- data.js is only used when the page is opened by double-click; online the page reads data.json. -->
+<!-- history.js is only loaded by Analytics. data.js is only used when the page is opened by double-click; online the page reads data.json. -->
 <script>
 (function () {
   'use strict';
@@ -101,6 +111,9 @@
     { id: 'x', name: 'X', unit: 'followers', url: 'https://x.com/' },
     { id: 'facebook', name: 'Facebook', unit: 'followers', url: 'https://www.facebook.com/' }
   ];
+  // Analytics on YouTube: true shows subscribers gained or lost and views per day. YouTube's rules are not clear about that, so when
+  // YouTube objects, make this false: then only YouTube's own totals are shown.
+  var YOUTUBE_CHANGES = true;
   var tabs = document.getElementById('tabs'), panel = document.getElementById('panel'), search = document.getElementById('search');
   var more = document.getElementById('more'), about = null, open = 0;
   var data = null, now = P.some(function (p) { return '#' + p.id === location.hash; }) ? location.hash.slice(1) : 'youtube';
@@ -127,7 +140,10 @@
     link.append(el('span', 'rank', rank), who, count);
     var button = el('button', 'more', 'Learn more'); button.type = 'button'; button.setAttribute('aria-label', 'Learn more about ' + a.name);
     button.addEventListener('click', function () { learn(p, a, rank); });
-    li.append(link, button); return li;
+    var stats = el('button', 'more', 'Analytics'); stats.type = 'button'; stats.setAttribute('aria-label', 'Analytics of ' + a.name);
+    stats.addEventListener('click', function () { analytics(p, a, rank); });
+    var both = el('div', 'buttons'); both.append(stats, button);
+    li.append(link, both); return li;
   }
   function out(text, url) { var n = el('a', '', text); n.href = url; n.target = '_blank'; n.rel = 'noopener'; return n; }
   // The descriptions are a big file, so we only get them when somebody wants to learn more.
@@ -167,6 +183,114 @@
         story.append(by);
       };
       pic.src = img;
+    });
+  }
+  // --- Analytics ---
+  var DAY = 86400000, past = null, pastFor = '';
+  function getPast(done) {
+    // When the lists are newer than the numbers we have here, we get them again.
+    var stamp = P.map(function (p) { return entry(p).updated; }).join();
+    if (past && pastFor === stamp) return done(past);
+    var s = el('script'); s.src = 'history.js?' + encodeURIComponent(entry(P[0]).updated || '');
+    s.onload = function () { past = window.BIG_HISTORY || null; pastFor = stamp; s.remove(); done(past); };
+    s.onerror = function () { s.remove(); done(null); };
+    document.body.append(s);
+  }
+  // Compares the newest number with the one of a week earlier. Without one, with the oldest in that week, or else with the one before.
+  function weekChange(list) {
+    if (list.length < 2) return null;
+    var last = list[list.length - 1], from = list.find(function (r) { return Date.parse(last[0]) - Date.parse(r[0]) <= 7.6 * DAY; });
+    if (from === last) from = list[list.length - 2];
+    var days = (Date.parse(last[0]) - Date.parse(from[0])) / DAY;
+    return { from: from, to: last, by: last[1] - from[1], week: days >= 6.3 && days <= 7.6 };
+  }
+  // Views per day between every two readings of the last week. YouTube sometimes takes views away; then there is no number for that day.
+  function viewsPerDay(list) {
+    var all = [], last = list.length && Date.parse(list[list.length - 1][0]);
+    for (var i = 1; i < list.length; i++) {
+      var a = list[i - 1], b = list[i], days = (Date.parse(b[0]) - Date.parse(a[0])) / DAY;
+      if (a[2] && b[2] && days > 0 && b[2] >= a[2] && last - Date.parse(a[0]) <= 7.6 * DAY) all.push({ from: a[0], at: b[0], n: Math.round((b[2] - a[2]) / days) });
+    }
+    return all;
+  }
+  function date(text, long) { return new Date(text).toLocaleDateString('en-GB', { day: 'numeric', month: long ? 'long' : 'short' }); }
+  function full(n) { return n.toLocaleString('en-GB'); }
+  // The lines behind the chart: 3 to 6 round numbers.
+  function ticks(low, high) {
+    var step = Math.pow(10, Math.floor(Math.log10((high - low) / 3))), all = [];
+    [5, 2].some(function (m) { if ((high - low) / (step * m) >= 2.5) { step *= m; return true; } });
+    step = Math.max(1, step);
+    for (var n = Math.ceil(low / step) * step; n <= high + step / 1e6; n += step) all.push(n);
+    var u = high >= 1e9 ? [1e9, 'B'] : high >= 1e6 ? [1e6, 'M'] : high >= 1e3 ? [1e3, 'K'] : [1, ''], digits = Math.max(0, Math.ceil(-Math.log10(step / u[0]) - 1e-9));
+    return all.map(function (n) { return { n: n, text: n ? (n / u[0]).toFixed(digits) + u[1] : '0' }; });
+  }
+  function svg(tag, set, text) { var n = document.createElementNS('http://www.w3.org/2000/svg', tag); Object.keys(set).forEach(function (k) { n.setAttribute(k, set[k]); }); if (text != null) n.textContent = text; return n; }
+  // points: [{ at: date, from: date (bars only), n: number }]. Bars start at zero; a line zooms in, or a change would be too small to see.
+  function chart(box, title, unit, points, bars) {
+    var hold = el('div', 'chart'), read = el('p', 'read'); box.append(el('h3', '', title), hold);
+    var ns = points.map(function (o) { return o.n; }), low = bars ? 0 : Math.min.apply(null, ns), high = Math.max.apply(null, ns), room = high - low || Math.max(high * .01, 4);
+    if (!bars) { low = Math.max(0, low - room * .15); }
+    high += room * .15;
+    var W = Math.max(240, hold.clientWidth), H = 190, marks = ticks(low, high), left = Math.max.apply(null, marks.map(function (t) { return t.text.length; })) * 7.5 + 10, right = 22, top = 8, bottom = H - 26;
+    var pic = svg('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': title + '. The table below has all the numbers.' });
+    function y(n) { return bottom - (n - low) / (high - low) * (bottom - top); }
+    marks.forEach(function (t) { pic.append(svg('line', { 'class': 'grid', x1: left, x2: W, y1: y(t.n), y2: y(t.n) }), svg('text', { x: left - 8, y: y(t.n) + 4, 'text-anchor': 'end' }, t.text)); });
+    var t0 = Date.parse(points[0].at), t1 = Date.parse(points[points.length - 1].at), slot = (W - left) / points.length;
+    function x(o, i) { return bars ? left + slot * (i + .5) : left + right + (t1 > t0 ? (Date.parse(o.at) - t0) / (t1 - t0) : .5) * (W - left - 2 * right); }
+    if (!bars) pic.append(svg('polyline', { 'class': 'line', points: points.map(function (o, i) { return x(o, i) + ',' + y(o.n); }).join(' ') }));
+    var shapes = points.map(function (o, i) {
+      var wide = Math.min(36, slot - 4), tall = Math.max(1, bottom - y(o.n)), r = Math.min(4, tall), l = x(o, i) - wide / 2;
+      var s = bars ? svg('path', { 'class': 'bar', d: 'M' + l + ' ' + bottom + 'v' + (r - tall) + 'q0 ' + -r + ' ' + r + ' ' + -r + 'h' + (wide - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'v' + (tall - r) + 'z' }) : svg('circle', { 'class': 'dot', cx: x(o, i), cy: y(o.n), r: 5.5 });
+      pic.append(s); return s;
+    });
+    // Dates under the chart: the last one always, the others when there is room.
+    var free = Infinity;
+    for (var i = points.length - 1; i >= 0; i--) if (free - x(points[i], i) >= 48) { free = x(points[i], i); pic.append(svg('text', { x: free, y: H - 6, 'text-anchor': 'middle' }, date(points[i].at))); }
+    function when(o) { return bars ? date(o.from, true) + ' to ' + date(o.at, true) : date(o.at, true); }
+    function pick(i) {
+      shapes.forEach(function (s, k) { s.classList.toggle('on', k === i); });
+      read.textContent = when(points[i]) + ': ' + full(points[i].n) + ' ' + unit;
+    }
+    function near(e) {
+      var at = (e.clientX - pic.getBoundingClientRect().left) * W / pic.getBoundingClientRect().width, best = 0;
+      points.forEach(function (o, i) { if (Math.abs(x(o, i) - at) < Math.abs(x(points[best], best) - at)) best = i; });
+      pick(best);
+    }
+    pic.addEventListener('pointermove', near); pic.addEventListener('pointerdown', near);
+    hold.append(pic); pick(points.length - 1);
+    var table = el('table'), fold = el('details');
+    points.forEach(function (o) { var tr = el('tr'), th = el('th', '', when(o)); th.scope = 'row'; tr.append(th, el('td', '', full(o.n))); table.append(tr); });
+    fold.append(el('summary', '', 'Show the numbers'), table); box.append(read, fold);
+  }
+  function analytics(p, a, rank) {
+    var mine = ++open, close = el('button', 'close', 'Close'), story = el('div', 'story numbers'), name = el('h2', '', a.name), wait = el('p', '', 'Loading...'), yt = p.id === 'youtube';
+    close.type = 'button'; close.addEventListener('click', function () { more.close(); }); name.id = 'more-name'; wait.setAttribute('role', 'status');
+    story.append(name, el('p', 'place', 'Number ' + rank + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit), wait);
+    more.replaceChildren(close, story); more.showModal(); more.scrollTop = 0;
+    getPast(function (all) {
+      if (mine !== open || !more.open) return;
+      if (!all) { wait.textContent = 'The numbers did not load. Check your internet connection and try again.'; return; }
+      var list = (all[p.id] && all[p.id][a.id]) || [], change = weekChange(list), note = [];
+      var end = list.length && Date.parse(list[list.length - 1][0]);
+      wait.remove();
+      if (!change) story.append(el('p', '', list.length ? 'Not enough numbers yet. BIG has only one, from ' + date(list[0][0], true) + '. ' + (yt ? 'It gets a new one every day.' : 'It gets a new one every week, so come back around ' + date(end + 7 * DAY, true) + '.') : 'BIG has no older numbers of ' + a.name + ' yet.'));
+      if (change && (!yt || YOUTUBE_CHANGES)) {
+        var dates = date(change.from[0], true) + ' to ' + date(change.to[0], true);
+        story.append(el('p', 'change', change.by ? (change.by > 0 ? '+' : '\u2212') + short(Math.abs(change.by)) : 'No change'),
+          el('p', '', (change.by ? p.unit + (change.by > 0 ? ' gained' : ' lost') : 'in ' + p.unit) + (change.week ? ' in a week, ' : ' so far, ') + dates));
+        if (change.from[1] % 1e5 === 0 && change.to[1] % 1e5 === 0) note.push(p.name + ' rounds this number, so a small change does not show.');
+      }
+      if (yt) {
+        var views = YOUTUBE_CHANGES ? viewsPerDay(list) : list.filter(function (r) { return r[2]; }).map(function (r) { return { at: r[0], n: r[2] }; });
+        if (views.length > (YOUTUBE_CHANGES ? 0 : 1)) chart(story, YOUTUBE_CHANGES ? 'Views per day' : 'Total views', YOUTUBE_CHANGES ? 'views per day' : 'views', views, YOUTUBE_CHANGES);
+        else story.append(el('h3', '', 'Views'), el('p', '', 'The chart with views starts when BIG has counted them on two days.'));
+      }
+      if (change) chart(story, p.unit[0].toUpperCase() + p.unit.slice(1), p.unit, list.filter(function (r) { return !yt || end - Date.parse(r[0]) <= 7.6 * DAY; }).map(function (r) { return { at: r[0], n: r[1] }; }), false);
+      if (p.id === 'spotify') note.push('Monthly listeners are the people who listened in the last 28 days. Spotify does not show listeners per day.');
+      else if (!yt) note.push('BIG only gets followers from ' + p.name + ', not how many people were watching.');
+      if (yt) note.push(YOUTUBE_CHANGES ? 'The totals come from YouTube. BIG works out the change and the views per day itself.' : 'These numbers come from YouTube.');
+      story.append(el('p', 'from', note.join(' ')));
+      var go = out('Open on ' + p.name, p.url + encodeURIComponent(a.id)); go.className = 'go'; story.append(go);
     });
   }
   more.addEventListener('click', function (e) { if (e.target === more) more.close(); });

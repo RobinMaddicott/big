@@ -43,3 +43,10 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
 - Tool: vosk-browser 0.0.8 (Apache 2.0) with `vosk-model-small-en-us-0.15` from alphacephei.com. Together about 47 MB. The sound stays on the phone.
 - `get-files.sh` downloads them when the website is made, and refuses a file that is not exactly the one we checked.
 - Tried with two computer voices, normal and higher: 398 of 398 numbers right. Isaac's own voice in the iPhone app: 10 of 10.
+
+## Analytics (28 December 2026)
+- Views come with the subscribers from the YouTube API, so they cost nothing extra. The first numbers are the lists that were already saved
+  in git on 27 and 28 December, without views.
+- YouTube's rules: statistics may be kept for 30 days (III.E.4.b), we keep 9. Rule III.E.4.h forbids new or derived metrics, but the guide
+  names "Number of subscribers gained or lost" as acceptable. So it is not certain that we may show it.
+- Spotify gives monthly listeners only. From the others we only collect followers, so there is no chart of people watching.
