@@ -170,7 +170,7 @@
     document.body.append(s);
   }
   // What we may show of it, or null. The link must really go to that platform.
-  function best(all, p, a) {
+  function mostViewed(all, p, a) {
     var t = (all[p.id] || {})[a.id], words = BEST[p.id];
     if (!words || !t || typeof t.title !== 'string' || !t.title || !Number.isInteger(t.count) || t.count < 1 || !/^https:\/\/(www\.youtube\.com\/watch\?v=|open\.spotify\.com\/track\/)[\w-]+$/.test(t.url)) return null;
     return { head: words[0], title: t.title, views: short(t.count) + ' ' + words[1], exact: t.count.toLocaleString('en-GB') + ' ' + words[1], url: t.url, pic: /^https:\/\/[\w.-]+\//.test(t.pic) ? t.pic : '',
@@ -211,7 +211,7 @@
     var spot = el('div', 'best'); story.insertBefore(spot, go);
     more.replaceChildren(close, face, story); more.showModal(); more.scrollTop = 0;
     getTops(function (all) {
-      var b = mine === open && more.open && best(all, p, a); if (!b) return;
+      var b = mine === open && more.open && mostViewed(all, p, a); if (!b) return;
       var link = out('', b.url), words = el('span'), views = el('span', 'views', b.views); views.title = b.exact;
       words.append(el('span', 'title', b.title), views); link.append(words);
       if (b.pic) {
