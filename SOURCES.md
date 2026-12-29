@@ -59,9 +59,13 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
   the page says where the answer comes from. Kept 28 days at most (YouTube allows 30), refreshed weekly.
 - Spotify: SociaVault's `spotify/artist` answer has `data.discography.topTracks` with a `playcount` per song. We take the highest.
   It is Spotify's own list of the artist's popular songs (about ten), so a very old hit could be missing. No extra credits.
-- Not built yet, waiting for Dad's yes (about 100 credits a week each): TikTok (`tiktok/videos` with `sort_by=popular`), X
-  (`twitter/user-tweets`, about 100 popular posts with view counts, only newer posts have views), Twitch (`twitch/user/videos` with
-  `sort_by=VIEWS`; old live streams are deleted, so clips through Twitch's own free API would be more honest, but need a new key).
+- TikTok: `tiktok/videos` with `sort_by=popular`. We take the video with the most plays that names the account as its author.
+- X: `twitter/user-tweets`, which gives about 100 popular posts. We take the one with the most views that the account wrote itself
+  (no reposts). Only newer posts have a number of views.
+- Twitch: `twitch/user/videos` with `sort_by=VIEWS`, up to 100 videos. Old live streams are deleted by Twitch, so this is the most
+  viewed video that is still there. Clips through Twitch's own free API could be added later, but need a new key.
+- These three cost 1 credit per account, 300 a week. When the first 5 accounts of a platform give nothing usable the robot stops
+  and writes in its log what the answer looked like (names only), and it does not try again for a week.
 - Not possible: Instagram and Facebook only give the latest 10 or so posts per credit, with no "most viewed" order.
 - All of this was read in the services' manuals on 29 December 2026. The keys only live at GitHub, so the first real answers
   come from the robot.

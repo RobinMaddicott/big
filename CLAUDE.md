@@ -7,8 +7,9 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   last good list and its old date stay.
 - Keys only live in GitHub Actions secrets: `YOUTUBE_API_KEY` and `SOCIAVAULT_API_KEY`. Never in the code, the chat or a log.
 - **Cost:** YouTube every day (official API). The other lists once a week through SociaVault: 1 credit per
-  account, 720 a week, about 3,100 a month. Dad chose weekly and said yes to this
-  amount (27 December 2026). Ask before making it cost more.
+  account, 720 a week. Plus 300 a week for the most viewed video or post on TikTok, X and Twitch. Together about
+  4,400 a month. Dad said yes to the lists on 27 December 2026 and to the extra 300 on 29 December 2026 (Isaac passed it on).
+  Ask before making it cost more.
 - **Live** at https://robinmaddicott.github.io/big/ since 27 December 2026. The repo is public (free GitHub Pages needs that),
   so never put anything private in it, and keep GitHub's private email address in this repo's git settings.
 - Every account in `accounts.json` must be checked before it is added (see `SOURCES.md`).
@@ -20,9 +21,9 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   Isaac asked for this on 29 December 2026.
 - **Most viewed video / most played song** (inside Learn more, with its thumbnail). YouTube: the official API's search, free, but only
   100 searches a day, so the robot does 45 channels a run and each channel again after a week. Spotify: the song with the most plays
-  in the artist's popular list, which comes with the weekly answer we already pay for. Isaac also wants TikTok, X and Twitch
-  (29 December 2026): that costs about 300 credits a week more, so **Dad must say yes first**. Instagram and Facebook cannot give
-  an honest "most viewed ever", so they stay out.
+  in the artist's popular list, which comes with the weekly answer we already pay for. TikTok, X and Twitch: 1 SociaVault credit
+  per account in the top 100, once a week, so 300 a week. Never twice in a week, also not after a failure. Instagram and Facebook
+  cannot give an honest "most viewed ever", so they stay out.
 - **Say a number** uses Vosk, a listener that works on the device itself: free, no key, the sound goes nowhere. 47 MB, downloaded once
   and only after asking. Do not go back to the browser's own speech recognition: it went deaf in Isaac's iPhone app (WebKit bug
   321436). The microphone stays on for two minutes on purpose. When listening fails, a number box appears.
