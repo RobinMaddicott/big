@@ -26,6 +26,25 @@ Object.keys(people).forEach(p => {
   check(p + ' pictures have a safe address', (data[p].list || []).every(a => a.pic === undefined || web(a.pic)));
 });
 Object.values(about.pages).forEach(a => check('description of ' + a.title, a.text.length >= 30 && a.text.length < 490 && web(a.link) && !/<\w/.test(a.text) && (!a.img || web(a.img) && web(a.file) && a.by && a.license)));
+const services = ['Netflix', 'Prime Video', 'Disney+', 'Apple TV'], goodShow = s => s.title && typeof s.title === 'string' && services.includes(s.on) && (s.link === undefined || web(s.link));
+Object.values(about.pages).forEach(a => check('also on of ' + a.title, (a.item === undefined || /^Q\d+$/.test(a.item)) && (a.shows || []).every(goodShow)
+  && Object.entries(a.also || {}).every(([p, ids]) => people[p] && ids.length && ids.length <= 2 && ids.every(i => typeof i === 'string' && i))));
+Object.keys(people).forEach(p => {
+  check(p + ' shows by hand are complete', people[p].every(a => (a.shows || []).every(s => goodShow(s) && s.link)));
+  check(p + ' shows without a page belong to accounts we know', Object.entries((about.shows || {})[p] || {}).every(([i, l]) => people[p].some(a => a.id === i) && l.every(goodShow)));
+});
+{
+  const P = [{ id: 'youtube', name: 'YouTube', unit: 'subscribers', url: 'https://y/' }, { id: 'tiktok', name: 'TikTok', unit: 'followers', url: 'https://t/@' }, { id: 'x', name: 'X', unit: 'followers', url: 'https://x/' }];
+  const lists = { youtube: [{ id: 'UCa', name: 'Ann', count: 9e6 }, { id: 'UCb', name: 'Ann Plays', count: 5e6 }, { id: 'UCc', name: 'Ann', count: 4e6 }], tiktok: [{ id: 'bob', name: 'Bob', count: 3 }, { id: 'Ann', name: 'Ann', count: 2 }], x: [] };
+  const all = { accounts: { youtube: { UCa: 'Ann A', UCb: 'Ann A', UCc: null }, tiktok: { bob: 'Bob', Ann: 'Ann A' } }, shows: { youtube: { UCc: [{ title: 'Alone', on: 'Netflix', link: 'javascript:x' }] } },
+    pages: { 'Ann A': { item: 'Q1', also: { youtube: ['UCa', 'UCz'], tiktok: ['ann'], x: ['AnnX'] }, shows: [{ title: 'Ann Show', on: 'Netflix', link: 'https://n/1' }], moreShows: 2 }, Bob: {} } };
+  const alsoOn = new Function('P', 'entry', 'short', html.match(/  function alsoOn\([\s\S]*?\n  }\n/)[0] + 'return alsoOn;')(P, q => ({ list: lists[q.id] }), n => String(n));
+  const lines = (p, a) => alsoOn(all, P.find(q => q.id === p), a).map(x => [x.where, x.text, x.url].join('|'));
+  check('also on: other lists, other accounts and shows', JSON.stringify(lines('youtube', lists.youtube[0])) === JSON.stringify(['YouTube|Ann Plays, number 2, 5000000 subscribers|https://y/UCb',
+    'TikTok|number 2, 2 followers|https://t/@Ann', 'X|@AnnX|https://x/AnnX', 'Netflix|Ann Show|https://n/1', '|and 2 more shows|']));
+  check('also on: Wikidata fills in where we have nobody', lines('tiktok', lists.tiktok[1]).join() === 'YouTube|number 1, 9000000 subscribers|https://y/UCa,YouTube|Ann Plays, number 2, 5000000 subscribers|https://y/UCb,X|@AnnX|https://x/AnnX,Netflix|Ann Show|https://n/1,|and 2 more shows|');
+  check('also on: nothing without a checked page, even with the same name', lines('tiktok', lists.tiktok[0]).length === 0 && JSON.stringify(lines('youtube', lists.youtube[2])) === '["Netflix|Alone|"]');
+}
 const old = {}; new Function('window', read('history.js'))(old); const past = old.BIG_HISTORY;
 Object.keys(past).forEach(p => {
   const all = Object.entries(past[p]);

@@ -3,6 +3,7 @@
 Everything comes from Wikipedia. Wikidata knows which page belongs to which account, by the exact account ID,
 so we never guess from a name. An account can also have a page that we checked by hand ("wiki" in accounts.json).
 An account without a page gets no text: the app then says that there is no description yet.
+The same Wikidata item also tells us the other accounts of that person, and their shows on streaming services ("Also on").
 Free, no key needed. Runs once a week, or when somebody new is on a list.
 
 Run: python about.py            (when it is due)
@@ -32,6 +33,11 @@ WIKIDATA = "https://query.wikidata.org/sparql?"
 # The Wikidata property that holds the account ID of each platform.
 PROPERTY = {"youtube": "P2397", "spotify": "P1902", "tiktok": "P7085", "instagram": "P2003", "twitch": "P5797", "x": "P2002", "facebook": "P2013"}
 EXACT = ("youtube", "spotify")           # here capitals matter; everywhere else they do not
+ALSO_MOST = 2                            # with more accounts than this on one platform we cannot tell which is the main one
+SHOWS_MOST = 4                           # shows we name for one person; the rest is only counted
+# The streaming services we name, by their Wikidata item. Checked by hand on 29 December 2026.
+SERVICES = {"Q907311": "Netflix", "Q4740856": "Prime Video", "Q54958752": "Disney+", "Q62446736": "Apple TV"}
+ROLES = ("P371", "P170", "P921")         # presenter, creator, main subject. Not "cast member": that is everybody who is in it for a moment
 SHORT_WORDS = re.compile(r"(?:\b[A-Z]|\b(?:Jr|Sr|Dr|Mr|Mrs|Ms|St|Inc|Ltd|Co|Corp|No|vs|feat|lit|pronounced))\.$")
 
 
@@ -79,6 +85,100 @@ def find_pages(platform, ids, get, wait):
         for row in reply["results"]["bindings"]:
             found.setdefault(same(platform, row["id"]["value"]), set()).add(row["title"]["value"])
     return {i: next(iter(found[same(platform, i)])) for i in ids if len(found.get(same(platform, i), ())) == 1}
+
+
+def find_also(titles, get, wait):
+    """{Wikipedia title: {"item": its Wikidata item, "also": {platform: [account IDs]}}}"""
+    found = {}
+    pairs = " ".join(f'(p:{code} ps:{code} "{platform}")' for platform, code in PROPERTY.items())
+    for start in range(0, len(titles), 50):
+        names = " ".join(json.dumps(t) + "@en" for t in titles[start:start + 50])
+        query = f"""SELECT ?name ?item ?platform ?account WHERE {{ VALUES ?name {{ {names} }}
+          ?page schema:name ?name ; schema:isPartOf <https://en.wikipedia.org/> ; schema:about ?item .
+          OPTIONAL {{ VALUES (?claim ?value ?platform) {{ {pairs} }} ?item ?claim ?s . ?s ?value ?account .
+            FILTER NOT EXISTS {{ ?s wikibase:rank wikibase:DeprecatedRank }} FILTER NOT EXISTS {{ ?s pq:P582 ?end }} }} }}"""
+        reply = ask(WIKIDATA + urllib.parse.urlencode({"query": query, "format": "json"}), get, wait)
+        for row in reply["results"]["bindings"]:
+            fact = found.setdefault(row["name"]["value"], {"item": row["item"]["value"].rsplit("/", 1)[-1], "also": {}})
+            if "account" in row and row["platform"]["value"] in PROPERTY:
+                fact["also"].setdefault(row["platform"]["value"], set()).add(row["account"]["value"])
+    for fact in found.values():
+        fact["also"] = {p: sorted(ids) for p, ids in sorted(fact["also"].items()) if len(ids) <= ALSO_MOST}
+    return {t: f for t, f in found.items() if re.fullmatch(r"Q\d+", f["item"])}
+
+
+def find_shows(items, get, wait):
+    """{Wikidata item: [{title, on, and when we have one: link}]}, the most important first.
+
+    A show counts when the service made it (original broadcaster), or when streaming services are its only distributors.
+    A cinema film that was also on Netflix for a while does not count.
+    """
+    shows = {}
+    roles = " ".join("wdt:" + r for r in ROLES)
+    for start in range(0, len(items), 25):
+        ids = " ".join("wd:" + i for i in items[start:start + 25])
+        query = f"""SELECT ?item ?show ?role ?name ?made ?sent ?netflix ?page WHERE {{ VALUES ?item {{ {ids} }} VALUES ?role {{ {roles} }}
+          ?show ?role ?item ; rdfs:label ?name . FILTER(LANG(?name) = "en")
+          {{ ?show wdt:P449 ?made }} UNION {{ ?show wdt:P750 ?sent }}
+          OPTIONAL {{ ?show wdt:P1874 ?netflix }}
+          OPTIONAL {{ ?page schema:about ?show ; schema:isPartOf <https://en.wikipedia.org/> }} }}"""
+        reply = ask(WIKIDATA + urllib.parse.urlencode({"query": query, "format": "json"}), get, wait)
+        for row in reply["results"]["bindings"]:
+            end = {k: v["value"].rsplit("/", 1)[-1] for k, v in row.items()}
+            show = shows.setdefault((end["item"], end["show"]), {"title": row["name"]["value"], "made": set(), "sent": set(), "role": len(ROLES)})
+            show["made"].add(end.get("made"))
+            show["sent"].add(end.get("sent"))
+            show["role"] = min(show["role"], ROLES.index(end["role"]) if end["role"] in ROLES else len(ROLES))
+            if re.fullmatch(r"\d+", end.get("netflix", "")):
+                show["netflix"] = end["netflix"]
+            if "page" in row:
+                show["page"] = wikimedia(row["page"]["value"])
+    found = {}
+    for (item, _), show in sorted(shows.items(), key=lambda s: (s[1]["role"], s[1]["title"], s[0])):
+        sent = show["sent"] - {None}
+        on = [name for code, name in SERVICES.items() if code in show["made"] or code in sent and sent <= set(SERVICES)]
+        for service in on if item not in SERVICES else []:
+            link = "https://www.netflix.com/title/" + show["netflix"] if service == "Netflix" and "netflix" in show else show.get("page")
+            entry = {"title": show["title"][:80], "on": service, **({"link": link} if link else {})}
+            if not any((e["title"], e["on"]) == (entry["title"], service) for e in found.setdefault(item, [])):
+                found[item].append(entry)
+    return found
+
+
+def by_hand_shows(account):
+    """The shows in accounts.json that we checked ourselves. Anything that is not exactly right is left out."""
+    good = []
+    for show in account.get("shows") or []:
+        title, on, link = show.get("title"), show.get("on"), show.get("link")
+        if isinstance(title, str) and title and on in SERVICES.values() and (link is None or re.match(r"https://[\w.-]+/", str(link))):
+            good.append({"title": title, "on": on, **({"link": link} if link else {})})
+    return good
+
+
+def extras(pages, old, get, wait):
+    """Adds to every page what else we know about the same Wikidata item: other accounts and shows."""
+    same_page = {}
+    for page in pages.values():
+        same_page.setdefault(page["title"], []).append(page)
+    for title, fact in find_also(sorted(same_page), get, wait).items():
+        for page in same_page.get(title, []):
+            page["item"] = fact["item"]
+            if fact["also"]:
+                page["also"] = fact["also"]
+    try:
+        shows = find_shows(sorted({p["item"] for p in pages.values() if "item" in p}), get, wait)
+    except Problem as problem:  # shows are the heaviest question. When it fails, the shows we had stay.
+        print(f"::warning::shows: not updated, the old ones stay. Reason: {problem}")
+        for asked, page in pages.items():
+            before = old.get("pages", {}).get(asked, {})
+            page.update({k: before[k] for k in ("shows", "moreShows") if k in before and before.get("item") == page.get("item")})
+        return
+    for page in pages.values():
+        mine = shows.get(page.get("item"), [])
+        if mine:
+            page["shows"] = mine[:SHOWS_MOST]
+        if len(mine) > SHOWS_MOST:
+            page["moreShows"] = len(mine) - SHOWS_MOST
 
 
 def tidy(match):
@@ -176,7 +276,7 @@ def credit(pages, get, wait):
 
 def due(old, data, now):
     updated = when(old.get("updated"))
-    if not updated or now - updated >= WEEK:
+    if not updated or now - updated >= WEEK or "shows" not in old:
         return True
     return any(a["id"] not in old["accounts"].get(p, {}) for p in ORDER for a in dig(data, p + ".list") or [])
 
@@ -193,11 +293,25 @@ def collect(old, data, accounts, now, get=fetch, wait=time.sleep):
         titles[platform] = {i: found.get(i) for i in ids}
     pages = read_pages(sorted({t for p in titles.values() for t in p.values() if t}), get, wait)
     result = {p: {i: t if t in pages else None for i, t in people.items()} for p, people in titles.items()}
+    extras(pages, old, get, wait)
+    # Shows we checked ourselves come first. They go with the page, so they show on every account of that person.
+    hand = {}
+    for platform in ORDER:
+        for account in accounts[platform]:
+            mine = by_hand_shows(account)
+            if not mine or account["id"] not in result[platform]:
+                continue
+            page = pages.get(result[platform][account["id"]])
+            if page is None:
+                hand.setdefault(platform, {})[account["id"]] = mine
+                continue
+            rest = [s for s in page.get("shows", []) if (s["title"], s["on"]) not in {(m["title"], m["on"]) for m in mine}]
+            page["shows"] = mine + [s for s in rest if s not in mine]
     had = [(p, i) for p, people in old.get("accounts", {}).items() for i, t in people.items() if t and i in result.get(p, {})]
     lost = [pair for pair in had if not result[pair[0]][pair[1]]]
     if len(lost) > MAX_LOST * len(had):
         raise Problem(f"{len(lost)} of {len(had)} descriptions disappeared")
-    return {"updated": now.isoformat(timespec="seconds"), "accounts": result, "pages": pages}
+    return {"updated": now.isoformat(timespec="seconds"), "accounts": result, "pages": pages, "shows": hand}
 
 
 def load(path):
