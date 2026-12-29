@@ -1,5 +1,6 @@
 """Updates data.json (and data.js, the same data for opening index.html by double-click), history.js for Analytics,
-and top.js: the most viewed video of each YouTube channel and the most played song of each Spotify artist.
+and top.js: the most viewed video of each YouTube channel, the most played song of each Spotify artist, and the most viewed
+video or post on TikTok, X and Twitch (1 SociaVault credit per account, once a week: Dad said yes on 29 December 2026).
 
 YouTube comes from the official YouTube Data API, every day.
 The other platforms come from SociaVault, which costs credits, so they are updated once a week.
@@ -30,9 +31,10 @@ YOUTUBE_KEEP = timedelta(days=30)       # YouTube's rules: do not keep its numbe
 REMEMBER = {"youtube": timedelta(days=9)}
 # top.js. YouTube allows 100 searches a day, apart from its other questions. We use fewer, so a second run on one day still fits.
 SEARCHES = 45                           # channels we ask about in one run. The whole list is done in three days
-LOOK_AT = 5                             # videos we compare for one channel: the search is not always in perfect order
+LOOK_AT = 25                            # videos we compare for one channel: the search is not always in perfect order
 TOP_KEEP = timedelta(days=28)           # an older answer is removed (YouTube's rules say 30 days)
 YOUTUBE_API = "https://www.googleapis.com/youtube/v3/"
+PROBE = 5                               # when the first accounts give nothing usable we stop, so a changed answer cannot eat the credits
 REMEMBER_OTHERS = timedelta(days=35)
 APART = timedelta(hours=12)             # an extra update on the same day is not remembered
 MAX_GONE = 5                            # this many accounts may be deleted before we distrust the list
@@ -186,9 +188,122 @@ def youtube_tops(tops, channels, key, now, get=fetch, wait=time.sleep):
     return done
 
 
+def items(value):
+    """SociaVault sometimes gives a list as {"0": ..., "1": ...}."""
+    value = list(value.values()) if isinstance(value, dict) else value
+    return [v for v in value if isinstance(v, dict)] if isinstance(value, list) else []
+
+
+def urls(value):
+    value = list(value.values()) if isinstance(value, dict) else value
+    return [u for u in value if isinstance(u, str)] if isinstance(value, list) else []
+
+
+def line(text, fallback):
+    """One short line of text for a title."""
+    text = " ".join(text.split()) if isinstance(text, str) else ""
+    return (text[:117].rsplit(" ", 1)[0] + "..." if len(text) > 120 else text) or fallback
+
+
+def is_same(a, b):
+    return isinstance(a, str) and a.lower() == b.lower()
+
+
+def top_tiktok(reply, handle):
+    best = None
+    for video in items(dig(reply, "data.aweme_list")):
+        views, code = number(dig(video, "statistics.play_count")), video.get("aweme_id")
+        if views and isinstance(code, str) and code.isdigit() and is_same(dig(video, "author.unique_id"), handle) and (not best or views > best["count"]):
+            # Some of TikTok's pictures are in a format that browsers cannot show.
+            covers = [u for where in ("origin_cover", "cover", "dynamic_cover") for u in urls(dig(video, f"video.{where}.url_list")) if ".heic" not in u]
+            best = {"title": line(video.get("desc"), "A video without a title"), "count": views,
+                    "url": f"https://www.tiktok.com/@{urllib.parse.quote(handle, safe='._')}/video/{code}", **picture(covers[0] if covers else None)}
+    return best
+
+
+def top_x(reply, handle):
+    best = None
+    for post in items(dig(reply, "data.tweets")):
+        views, code = number(dig(post, "views.count")), post.get("rest_id")
+        writer = dig(post, "core.user_results.result.legacy.screen_name") or dig(post, "core.user_results.result.core.screen_name")
+        shared = dig(post, "legacy.retweeted_status_result") or dig(post, "legacy.retweeted") or str(dig(post, "legacy.full_text")).startswith("RT @")  # somebody else's post
+        if views and isinstance(code, str) and code.isdigit() and is_same(writer, handle) and not shared and (not best or views > best["count"]):
+            media = items(dig(post, "legacy.entities.media"))
+            text = " ".join(w for w in str(dig(post, "legacy.full_text") or "").split() if not w.startswith("https://t.co/"))
+            best = {"title": line(text, "A post without words"), "count": views, "url": f"https://x.com/{urllib.parse.quote(handle, safe='_')}/status/{code}",
+                    **picture(media[0].get("media_url_https") if media else None)}
+    return best
+
+
+def top_twitch(reply, handle):
+    best = None
+    for video in items(dig(reply, "data.videos")):
+        views, code = number(video.get("viewCount")), video.get("id")
+        if views and isinstance(code, str) and code.isdigit() and is_same(dig(video, "owner.login"), handle) and (not best or views > best["count"]):
+            best = {"title": line(video.get("title"), "A video without a title"), "count": views, "url": "https://www.twitch.tv/videos/" + code,
+                    **picture(video.get("previewThumbnailURL"))}
+    return best
+
+
+# For each platform: address, what else to ask, and how to read the answer. 1 credit per account.
+TOP_PATHS = {
+    "tiktok": ("tiktok/videos", {"sort_by": "popular"}, top_tiktok),
+    "x": ("twitter/user-tweets", {}, top_x),
+    "twitch": ("twitch/user/videos", {"sort_by": "VIEWS"}, top_twitch),
+}
+
+
+def shape(value, deep=4):
+    """The names in an answer, without what is in them. For the log, when an answer looks different than we expected."""
+    if isinstance(value, dict) and deep:
+        return "{" + ", ".join(f"{k}: {shape(v, deep - 1)}" for k, v in list(value.items())[:12]) + "}"
+    if isinstance(value, list):
+        return f"[{len(value)} x {shape(value[0], deep - 1) if value and deep else ''}]"
+    return type(value).__name__
+
+
+def ask_top(platform, account, key, get, wait):
+    """Returns (the most viewed one or None, the answer)."""
+    path, extra, read = TOP_PATHS[platform]
+    url = f"https://api.sociavault.com/v1/scrape/{path}?" + urllib.parse.urlencode({"handle": account["id"], **extra})
+    for turn in range(2):
+        status, reply = get(url, {"X-API-Key": key})
+        if status == 200:
+            return read(reply, account["id"]), reply
+        if status == 401:
+            raise Problem("SociaVault does not accept the key")
+        if status == 402:
+            raise Problem("the SociaVault credits are used up")
+        if status in (400, 403, 404):
+            break
+        wait(4 * 2 ** turn)
+    return None, None
+
+
+def sociavault_tops(tops, platform, people, key, now, get=fetch, wait=time.sleep):
+    """The most viewed video or post of everybody in one list. Returns how many it found."""
+    mine = tops.setdefault(platform, {})
+    done = []
+
+    def one(account):
+        best, reply = ask_top(platform, account, key, get, wait)
+        if best:
+            mine[account["id"]] = {**best, "at": now.isoformat(timespec="minutes")}
+            done.append(account["id"])
+        return reply
+
+    answers = [one(a) for a in people[:PROBE]]
+    if not done:
+        seen = next((shape(r) for r in answers if r is not None), "no answer at all")
+        raise Problem(f"nothing usable for the first {len(answers)} accounts, so we stopped. The answer looked like: {seen}")
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(one, people[PROBE:]))
+    return len(done)
+
+
 def forget_tops(tops, data, now):
     """Removes answers that are too old, and of accounts that left the list."""
-    for platform in list(tops):
+    for platform in [p for p in tops if p != "tried"]:
         listed = {a["id"] for a in dig(data, platform + ".list") or []}
         tops[platform] = {i: t for i, t in tops[platform].items() if i in listed and when(t.get("at")) and now - when(t["at"]) < TOP_KEEP}
 
@@ -337,6 +452,15 @@ def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sle
             print(f"most viewed videos: {youtube_tops(tops, result['youtube']['list'], keys['youtube'], now, get, wait)} channels updated")
         except Exception as error:
             print(f"::warning::most viewed videos: not updated ({error if isinstance(error, Problem) else type(error).__name__})")
+    for platform in TOP_PATHS if look_for_tops and keys["sociavault"] else []:
+        tried = when(dig(tops, "tried." + platform))
+        if not result[platform]["list"] or tried and now - tried < WEEK:
+            continue
+        tops.setdefault("tried", {})[platform] = now.isoformat(timespec="seconds")  # also when it fails: never twice in a week
+        try:
+            print(f"most viewed on {platform}: {sociavault_tops(tops, platform, result[platform]['list'], keys['sociavault'], now, get, wait)} accounts updated")
+        except Exception as error:
+            print(f"::warning::most viewed on {platform}: stopped ({error if isinstance(error, Problem) else type(error).__name__})")
     forget_tops(tops, result, now)
     return result
 

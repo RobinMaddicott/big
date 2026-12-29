@@ -96,7 +96,7 @@
     <p>We compare at least 120 very big accounts on each platform, and show the top 100. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
     <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
     <p>Learn more: the descriptions come from Wikipedia. A picture is loaded from Wikipedia or from the platform when you open it. "Also on" comes from Wikidata, which links accounts and shows to the same person, and from a few shows we checked ourselves. It can miss things.</p>
-    <p>Most viewed video and most played song: looked up once a week. The video is the one YouTube's search puts on top for that channel, and the song is the most played one in the artist's list of popular songs on Spotify. A picture is loaded from YouTube or Spotify when you open it.</p>
+    <p>Most viewed video, post and most played song: looked up once a week. On YouTube it is the video that YouTube's search puts on top for that channel. On Spotify it is the most played one in the artist's list of popular songs. On TikTok and X it is the best of the popular ones the platform shows, and on X only newer posts have a number of views. On Twitch it is the most viewed video that is still there: old live streams are deleted. A picture is loaded from the platform when you open it.</p>
     <p>Analytics: BIG works out these numbers itself, from the totals it got on each date. They are not official numbers of the platforms. The button is only there when there is something to show.</p>
     <p>Say a number: BIG listens on your own device, and your voice is not sent anywhere. The microphone goes off after two minutes, or when you leave BIG. The listener is <a href="https://github.com/ccoreilly/vosk-browser">Vosk</a>, and it stays on your device after the first download.</p>
   </footer>
@@ -161,7 +161,8 @@
     document.body.append(s);
   }
   // The most viewed videos and most played songs, also only when somebody wants to learn more. Without them BIG works too.
-  var BEST = { youtube: ['Most viewed video', 'views', 'YouTube'], spotify: ['Most played song', 'plays', 'Spotify'] };
+  var BEST = { youtube: ['Most viewed video', 'views', 'YouTube'], spotify: ['Most played song', 'plays', 'Spotify'], tiktok: ['Most viewed video', 'views', 'TikTok'],
+    x: ['Most viewed post', 'views', 'X'], twitch: ['Most viewed video', 'views', 'Twitch'] };
   function getTops(done) {
     if (tops) return done(tops);
     var s = el('script'); s.src = 'top.js?' + encodeURIComponent(entry(P[0]).updated || '');
@@ -172,7 +173,7 @@
   // What we may show of it, or null. The link must really go to that platform.
   function mostViewed(all, p, a) {
     var t = (all[p.id] || {})[a.id], words = BEST[p.id];
-    if (!words || !t || typeof t.title !== 'string' || !t.title || !Number.isInteger(t.count) || t.count < 1 || !/^https:\/\/(www\.youtube\.com\/watch\?v=|open\.spotify\.com\/track\/)[\w-]+$/.test(t.url)) return null;
+    if (!words || !t || typeof t.title !== 'string' || !t.title || !Number.isInteger(t.count) || t.count < 1 || !/^https:\/\/(www\.youtube\.com\/watch\?v=[\w-]+|open\.spotify\.com\/track\/\w+|www\.tiktok\.com\/@[\w.]+\/video\/\d+|x\.com\/\w+\/status\/\d+|www\.twitch\.tv\/videos\/\d+)$/.test(t.url)) return null;
     return { head: words[0], title: t.title, views: short(t.count) + ' ' + words[1], exact: t.count.toLocaleString('en-GB') + ' ' + words[1], url: t.url, pic: /^https:\/\/[\w.-]+\//.test(t.pic) ? t.pic : '',
       from: words[0] + ': ' + words[2] + (Date.parse(t.at) ? ', on ' + day(t.at) : '') + '.' };
   }

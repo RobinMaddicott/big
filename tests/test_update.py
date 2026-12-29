@@ -57,6 +57,13 @@ class Service:
         else:
             assert headers == {"X-API-Key": "sv-key"}
             path, value = url.split("/scrape/")[1].split("?")
+            who = value.split("handle=")[-1].split("&")[0]
+            if path in TOP_REPLIES:
+                reply = TOP_REPLIES[path](who)
+                for part, what in self.broken.items():
+                    if part in url and callable(what):
+                        what(reply)
+                return 200, reply
             platform = next(p for p, s in big.SOCIAVAULT.items() if s[0] == path)
             _, _, _, count, name, proof = big.SOCIAVAULT[platform]
             who = value.split("=", 1)[1]
@@ -69,6 +76,19 @@ class Service:
             if part in url and callable(what):
                 what(reply)
         return 200, reply
+
+
+# What the manuals say the answers look like. The second one has the most views; a third with even more is somebody else's.
+TOP_REPLIES = {
+    "tiktok/videos": lambda who: {"data": {"aweme_list": {str(n): {"aweme_id": "70" + str(n), "desc": "Dance  %d\n#fun" % n, "statistics": {"play_count": v}, "author": {"unique_id": w},
+                                  "video": {"cover": {"url_list": {"0": "https://cdn.tiktok.example/a.heic", "1": "https://cdn.tiktok.example/a.jpeg"}}}}
+                                  for n, (v, w) in enumerate([(10, who), (500, who.upper()), (900, "other")])}}},
+    "twitter/user-tweets": lambda who: {"data": {"tweets": {str(n): {"rest_id": "90" + str(n), "views": {"count": str(v)}, "core": {"user_results": {"result": {"legacy": {"screen_name": w}}}},
+                                        "legacy": {"full_text": "Hello world https://t.co/abc", "retweeted": shared, "entities": {"media": [{"media_url_https": "https://pbs.twimg.com/media/a.jpg"}]}}}
+                                        for n, (v, w, shared) in enumerate([(10, who, False), (500, who, False), (900, "other", False), (950, who, True)])}}},
+    "twitch/user/videos": lambda who: {"data": {"videos": [{"id": "80" + str(n), "title": "Stream %d" % n, "viewCount": v, "owner": {"login": w}, "previewThumbnailURL": "https://static-cdn.jtvnw.net/t.jpg"}
+                                       for n, (v, w) in enumerate([(10, who), (500, who), (900, "other")])]}},
+}
 
 
 def run(data=None, service=None, now=NOW, everything=False, keys=KEYS, history=None, tops=None):
@@ -127,6 +147,40 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(tops["spotify"]), 100)
         self.assertEqual(tops["spotify"][data["spotify"]["list"][0]["id"]]["title"], "Hit")
         self.assertTrue(all("top" not in a for a in data["spotify"]["list"]))
+
+    def test_most_viewed_on_tiktok_x_and_twitch(self):
+        tops = {}
+        data, service = run(tops=tops)
+        for platform, path in (("tiktok", "tiktok/videos"), ("x", "twitter/user-tweets"), ("twitch", "twitch/user/videos")):
+            self.assertEqual(len([c for c in service.calls if path in c]), 100, platform)  # 1 credit per account in the list
+            self.assertEqual(len(tops[platform]), 100, platform)
+        who = data["tiktok"]["list"][0]["id"]
+        self.assertEqual(tops["tiktok"][who], {"title": "Dance 1 #fun", "count": 500, "url": "https://www.tiktok.com/@" + who + "/video/701", "pic": "https://cdn.tiktok.example/a.jpeg", "at": "2026-12-27T05:17+00:00"})
+        who = data["x"]["list"][0]["id"]
+        self.assertEqual(tops["x"][who], {"title": "Hello world", "count": 500, "url": "https://x.com/" + who + "/status/901", "pic": "https://pbs.twimg.com/media/a.jpg", "at": "2026-12-27T05:17+00:00"})
+        who = data["twitch"]["list"][0]["id"]
+        self.assertEqual(tops["twitch"][who], {"title": "Stream 1", "count": 500, "url": "https://www.twitch.tv/videos/801", "pic": "https://static-cdn.jtvnw.net/t.jpg", "at": "2026-12-27T05:17+00:00"})
+        self.assertIn("sort_by=popular", next(c for c in service.calls if "tiktok/videos" in c))
+        self.assertIn("sort_by=VIEWS", next(c for c in service.calls if "twitch/user/videos" in c))
+        # Not again within a week, and then once more.
+        data, service = run(data, now=NOW + timedelta(days=3), tops=tops)
+        self.assertEqual(len([c for c in service.calls if "tiktok/videos" in c or "user-tweets" in c or "user/videos" in c]), 0)
+        data, service = run(data, now=NOW + timedelta(days=7), tops=tops)
+        self.assertEqual(len([c for c in service.calls if "tiktok/videos" in c]), 100)
+
+    def test_a_changed_answer_cannot_eat_the_credits(self):
+        tops = {}
+        strange = Service({"tiktok/videos": lambda reply: reply.update(data={"videos": []}), "user-tweets": 500, "twitch/user/videos": 402})
+        data, service = run(service=strange, tops=tops)
+        self.assertEqual(len([c for c in service.calls if "tiktok/videos" in c]), big.PROBE)
+        self.assertEqual(len([c for c in service.calls if "twitch/user/videos" in c]), 1)
+        self.assertLessEqual(len([c for c in service.calls if "user-tweets" in c]), big.PROBE * 2)
+        self.assertEqual([len(tops.get(p, {})) for p in ("tiktok", "x", "twitch")], [0, 0, 0])
+        self.assertEqual(len(data["tiktok"]["list"]), 100)
+        # And it does not try again the next day.
+        data, service = run(data, now=NOW + timedelta(days=1), tops=tops)
+        self.assertEqual(len([c for c in service.calls if "tiktok/videos" in c or "user-tweets" in c or "user/videos" in c]), 0)
+        self.assertEqual(big.shape({"data": {"list": [{"a": 1}], "secret": "words"}}), "{data: {list: [1 x {a: int}], secret: str}}")
 
     def test_tops_file(self):
         with tempfile.TemporaryDirectory() as folder:

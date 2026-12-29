@@ -48,17 +48,20 @@ Object.keys(people).forEach(p => {
   check('also on: nothing without a checked page, even with the same name', lines('tiktok', lists.tiktok[0]).length === 0 && JSON.stringify(lines('youtube', lists.youtube[2])) === '["Netflix|Alone|"]');
 }
 const topBox = {}; new Function('window', read('top.js'))(topBox); const top = topBox.BIG_TOP;
-check('top.js only has YouTube videos and Spotify songs', Object.keys(top).every(p => p === 'youtube' || p === 'spotify'));
-Object.keys(top).forEach(p => Object.entries(top[p]).forEach(([id, t]) => check('most viewed of ' + id, people[p].some(a => a.id === id) && t.title && Number.isInteger(t.count) && t.count > 0
-  && (p === 'youtube' ? /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+$/ : /^https:\/\/open\.spotify\.com\/track\/\w+$/).test(t.url) && (t.pic === undefined || web(t.pic)) && Date.parse(t.at) && Date.now() - Date.parse(t.at) < 30 * 864e5)));
+const topLink = /^https:\/\/(www\.youtube\.com\/watch\?v=[\w-]+|open\.spotify\.com\/track\/\w+|www\.tiktok\.com\/@[\w.]+\/video\/\d+|x\.com\/\w+\/status\/\d+|www\.twitch\.tv\/videos\/\d+)$/, tried = top.tried || {};
+check('top.js only has platforms we know', Object.keys(top).every(p => p === 'tried' || ['youtube', 'spotify', 'tiktok', 'x', 'twitch'].includes(p)) && Object.entries(tried).every(([p, t]) => people[p] && Date.parse(t)));
+check('the page and the tests use the same links', html.includes(String(topLink)));
+Object.keys(top).filter(p => p !== 'tried').forEach(p => Object.entries(top[p]).forEach(([id, t]) => check('most viewed of ' + id, people[p].some(a => a.id === id) && t.title && Number.isInteger(t.count) && t.count > 0
+  && topLink.test(t.url) && (t.pic === undefined || web(t.pic)) && Date.parse(t.at) && Date.now() - Date.parse(t.at) < 30 * 864e5)));
 {
-  const best = new Function('BEST', 'short', 'day', html.match(/  function mostViewed\([\s\S]*?\n  }\n/)[0] + 'return mostViewed;')({ youtube: ['Most viewed video', 'views', 'YouTube'], spotify: ['Most played song', 'plays', 'Spotify'] }, n => n + '!', t => 'DAY');
+  const best = new Function('BEST', 'short', 'day', html.match(/  function mostViewed\([\s\S]*?\n  }\n/)[0] + 'return mostViewed;')({ youtube: ['Most viewed video', 'views', 'YouTube'], spotify: ['Most played song', 'plays', 'Spotify'], tiktok: ['Most viewed video', 'views', 'TikTok'],
+    x: ['Most viewed post', 'views', 'X'], twitch: ['Most viewed video', 'views', 'Twitch'] }, n => n + '!', t => 'DAY');
   const good = { title: 'A video', count: 1200, url: 'https://www.youtube.com/watch?v=abc-_1', pic: 'https://i.ytimg.com/x.jpg', at: '2026-12-29T05:17+00:00' };
   const one = (t, p) => best({ [p || 'youtube']: { a: t } }, { id: p || 'youtube' }, { id: 'a' });
   check('most viewed: what is shown', JSON.stringify(one(good)) === JSON.stringify({ head: 'Most viewed video', title: 'A video', views: '1200! views', exact: '1,200 views', url: good.url, pic: good.pic, from: 'Most viewed video: YouTube, on DAY.' }));
   check('most played song', one({ ...good, url: 'https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC' }, 'spotify').views === '1200! plays');
   check('most viewed: nothing strange gets on the page', [{ ...good, url: 'javascript:alert(1)' }, { ...good, url: 'https://evil.example/watch?v=abc' }, { ...good, count: '1200' }, { ...good, count: 0 }, { ...good, title: '' }, undefined].every(t => one(t) === null)
-    && one(good, 'tiktok') === null && one({ ...good, pic: 'http://x/y.jpg' }).pic === '' && best({}, { id: 'youtube' }, { id: 'a' }) === null);
+    && one(good, 'facebook') === null && one({ ...good, url: 'https://www.tiktok.com/@a.b_c/video/7012' }, 'tiktok').head === 'Most viewed video' && one({ ...good, url: 'https://x.com/a_b/status/9' }, 'x').head === 'Most viewed post' && one({ ...good, pic: 'http://x/y.jpg' }).pic === '' && best({}, { id: 'youtube' }, { id: 'a' }) === null);
 }
 const old = {}; new Function('window', read('history.js'))(old); const past = old.BIG_HISTORY;
 Object.keys(past).forEach(p => {
