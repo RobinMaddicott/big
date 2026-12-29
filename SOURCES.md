@@ -39,6 +39,19 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
   numbers, so they cost nothing extra. Instagram does not let other websites show its pictures, and TikTok's links stop working
   after a while. Then the app shows the first letter of the name.
 
+## Also on (29 December 2026)
+- Other accounts: the Wikidata item of somebody's Wikipedia page lists their accounts by exact ID. Old ones (with an end date) do not count.
+  With more than two accounts on one platform we show none, because we cannot tell which is the main one (brands have one per country).
+- On a platform where we already have a checked account of that person, Wikidata's accounts are not shown.
+- Somebody's other accounts in our own lists are found the same way: they share the same checked page. Never by name.
+- Shows: Wikidata items where the person is presenter, creator or main subject, and that Netflix, Prime Video, Disney+ or Apple TV made
+  (original broadcaster), or where streaming services are the only distributors. "Cast member" is left out: that also lists everybody
+  who is in a programme for a moment. Up to four shows are named, the rest is counted.
+- The four services are Wikidata items Q907311, Q4740856, Q54958752 and Q62446736. We looked each one up.
+- Wikidata misses shows. By hand so far: Stokes Twins on Netflix (netflix.com/title/82791053, read on 29 December 2026: "Stokes Twins",
+  2026, starring Alan and Alex Stokes).
+- We tried other ways first: asking for "cast member" gave hundreds of old films, and the film databases do not know most YouTubers.
+
 ## Say a number (28 December 2026)
 - Tool: vosk-browser 0.0.8 (Apache 2.0) with `vosk-model-small-en-us-0.15` from alphacephei.com. Together about 47 MB. The sound stays on the phone.
 - `get-files.sh` downloads them when the website is made, and refuses a file that is not exactly the one we checked.

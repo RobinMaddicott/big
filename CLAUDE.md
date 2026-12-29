@@ -14,6 +14,10 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - Every account in `accounts.json` must be checked before it is added (see `SOURCES.md`).
 - **Learn more** never guesses who somebody is: a description belongs to the exact account ID, or to a page checked by hand
   (`"wiki"` in `accounts.json`). Without one the app says so. Always show where the text and the picture come from.
+- **Also on** (inside Learn more) shows where else somebody is: their other accounts and their shows on Netflix, Prime Video,
+  Disney+ and Apple TV. It never matches on a name: everything hangs on the same checked page. Accounts and most shows come from
+  Wikidata (free). A show Wikidata misses is added by hand as `"shows"` in `accounts.json`, only after reading the service's own page.
+  Isaac asked for this on 29 December 2026.
 - **Say a number** uses Vosk, a listener that works on the device itself: free, no key, the sound goes nowhere. 47 MB, downloaded once
   and only after asking. Do not go back to the browser's own speech recognition: it went deaf in Isaac's iPhone app (WebKit bug
   321436). The microphone stays on for two minutes on purpose. When listening fails, a number box appears.
@@ -30,7 +34,7 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `index.html` | The whole page: look and code |
 | `accounts.json` | The accounts we compare on each platform |
 | `update.py` | Gets the numbers and writes `data.json` and `data.js` |
-| `about.py` | Gets the Learn more descriptions and pictures from Wikipedia (free) and writes `about.js`, once a week or when somebody new is on a list |
+| `about.py` | Gets the Learn more descriptions and pictures from Wikipedia, and the other accounts and shows for "Also on" from Wikidata (all free), and writes `about.js`, once a week or when somebody new is on a list |
 | `about.js` | The descriptions. Loaded when somebody presses Learn more |
 | `data.json`, `data.js` | The lists. `data.js` is the same data, for opening the page by double-click |
 | `history.js` | Older numbers for Analytics: 9 days of YouTube, 35 days of the others. `update.py` writes it |

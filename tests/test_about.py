@@ -14,10 +14,12 @@ TEXT = "Somebody is a person who makes long videos about building things."
 
 
 class Wiki:
-    """A pretend Wikipedia. match: {account ID: [titles]}. pages: {title: extra facts}. status: answers this instead."""
+    """A pretend Wikipedia. match: {account ID: [titles]}. pages: {title: extra facts}. status: answers this instead.
+    also: {title: (item, {platform: [account IDs]})}. shows: rows as Wikidata gives them, or a status when that question fails."""
 
-    def __init__(self, match=None, pages=None, meta=None, status=200, pause=0):
+    def __init__(self, match=None, pages=None, meta=None, status=200, pause=0, also=None, shows=None):
         self.match, self.pages, self.status, self.pause, self.calls = match or {}, pages or {}, status, pause, []
+        self.also, self.shows = also or {}, shows or []
         self.meta = {"Artist": {"value": '<a href="x">Ann &amp; Bo</a>'}, "LicenseShortName": {"value": "CC BY 4.0"}, "LicenseUrl": {"value": "https://creativecommons.org/licenses/by/4.0"}} if meta is None else meta
 
     def __call__(self, url):
@@ -25,6 +27,17 @@ class Wiki:
         ask = {k: v[0] for k, v in urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).items()}
         if self.status != 200:
             return self.status, None, self.pause
+        if "wikidata" in url and "?platform" in ask["query"]:
+            rows = []
+            for title, (item, accounts) in self.also.items():
+                if f'"{title}"@en' in ask["query"]:
+                    here = {"name": {"value": title}, "item": {"value": "http://www.wikidata.org/entity/" + item}}
+                    rows += [{**here, "platform": {"value": p}, "account": {"value": i}} for p, ids in accounts.items() for i in ids] or [here]
+            return 200, {"results": {"bindings": rows}}, 0
+        if "wikidata" in url and "?role" in ask["query"]:
+            if isinstance(self.shows, int):
+                return self.shows, None, 0
+            return 200, {"results": {"bindings": [{k: {"value": v} for k, v in row.items()} for row in self.shows if "wd:" + row["item"] + " " in ask["query"] + " "]}}, 0
         if "wikidata" in url:
             rows = [{"id": {"value": i}, "title": {"value": t}} for i, ts in self.match.items() if f'"{i}"' in ask["query"] for t in ts]
             return 200, {"results": {"bindings": rows}}, 0
@@ -34,9 +47,10 @@ class Wiki:
         return 200, {"query": {"pages": [{"title": t, "extract": TEXT, "fullurl": "https://en.wikipedia.org/wiki/" + t, **self.pages[t]} if t in self.pages else {"title": t, "missing": True} for t in titles]}}, 0
 
 
-def run(wiki, old=None, people=("one", "two"), by_hand=None):
+def run(wiki, old=None, people=("one", "two"), by_hand=None, shows=None):
     data = {p: {"list": [{"id": i} for i in people] if p == "twitch" else []} for p in ORDER}
     accounts = {p: [{"id": i, "wiki": t} for i, t in (by_hand or {}).items()] if p == "twitch" else [] for p in ORDER}
+    accounts["twitch"] += [{"id": i, "shows": s} for i, s in (shows or {}).items()]
     return about.collect(old or {}, data, accounts, NOW, wiki, lambda s: None)
 
 
@@ -75,6 +89,41 @@ class Tests(unittest.TestCase):
             about.ask("https://en.wikipedia.org/", Wiki(status=429, pause=42), waits.append)
         self.assertEqual(waits, [42] * 4)
 
+    def test_other_accounts(self):
+        also = {"One": ("Q1", {"instagram": ["one.pics", "one.more"], "x": ["a", "b", "c"]}), "Two": ("Q2", {})}
+        new = run(Wiki({"one": ["One"], "two": ["Two"]}, {"One": {}, "Two": {}}, also=also))
+        self.assertEqual((new["pages"]["One"]["item"], new["pages"]["One"]["also"]), ("Q1", {"instagram": ["one.more", "one.pics"]}))  # three on X: which one?
+        self.assertEqual(sorted(new["pages"]["Two"]), ["item", "link", "text", "title"])
+
+    def test_shows(self):
+        def show(code, name, role="P371", **where):
+            return {"item": "Q1", "show": code, "role": "http://www.wikidata.org/prop/direct/" + role, "name": name, **where}
+        rows = [
+            show("Q10", "Big Games", made="Q4740856", page="https://en.wikipedia.org/wiki/Big_Games"),
+            show("Q11", "My Story", "P921", sent="Q907311", netflix="812"),
+            show("Q12", "Cinema Film", "P921", sent="Q907311"), show("Q12", "Cinema Film", "P921", sent="Q999"),  # also from a film studio
+            show("Q13", "On TV", made="Q888"),
+            show("Q14", "Apple Show", made="Q62446736", netflix="not a number", page="https://evil.example/x"),
+        ] + [show("Q2%d" % n, "Extra %d" % n, "P921", made="Q907311") for n in range(4)]
+        wiki = Wiki({"one": ["One"]}, {"One": {}}, also={"One": ("Q1", {})}, shows=rows)
+        page = run(wiki, shows={"one": [{"title": "By Hand", "on": "Netflix", "link": "https://www.netflix.com/title/1"}, {"title": "Wrong", "on": "Somewhere"}]})["pages"]["One"]
+        self.assertEqual(page["shows"], [
+            {"title": "By Hand", "on": "Netflix", "link": "https://www.netflix.com/title/1"},
+            {"title": "Apple Show", "on": "Apple TV"},
+            {"title": "Big Games", "on": "Prime Video", "link": "https://en.wikipedia.org/wiki/Big_Games"},
+            {"title": "Extra 0", "on": "Netflix"}, {"title": "Extra 1", "on": "Netflix"}])
+        self.assertEqual(page["moreShows"], 3)  # Extra 2, Extra 3 and My Story
+
+    def test_shows_by_hand_without_a_page(self):
+        new = run(Wiki(), shows={"two": [{"title": "By Hand", "on": "Netflix"}], "gone": [{"title": "X", "on": "Netflix"}]})
+        self.assertEqual(new["shows"], {"twitch": {"two": [{"title": "By Hand", "on": "Netflix"}]}})
+
+    def test_shows_trouble_keeps_the_old_shows(self):
+        rows = [{"item": "Q1", "show": "Q10", "role": "P371", "name": "Big Games", "made": "Q4740856"}]
+        old = run(Wiki({"one": ["One"]}, {"One": {}}, also={"One": ("Q1", {})}, shows=rows))
+        new = run(Wiki({"one": ["One"]}, {"One": {}}, also={"One": ("Q1", {})}, shows=500), old)
+        self.assertEqual(new["pages"]["One"]["shows"], [{"title": "Big Games", "on": "Prime Video"}])
+
     def test_due(self):
         old = run(Wiki())
         data = {"twitch": {"list": [{"id": "one"}]}}
@@ -82,6 +131,7 @@ class Tests(unittest.TestCase):
         self.assertTrue(about.due(old, data, NOW + timedelta(days=7)))
         self.assertTrue(about.due(old, {"twitch": {"list": [{"id": "new"}]}}, NOW))
         self.assertTrue(about.due({}, data, NOW))
+        self.assertTrue(about.due({k: v for k, v in old.items() if k != "shows"}, data, NOW + timedelta(days=3)))
 
     def test_shorten(self):
         for text, good in (

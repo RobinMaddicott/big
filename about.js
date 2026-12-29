@@ -1,5 +1,5 @@
 window.BIG_ABOUT = {
- "updated": "2026-12-28T07:46:20+00:00",
+ "updated": "2026-12-29T15:30:03+00:00",
  "accounts": {
   "youtube": {
    "UCX6OQ3DkcsbYNE6H8uQQuVA": "MrBeast",
@@ -25,8 +25,8 @@ window.BIG_ABOUT = {
    "UC2tsySbe9TNrI-xh2lximHA": "Vlad A4",
    "UCL5nlHWXVLeOsSjKH2fhmsg": null,
    "UCY1kMZp36IQSyNx_9h4mpCg": "Mark Rober",
-   "UCLkAepWjdylmXSltofFvsYQ": "BTS",
    "UCoQm-PeHC-cbJclKJYJ8LzA": "Fede Vigevani",
+   "UCLkAepWjdylmXSltofFvsYQ": "BTS",
    "UCcdwLMPsaU2ezNSJU1nFoBQ": "Pinkfong",
    "UCrnQFuUabBHaw-BRhPo8xEA": null,
    "UCtxD0x6AuNNqdXO9Wp5GHew": "Cristiano Ronaldo",
@@ -57,8 +57,8 @@ window.BIG_ABOUT = {
    "UCfM3zsQsOnfWNUppiycmBuw": "Eminem",
    "UC3gNmTGu-TTbFPpfSs5kNkg": "Rotten Tomatoes Movieclips",
    "UC_A7K2dXFsTMAciGmnNxy-Q": "Saregama",
-   "UC4-79UOlP48-QNGgCko5p2g": "MrBeast",
    "UCWsDFcIhY2DBi3GB5uykGXA": "IShowSpeed",
+   "UC4-79UOlP48-QNGgCko5p2g": "MrBeast",
    "UCIPPMRA040LQr5QPyJEbmXA": "MrBeast",
    "UCqECaJ8Gagnn7YCbPEzWH6g": "Taylor Swift",
    "UCRijo3ddMTht_IHyNSNXpNQ": "Dude Perfect",
@@ -91,14 +91,14 @@ window.BIG_ABOUT = {
    "UCvh1at6xpV1ytYOAzxmqUsA": "Jess No Limit",
    "UCRm96I5kmb_iGFofE5N691w": null,
    "UCQ7x25F6YXY9DvGeHFxLhRQ": null,
-   "UCyI6QRxXArFsfWlMdvoG2hw": null,
    "UCSiDGb0MnHFGjs4E2WKvShw": null,
+   "UCyI6QRxXArFsfWlMdvoG2hw": null,
    "UCX8pnu3DYUnx8qy8V_c6oHg": null,
    "UCWi_65E_L8tQZ34C6wVAlpQ": null,
+   "UCuz_0MPcY5O0vsIfFPKFpGg": null,
    "UCbGPgvNunvclTypPtL3sa0w": null,
    "UC_gV70G_Y51LTa3qhu8KiEA": "Luccas Neto",
    "UCmBA_wu8xGg1OfOkfW13Q0Q": "Bad Bunny",
-   "UCuz_0MPcY5O0vsIfFPKFpGg": null,
    "UCdX5KXiCTPYWYZscfphgQ4g": null,
    "UCgKEvLp8DXCTMq4QY6wW7bw": null,
    "UC6gVx_vALsYT-z_u1djJbBQ": null
@@ -720,7 +720,25 @@ window.BIG_ABOUT = {
   "5-Minute Crafts": {
    "title": "5-Minute Crafts",
    "text": "5-Minute Crafts is a do it yourself (DIY)-style Russian-owned YouTube channel by TheSoul Group, based in Cyprus. As of July 2026, it is the 33rd most subscribed channel on the platform. The channel is also the 5th most-followed Facebook page.",
-   "link": "https://en.wikipedia.org/wiki/5-Minute_Crafts"
+   "link": "https://en.wikipedia.org/wiki/5-Minute_Crafts",
+   "item": "Q63342478",
+   "also": {
+    "facebook": [
+     "5min.crafts"
+    ],
+    "instagram": [
+     "5.min.crafts"
+    ],
+    "tiktok": [
+     "5.minute.crafts"
+    ],
+    "x": [
+     "5m_crafts"
+    ],
+    "youtube": [
+     "UC295-Dw_tDNtZXFeAPAW6Aw"
+    ]
+   }
   },
   "ABS-CBN Corporation": {
    "title": "ABS-CBN Corporation",
@@ -730,7 +748,19 @@ window.BIG_ABOUT = {
    "file": "https://en.wikipedia.org/wiki/File:ABS-CBN_-_ELJCC,_close-up_(South_Triangle,_Quezon_City)(2019-05-27).JPG",
    "by": "patrickroque001",
    "license": "CC-BY-SA-4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0/"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "item": "Q287617",
+   "also": {
+    "instagram": [
+     "abscbn"
+    ],
+    "x": [
+     "ABSCBNpr"
+    ],
+    "youtube": [
+     "UCstEtN0pgOmCf02EdXsGChw"
+    ]
+   }
   },
   "ARY Digital": {
    "title": "ARY Digital",
@@ -739,12 +769,39 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ary_Digital_Logo.png/500px-Ary_Digital_Logo.png",
    "file": "https://commons.wikimedia.org/wiki/File:Ary_Digital_Logo.png",
    "by": "Ary Digital",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q717759",
+   "also": {
+    "instagram": [
+     "arydigital.tv"
+    ],
+    "x": [
+     "arydigitalasia"
+    ]
+   }
   },
   "Aaj Tak": {
    "title": "Aaj Tak",
    "text": "Aaj Tak (transl. Until Today) is an Indian Hindi-language right-wing television news channel owned by the TV Today Network, a part of the New Delhi-based media conglomerate India Today Group.",
-   "link": "https://en.wikipedia.org/wiki/Aaj_Tak"
+   "link": "https://en.wikipedia.org/wiki/Aaj_Tak",
+   "item": "Q3396358",
+   "also": {
+    "facebook": [
+     "aajtak"
+    ],
+    "instagram": [
+     "aajtak"
+    ],
+    "tiktok": [
+     "aajtak"
+    ],
+    "x": [
+     "aajtak"
+    ],
+    "youtube": [
+     "UCt4t-jeY85JegMlZ-E5UWtA"
+    ]
+   }
   },
   "Adam Sandler": {
    "title": "Adam Sandler",
@@ -754,7 +811,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_(3x4).jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q132952",
+   "also": {
+    "facebook": [
+     "Sandler"
+    ],
+    "instagram": [
+     "adamsandler"
+    ],
+    "spotify": [
+     "2LB9H0px4qWbCHg9Axzhga"
+    ],
+    "x": [
+     "AdamSandler"
+    ]
+   }
   },
   "Addison Rae": {
    "title": "Addison Rae",
@@ -764,7 +836,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:LanaWembley030725-3_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q83739405",
+   "also": {
+    "instagram": [
+     "addisonraee"
+    ],
+    "spotify": [
+     "4gvjmrtzydbMpyJaXUtwvP"
+    ],
+    "tiktok": [
+     "addisonre"
+    ],
+    "youtube": [
+     "UCsjVdwXJydmlSLVT2zDuwpQ"
+    ]
+   }
   },
   "Adele": {
    "title": "Adele",
@@ -774,7 +861,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg",
    "by": "Marc E.",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q23215",
+   "also": {
+    "facebook": [
+     "adele"
+    ],
+    "instagram": [
+     "adele"
+    ],
+    "spotify": [
+     "4dpARuHxo51G3z768sgnrY"
+    ],
+    "x": [
+     "Adele"
+    ],
+    "youtube": [
+     "UComP_epzeKzvBX156r6pm1Q",
+     "UCsRM0YB_dabtEPGPTKo-gcw"
+    ]
+   }
   },
   "Adin Ross": {
    "title": "Adin Ross",
@@ -784,7 +890,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Adin_Ross_in_2025.png",
    "by": "LOU WOP",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q106626612",
+   "also": {
+    "instagram": [
+     "adin.ross"
+    ],
+    "tiktok": [
+     "adinross"
+    ],
+    "twitch": [
+     "AdinRoss"
+    ],
+    "x": [
+     "adinross"
+    ]
+   }
   },
   "Agent00": {
    "title": "Agent00",
@@ -794,7 +915,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Agent00_January_2026.jpg",
    "by": "Esfand",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q135898811",
+   "also": {
+    "instagram": [
+     "callmeagentzero"
+    ],
+    "tiktok": [
+     "callmeagentzero"
+    ],
+    "twitch": [
+     "Agent00"
+    ],
+    "x": [
+     "CallMeAgent00"
+    ]
+   }
   },
   "Akon": {
    "title": "Akon",
@@ -804,7 +940,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Akon_DF2_4639_(47859034612)_(cropped).jpg",
    "by": "Collision Conf",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q32849",
+   "also": {
+    "facebook": [
+     "AKON"
+    ],
+    "instagram": [
+     "akon"
+    ],
+    "spotify": [
+     "0z4gvV4rjIZ9wHck67ucSV",
+     "1XSK16Oe5WcjnZkhAg3BDH"
+    ],
+    "tiktok": [
+     "akon"
+    ],
+    "x": [
+     "Akon"
+    ]
+   }
   },
   "Akshay Kumar": {
    "title": "Akshay Kumar",
@@ -814,7 +969,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Akshay-Kumar-snapped-at-Pitch-To-Get-Rich-press-conference-in-Bandra.jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q233748",
+   "also": {
+    "facebook": [
+     "akshaykumarofficial"
+    ],
+    "instagram": [
+     "akshaykumar"
+    ],
+    "x": [
+     "akshaykumar"
+    ]
+   }
   },
   "Alan Chikin Chow": {
    "title": "Alan Chikin Chow",
@@ -824,7 +991,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Alan_Chow.jpg",
    "by": "DonnieFlowers",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q118733624",
+   "also": {
+    "facebook": [
+     "AlanChikinChow"
+    ],
+    "instagram": [
+     "alanchikinchow"
+    ],
+    "tiktok": [
+     "alanchikinchow"
+    ],
+    "x": [
+     "alanchikinchow"
+    ],
+    "youtube": [
+     "UC5gxP-2QqIh_09djvlm9Xcg"
+    ]
+   }
   },
   "Alanzoka": {
    "title": "Alanzoka",
@@ -834,7 +1019,13 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Alanzoka_2021.png",
    "by": "Patife",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q109376842",
+   "also": {
+    "twitch": [
+     "alanzoka"
+    ]
+   }
   },
   "Alejo Igoa": {
    "title": "Alejo Igoa",
@@ -844,7 +1035,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Alejo_Igoa_2024_Retrato.jpg",
    "by": "Alexrod1",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q123702469",
+   "also": {
+    "facebook": [
+     "alejoigoa"
+    ],
+    "instagram": [
+     "alejoigoa"
+    ],
+    "tiktok": [
+     "alejoigoa"
+    ],
+    "x": [
+     "alejoigoa"
+    ],
+    "youtube": [
+     "UCZs0WwC0Dn_noiQE2BHSTKg"
+    ]
+   }
   },
   "Alex Hirschi": {
    "title": "Alex Hirschi",
@@ -854,7 +1063,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Alexandra_Hirschi_-_Supercar_Blondie.jpg",
    "by": "Atyr22",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q52106749",
+   "also": {
+    "facebook": [
+     "supercarblondie"
+    ],
+    "instagram": [
+     "supercarblondie"
+    ],
+    "youtube": [
+     "UCKSVUHI9rbbkXhvAXK-2uxA"
+    ]
+   }
   },
   "Alia Bhatt": {
    "title": "Alia Bhatt",
@@ -864,7 +1085,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_(cropped)_(cropped).jpg",
    "by": "Gabriel Hutchinson",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q4725343",
+   "also": {
+    "facebook": [
+     "aliabhatt"
+    ],
+    "instagram": [
+     "aliaabhatt"
+    ],
+    "spotify": [
+     "1KccfGBzQmZIU6kehTWwIo"
+    ],
+    "tiktok": [
+     "aliaabhhat"
+    ],
+    "x": [
+     "aliaa08"
+    ],
+    "youtube": [
+     "UC8iJjhq3c1K1Mc-jpl51EKg"
+    ]
+   }
   },
   "Alicia Keys": {
    "title": "Alicia Keys",
@@ -874,7 +1116,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Alicia_Keys_(2025).jpg",
    "by": "PhilipRomanoPhoto",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q121507",
+   "also": {
+    "facebook": [
+     "aliciakeys"
+    ],
+    "instagram": [
+     "aliciakeys"
+    ],
+    "spotify": [
+     "3DiDSECUqqY1AuBP8qtaIa"
+    ],
+    "tiktok": [
+     "aliciakeys"
+    ],
+    "x": [
+     "aliciakeys"
+    ]
+   }
   },
   "Amazon Prime Video": {
    "title": "Amazon Prime Video",
@@ -883,7 +1143,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Amazon_Prime_Video_example_screenshot.png/500px-Amazon_Prime_Video_example_screenshot.png",
    "file": "https://commons.wikimedia.org/wiki/File:Amazon_Prime_Video_example_screenshot.png",
    "by": "Amazon",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q4740856",
+   "also": {
+    "facebook": [
+     "PrimeVideo"
+    ],
+    "instagram": [
+     "primevideo"
+    ],
+    "x": [
+     "PrimeVideo"
+    ],
+    "youtube": [
+     "UCQJWtTnAHhEG5w4uN0udnUQ"
+    ]
+   }
   },
   "Amit Shah": {
    "title": "Amit Shah",
@@ -893,7 +1168,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Shri_Amit_Shah_in_Raigad.jpg",
    "by": "Ministry of Home Affairs",
    "license": "GODL-India",
-   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "item": "Q4746875",
+   "also": {
+    "facebook": [
+     "AmitShah.Official"
+    ],
+    "instagram": [
+     "amitshahofficial"
+    ],
+    "x": [
+     "AmitShah"
+    ],
+    "youtube": [
+     "UCnC4JCEAMQetXkR_DVy2onA"
+    ]
+   }
   },
   "Amitabh Bachchan": {
    "title": "Amitabh Bachchan",
@@ -903,7 +1193,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Indian_actor_Amitabh_Bachchan.jpg",
    "by": "File:Amitabh Bacchan and Shrinivas Kulkarni.jpg : Shrinivaskulkarni1388 derivati",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q9570",
+   "also": {
+    "facebook": [
+     "AmitabhBachchan"
+    ],
+    "instagram": [
+     "amitabhbachchan"
+    ],
+    "spotify": [
+     "4tgxFlmtGx08MtTKWeqEuR"
+    ],
+    "x": [
+     "SrBachchan"
+    ],
+    "youtube": [
+     "UCcAd8S3Yaynbkm8hyvOrVag"
+    ]
+   }
   },
   "Amouranth": {
    "title": "Amouranth",
@@ -913,7 +1221,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Amouranth_at_DreamHack_Atlanta_2024.jpg",
    "by": "Berktopian Adventures",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q106539012",
+   "also": {
+    "facebook": [
+     "Amouranth"
+    ],
+    "instagram": [
+     "kaitgonewild"
+    ],
+    "twitch": [
+     "amouranth"
+    ],
+    "x": [
+     "amouranth",
+     "wildkait"
+    ]
+   }
   },
   "Andy Williams": {
    "title": "Andy Williams",
@@ -922,7 +1246,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Andy_Williams_1963.JPG/500px-Andy_Williams_1963.JPG",
    "file": "https://commons.wikimedia.org/wiki/File:Andy_Williams_1963.JPG",
    "by": "NBC Television",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q214548",
+   "also": {
+    "facebook": [
+     "andywilliams"
+    ],
+    "spotify": [
+     "4sj6D0zlMOl25nprDJBiU9"
+    ],
+    "youtube": [
+     "UCFhZg4_QmTTNs5ohg-8RENQ"
+    ]
+   }
   },
   "Anitta (singer)": {
    "title": "Anitta (singer)",
@@ -932,7 +1268,35 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0163-_Anitta_(cropped).jpg",
    "by": "Jorge Jaramillo",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q13476301",
+   "also": {
+    "facebook": [
+     "AnittaOficial"
+    ],
+    "instagram": [
+     "anitta"
+    ],
+    "spotify": [
+     "7FNnA9vBm6EKceENgCGRMb"
+    ],
+    "tiktok": [
+     "anitta"
+    ],
+    "x": [
+     "Anitta"
+    ],
+    "youtube": [
+     "UCqjjyPUghDSSKFBABM_CXMw"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Vai Anitta",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80216621"
+    }
+   ]
   },
   "Anuel AA": {
    "title": "Anuel AA",
@@ -942,7 +1306,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Anuel_AA_in_2022.png",
    "by": "Tony Dandrades",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q26690130",
+   "also": {
+    "facebook": [
+     "Anuel2bleAofficial"
+    ],
+    "instagram": [
+     "anuel"
+    ],
+    "spotify": [
+     "2R21vXR83lH98kGeO99Y66"
+    ],
+    "tiktok": [
+     "anuel"
+    ],
+    "x": [
+     "Anuel_2bleA"
+    ],
+    "youtube": [
+     "UC05eluGxsI8_xf5uRC-J26Q",
+     "UCRI7hheejBbWS6etTNwMT0g"
+    ]
+   }
   },
   "Anushka Sharma": {
    "title": "Anushka Sharma",
@@ -952,7 +1338,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Anushka_Sharma_promoting_Zero.jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q465815",
+   "also": {
+    "facebook": [
+     "AnushkaSharmaOfficial"
+    ],
+    "instagram": [
+     "anushkasharma"
+    ],
+    "spotify": [
+     "3iYTlUgfi4YLeUWKjbV9Nl"
+    ],
+    "x": [
+     "AnushkaSharma"
+    ]
+   }
   },
   "Arctic Monkeys": {
    "title": "Arctic Monkeys",
@@ -962,7 +1363,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg",
    "by": "Bill Ebbesen",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q170599",
+   "also": {
+    "facebook": [
+     "ArcticMonkeys"
+    ],
+    "instagram": [
+     "arcticmonkeys"
+    ],
+    "spotify": [
+     "7Ln80lUS6He07XvHI8qqHH"
+    ],
+    "x": [
+     "ArcticMonkeys"
+    ],
+    "youtube": [
+     "UC-KTRBl9_6AX10-Y7IKwKdw",
+     "UC8Yu1_yfN5qPh601Y4btsYw"
+    ]
+   }
   },
   "Ari Gameplays": {
    "title": "Ari Gameplays",
@@ -972,7 +1392,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Aria_bela_wifey_music_video_(cropped).png",
    "by": "Aria Bela",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q115122901",
+   "also": {
+    "facebook": [
+     "arigameplays"
+    ],
+    "instagram": [
+     "arigameplays"
+    ],
+    "tiktok": [
+     "arigameplays"
+    ],
+    "twitch": [
+     "arigameplays"
+    ],
+    "x": [
+     "arigameplays"
+    ]
+   }
   },
   "Ariana Grande": {
    "title": "Ariana Grande",
@@ -982,7 +1420,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
    "by": "PhilipRomano",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q151892",
+   "also": {
+    "facebook": [
+     "arianagrande"
+    ],
+    "spotify": [
+     "66CXWjxzNUsdJxJ2JdwvnR"
+    ],
+    "tiktok": [
+     "arianagrande"
+    ]
+   }
   },
   "Arijit Singh": {
    "title": "Arijit Singh",
@@ -992,12 +1442,52 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Arijit_singh_in_2026.jpg",
    "by": "Monit2004",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q4790608",
+   "also": {
+    "facebook": [
+     "ArijitSingh",
+     "officialarijitsingh"
+    ],
+    "instagram": [
+     "arijitsingh",
+     "arijitsingh_fanclub_"
+    ],
+    "spotify": [
+     "4YRxDV8wJFPHPTeXepOstw"
+    ],
+    "x": [
+     "arijitsingh",
+     "thearijitsingh"
+    ],
+    "youtube": [
+     "UCtFOW7jJXChfFNoucRFqRmw"
+    ]
+   }
   },
   "Arsenal F.C.": {
    "title": "Arsenal F.C.",
    "text": "The Arsenal Football Club, otherwise known as simply Arsenal, is a professional football club based in Islington, North London, England. They compete in the Premier League, the top tier of English football. Domestically, Arsenal have won fourteen league titles (including one unbeaten), a record fourteen FA Cups, two League Cups, eighteen FA Charity/Community Shields and a Football League Centenary Trophy.",
-   "link": "https://en.wikipedia.org/wiki/Arsenal_F.C."
+   "link": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+   "item": "Q9617",
+   "also": {
+    "facebook": [
+     "Arsenal"
+    ],
+    "instagram": [
+     "arsenal"
+    ],
+    "tiktok": [
+     "arsenal"
+    ],
+    "x": [
+     "Arsenal",
+     "OfficialAFC_US"
+    ],
+    "youtube": [
+     "UCpryVRk_VDudG8SHXgWcG0w"
+    ]
+   }
   },
   "Arvind Kejriwal": {
    "title": "Arvind Kejriwal",
@@ -1007,7 +1497,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Arvind_Kejriwal_2022_Official_Portrait.jpg",
    "by": "Vice President's Secretariat",
    "license": "GODL-India",
-   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "item": "Q59155",
+   "also": {
+    "facebook": [
+     "AAPkaArvind"
+    ],
+    "instagram": [
+     "arvindkejriwal"
+    ]
+   }
   },
   "Asmongold": {
    "title": "Asmongold",
@@ -1017,12 +1516,41 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Asmongold_in_2022.jpg",
    "by": "Esfand",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q104589878",
+   "also": {
+    "facebook": [
+     "Asmongold"
+    ],
+    "instagram": [
+     "asmongold"
+    ],
+    "twitch": [
+     "asmongold",
+     "zackrawrr"
+    ],
+    "x": [
+     "Asmongold",
+     "ZackRawrr"
+    ]
+   }
   },
   "Atlético Madrid": {
    "title": "Atlético Madrid",
    "text": "Club Atlético de Madrid, S.A.D. (lit. 'Athletic Club of Madrid'), commonly referred to in English as Atlético Madrid or simply Atlético and colloquially as Atleti, is a Spanish professional football club based in Madrid that plays in La Liga. The club play their home games at the Riyadh Air Metropolitano, which has a capacity of 70,813.",
-   "link": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid"
+   "link": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+   "item": "Q8701",
+   "also": {
+    "facebook": [
+     "AtleticodeMadrid"
+    ],
+    "instagram": [
+     "atleticodemadrid"
+    ],
+    "tiktok": [
+     "atleticodemadrid"
+    ]
+   }
   },
   "AuronPlay": {
    "title": "AuronPlay",
@@ -1032,7 +1560,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:AuronPlay_(2014).jpg",
    "by": "vistolovistoTV",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q21126909",
+   "also": {
+    "facebook": [
+     "AuronPlayOficial"
+    ],
+    "instagram": [
+     "auronplay"
+    ],
+    "twitch": [
+     "auronplay"
+    ],
+    "x": [
+     "auronplay"
+    ],
+    "youtube": [
+     "UCyQqzYXQBUWgBTn4pw_fFSQ"
+    ]
+   }
   },
   "Avani Gregg": {
    "title": "Avani Gregg",
@@ -1042,7 +1588,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Avani_Gregg.jpg",
    "by": "Rosie Revolts",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q94316988",
+   "also": {
+    "facebook": [
+     "avani1123"
+    ],
+    "instagram": [
+     "avani"
+    ],
+    "tiktok": [
+     "avani",
+     "avanigregg"
+    ],
+    "x": [
+     "lilpapivoni"
+    ]
+   }
   },
   "BBC News": {
    "title": "BBC News",
@@ -1051,7 +1613,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/500px-BBC_News_2022_%28Alt%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:BBC_News_2022_(Alt).svg",
    "by": "British Broadcasting Corporation",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q1160945",
+   "also": {
+    "facebook": [
+     "bbcnews"
+    ],
+    "instagram": [
+     "bbcnews"
+    ],
+    "youtube": [
+     "UC16niRr50-MSBwiO3YDb3RA"
+    ]
+   }
   },
   "BBC News (international TV channel)": {
    "title": "BBC News (international TV channel)",
@@ -1060,7 +1634,14 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/500px-BBC_News_2022_%28Alt%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:BBC_News_2022_(Alt).svg",
    "by": "British Broadcasting Corporation",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q208491",
+   "also": {
+    "x": [
+     "BBCWorld",
+     "bbcmundo"
+    ]
+   }
   },
   "BTS": {
    "title": "BTS",
@@ -1069,7 +1650,26 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg/500px-BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:BTS_during_a_White_House_press_conference_May_31,_2022_(cropped).jpg",
    "by": "The White House",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q13580495",
+   "also": {
+    "facebook": [
+     "bangtan.official"
+    ],
+    "instagram": [
+     "bts.bighitofficial"
+    ],
+    "spotify": [
+     "3Nrfpe0tUJi4K4DXYWgMUX"
+    ],
+    "tiktok": [
+     "bts_official_bighit"
+    ],
+    "youtube": [
+     "UCLkAepWjdylmXSltofFvsYQ",
+     "UCiPNSjTu0sFVUUFfhPCdEsA"
+    ]
+   }
   },
   "Baby Ariel": {
    "title": "Baby Ariel",
@@ -1079,7 +1679,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Ariel_Martin_on_Sidewalks_Entertainment.jpg",
    "by": "Sidewalks Entertainment",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q41671670",
+   "also": {
+    "facebook": [
+     "OfficialBabyAriel"
+    ],
+    "instagram": [
+     "babyariel"
+    ],
+    "spotify": [
+     "3ggXjUaLzPuY775WFABpXe"
+    ],
+    "tiktok": [
+     "babyariel"
+    ],
+    "x": [
+     "Babyariel"
+    ],
+    "youtube": [
+     "UCrv1Jwqqo_Xc7iJiwTGi5mg"
+    ]
+   }
   },
   "Bad Bunny": {
    "title": "Bad Bunny",
@@ -1089,7 +1710,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_2019_by_Glenn_Francis_(cropped).jpg",
    "by": "Toglenn",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q44333953",
+   "also": {
+    "facebook": [
+     "BadBunnyOfficial"
+    ],
+    "instagram": [
+     "badbunnypr"
+    ],
+    "spotify": [
+     "4q3ewBCX7sLwd24euuV69X"
+    ],
+    "tiktok": [
+     "badbunny"
+    ],
+    "x": [
+     "sanbenito"
+    ],
+    "youtube": [
+     "UCmBA_wu8xGg1OfOkfW13Q0Q"
+    ]
+   }
   },
   "Badabun": {
    "title": "Badabun",
@@ -1098,7 +1740,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Badabun_Mexico.jpg/500px-Badabun_Mexico.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Badabun_Mexico.jpg",
    "by": "Lucia CASTRO PEREZ",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q96336851",
+   "also": {
+    "facebook": [
+     "BadabunOficia"
+    ],
+    "tiktok": [
+     "badabun"
+    ],
+    "x": [
+     "badabunoficial"
+    ],
+    "youtube": [
+     "UCYWOjHweP2V-8kGKmmAmQJQ"
+    ]
+   }
   },
   "Barack Obama": {
    "title": "Barack Obama",
@@ -1107,17 +1764,76 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/500px-President_Barack_Obama.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
    "by": "Official White House Photo by Pete Souza",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q76",
+   "also": {
+    "facebook": [
+     "barackobama"
+    ],
+    "instagram": [
+     "barackobama"
+    ],
+    "spotify": [
+     "4FySKEW0F2fAmS8Jc5ClRv"
+    ],
+    "x": [
+     "BarackObama",
+     "POTUS44"
+    ],
+    "youtube": [
+     "UCdn86UYrf54lXfVli9CB6Aw"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Barry",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80144803"
+    }
+   ]
   },
   "Barstool Sports": {
    "title": "Barstool Sports",
    "text": "Barstool Sports, Inc. is an American blog and digital media company founded in 2003 by businessman and social media personality Dave Portnoy, which grew from a free Boston-area print sports paper into a nationally recognized brand centered on sports journalism, pop culture, and personality-driven content.",
-   "link": "https://en.wikipedia.org/wiki/Barstool_Sports"
+   "link": "https://en.wikipedia.org/wiki/Barstool_Sports",
+   "item": "Q16243518",
+   "also": {
+    "facebook": [
+     "barstoolsports"
+    ],
+    "instagram": [
+     "barstoolsports"
+    ],
+    "tiktok": [
+     "barstoolsports"
+    ],
+    "x": [
+     "barstoolsports"
+    ],
+    "youtube": [
+     "UCifWD4FBa4eaKK7HLF0PlTA"
+    ]
+   }
   },
   "Bayashi": {
    "title": "Bayashi",
    "text": "Hiroaki Nakabayashi (Japanese: 中林宏明; born September 5, 1988) better known as Bayashi or Bayashi TV, is a Japanese YouTuber and TikToker. Known for his short-form mukbang and cooking videos, he has garnered a large following on social media with millions of followers across various platforms. He first joined YouTube in early January 2021 and TikTok in February 2020, uploading cooking tutorials and food ASMR videos on both.",
-   "link": "https://en.wikipedia.org/wiki/Bayashi"
+   "link": "https://en.wikipedia.org/wiki/Bayashi",
+   "item": "Q118143139",
+   "also": {
+    "instagram": [
+     "bayashi_tv"
+    ],
+    "tiktok": [
+     "bayashi.tiktok"
+    ],
+    "x": [
+     "bayashi_tv_2"
+    ],
+    "youtube": [
+     "UCbCJmNKAL85O1VFeD6Wj60g"
+    ]
+   }
   },
   "Bella Poarch": {
    "title": "Bella Poarch",
@@ -1127,12 +1843,37 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Bella_Poarch_-_Pink_Aura_Tour.jpg",
    "by": "Angie Freems",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q104064843",
+   "also": {
+    "facebook": [
+     "BellaPoarch"
+    ],
+    "instagram": [
+     "bellapoarch"
+    ],
+    "spotify": [
+     "26cMerAxjx9GedFt0lMDjm"
+    ],
+    "tiktok": [
+     "bellapoarch"
+    ],
+    "twitch": [
+     "bellapoarch"
+    ],
+    "x": [
+     "bellapoarch"
+    ],
+    "youtube": [
+     "UCCY_8y1FjtOegxKB4s2bWqw"
+    ]
+   }
   },
   "Benjyfishy": {
    "title": "Benjyfishy",
    "text": "Benjamin David Fish (born 2 April 2004), known professionally as Benjyfishy, is a British live streamer, YouTuber and professional gamer, formerly playing Fortnite Battle Royale and currently playing Valorant for Team Heretics. Born in the United Kingdom, Fish attended school in Middlesex, England, and was known to be shy around others. At 15, his mother took him out of school in support of his career path.",
-   "link": "https://en.wikipedia.org/wiki/Benjyfishy"
+   "link": "https://en.wikipedia.org/wiki/Benjyfishy",
+   "item": "Q124643027"
   },
   "Beyoncé": {
    "title": "Beyoncé",
@@ -1142,7 +1883,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q36153",
+   "also": {
+    "facebook": [
+     "beyonce"
+    ],
+    "instagram": [
+     "beyonce"
+    ],
+    "spotify": [
+     "6vWDO969PvNqNYHIOW5v0m"
+    ],
+    "tiktok": [
+     "beyonce"
+    ],
+    "x": [
+     "Beyonce"
+    ],
+    "youtube": [
+     "UC9zX2xZIJ4cnwRsgBpHGvMg",
+     "UCuHzBCaKmtaLcRAOoazhCPA"
+    ]
+   }
   },
   "BigHit Music": {
    "title": "BigHit Music",
@@ -1151,7 +1914,16 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Big_Hit_Music_Logo.svg/500px-Big_Hit_Music_Logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Big_Hit_Music_Logo.svg",
    "by": "Big Hit Music",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q106296918",
+   "also": {
+    "facebook": [
+     "BIGHIT.MUSIC"
+    ],
+    "x": [
+     "BIGHIT_MUSIC"
+    ]
+   }
   },
   "Bill Gates": {
    "title": "Bill Gates",
@@ -1161,7 +1933,37 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg",
    "by": "Bogdan Hoyaux / European Union",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q5284",
+   "also": {
+    "facebook": [
+     "BillGates"
+    ],
+    "instagram": [
+     "thisisbillgates"
+    ],
+    "tiktok": [
+     "thisisbillgates"
+    ],
+    "x": [
+     "BillGates"
+    ],
+    "youtube": [
+     "UCnEiGCE13SUI7ZvojTAVBKw"
+    ]
+   },
+   "shows": [
+    {
+     "title": "What's Next? The Future with Bill Gates",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81609333"
+    },
+    {
+     "title": "Inside Bill's Brain: Decoding Bill Gates",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80184771"
+    }
+   ]
   },
   "Billie Eilish": {
    "title": "Billie Eilish",
@@ -1171,7 +1973,35 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q29564107",
+   "also": {
+    "facebook": [
+     "billieeilish"
+    ],
+    "instagram": [
+     "billieeilish"
+    ],
+    "spotify": [
+     "6qqNVTkY8uBg9cP3Jd7DAH"
+    ],
+    "tiktok": [
+     "billieeilish"
+    ],
+    "x": [
+     "billieeilish"
+    ],
+    "youtube": [
+     "UCiGm_E4ZwYSHV3bcW1pnSeQ"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Billie Eilish: The World's a Little Blurry",
+     "on": "Apple TV",
+     "link": "https://en.wikipedia.org/wiki/Billie_Eilish:_The_World%27s_a_Little_Blurry"
+    }
+   ]
   },
   "Black Eyed Peas": {
    "title": "Black Eyed Peas",
@@ -1181,7 +2011,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Les_Black_Eyed_Peas_en_concert_au_VIP_Room_Paris_3_(cropped).jpg",
    "by": "nicolas genin from Paris, France",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q134541",
+   "also": {
+    "facebook": [
+     "blackeyedpeas"
+    ],
+    "instagram": [
+     "bep",
+     "blackeyedpeas"
+    ],
+    "spotify": [
+     "1yxSLGMDHlW21z4YXirZDS"
+    ],
+    "tiktok": [
+     "blackeyedpeas"
+    ],
+    "x": [
+     "bep"
+    ]
+   }
   },
   "Blackpink": {
    "title": "Blackpink",
@@ -1191,7 +2040,37 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:20240809_Blackpink_Pink_Carpet_09.png",
    "by": "K-POPIT 케이팝잇",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q25056945",
+   "also": {
+    "facebook": [
+     "BLACKPINKOFFICIAL"
+    ],
+    "instagram": [
+     "BLACKPINKOFFICIAL",
+     "blackpinkofficial"
+    ],
+    "spotify": [
+     "41MozSoPIsD1dJM0CLPjZF"
+    ],
+    "tiktok": [
+     "bp_tiktok"
+    ],
+    "x": [
+     "blackpink",
+     "ygofficialblink"
+    ],
+    "youtube": [
+     "UCOmHUn--16B90oW2L6FRR3A"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Blackpink: Light Up The Sky",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81106901"
+    }
+   ]
   },
   "Board of Control for Cricket in India": {
    "title": "Board of Control for Cricket in India",
@@ -1200,7 +2079,16 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Board_of_Control_for_Cricket_in_India_Logo_%282024%29.svg/500px-Board_of_Control_for_Cricket_in_India_Logo_%282024%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Board_of_Control_for_Cricket_in_India_Logo_(2024).svg",
    "by": "Board of Control for Cricket in India",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q2907539",
+   "also": {
+    "facebook": [
+     "BCCIDomestic"
+    ],
+    "x": [
+     "bcci"
+    ]
+   }
   },
   "Bob Marley": {
    "title": "Bob Marley",
@@ -1209,7 +2097,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Marley_circa_1976_%28cropped%29.jpg/500px-Bob_Marley_circa_1976_%28cropped%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_(cropped).jpg",
    "by": "Not credited",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q409",
+   "also": {
+    "facebook": [
+     "BobMarley"
+    ],
+    "spotify": [
+     "2QsynagSdAqZj3U9HgDzjD"
+    ],
+    "x": [
+     "bobmarley"
+    ],
+    "youtube": [
+     "UCAlTDckOOQ2jREOvuCShGbw"
+    ]
+   }
   },
   "Bobby Helms": {
    "title": "Bobby Helms",
@@ -1218,7 +2121,13 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bobby_Helms.png",
    "file": "https://commons.wikimedia.org/wiki/File:Bobby_Helms.png",
    "by": "Little Darlin'",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q888554",
+   "also": {
+    "spotify": [
+     "38EmEgXkgK51MT2tPY0EoC"
+    ]
+   }
   },
   "Brenda Lee": {
    "title": "Brenda Lee",
@@ -1227,7 +2136,29 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Brenda_Lee_1977.JPG/500px-Brenda_Lee_1977.JPG",
    "file": "https://commons.wikimedia.org/wiki/File:Brenda_Lee_1977.JPG",
    "by": "MCA Records/Billy Smith-management",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q230925",
+   "also": {
+    "facebook": [
+     "BrendaLeeOfficial",
+     "OfficialBrendaLee"
+    ],
+    "instagram": [
+     "officialbrendalee"
+    ],
+    "spotify": [
+     "4cPHsZM98sKzmV26wlwD2W"
+    ],
+    "tiktok": [
+     "brendaleeofficial"
+    ],
+    "x": [
+     "BrendaLeeMusic_"
+    ],
+    "youtube": [
+     "UC95aQafuwqkWgZZ2y6_cBng"
+    ]
+   }
   },
   "Brent Rivera": {
    "title": "Brent Rivera",
@@ -1237,7 +2168,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Brent_Rivera_2020_(cropped)_5.jpg",
    "by": "Stokes Twins",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q61746920",
+   "also": {
+    "facebook": [
+     "brentrivera"
+    ],
+    "instagram": [
+     "brentrivera"
+    ],
+    "tiktok": [
+     "brentrivera"
+    ],
+    "x": [
+     "BrentRivera"
+    ],
+    "youtube": [
+     "UCRTNrJE86bHQQYkYQ8ZX3VA"
+    ]
+   }
   },
   "Britney Spears": {
    "title": "Britney Spears",
@@ -1247,12 +2196,46 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Britney_Spears_2013_(Straighten_Crop).jpg",
    "by": "Glenn Francis",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q11975",
+   "also": {
+    "facebook": [
+     "britneyspears"
+    ],
+    "instagram": [
+     "britneyspears"
+    ],
+    "spotify": [
+     "26dSoYclwsYLMAKD3tpOr4"
+    ],
+    "tiktok": [
+     "britneyspears"
+    ],
+    "x": [
+     "britneyspears"
+    ],
+    "youtube": [
+     "UCIOdfgVAkc_8rxhRAz9WRDw",
+     "UCgffc95YDBlkGrBAJUHUmXQ"
+    ]
+   }
   },
   "Brooke Monk": {
    "title": "Brooke Monk",
    "text": "Brooke Monk (born January 31, 2003) is an American social media personality. She began posting videos on TikTok in 2019, becoming known for comedy videos acting out situations in her life. She has gained more than 48 million followers on the platform, making her one of TikTok's most-followed users.",
-   "link": "https://en.wikipedia.org/wiki/Brooke_Monk"
+   "link": "https://en.wikipedia.org/wiki/Brooke_Monk",
+   "item": "Q123028765",
+   "also": {
+    "instagram": [
+     "brookemonk"
+    ],
+    "tiktok": [
+     "brookemonk_"
+    ],
+    "youtube": [
+     "UC73sF-7Ihcs1HpnXEEXZ2ew"
+    ]
+   }
   },
   "Bruno Mars": {
    "title": "Bruno Mars",
@@ -1262,7 +2245,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_(cropped).jpg",
    "by": "slgckgc",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q1450",
+   "also": {
+    "facebook": [
+     "brunomars"
+    ],
+    "instagram": [
+     "brunomars"
+    ],
+    "spotify": [
+     "0du5cEVh5yTK9QJze8zA0C"
+    ],
+    "tiktok": [
+     "brunomars"
+    ],
+    "x": [
+     "BrunoMars"
+    ],
+    "youtube": [
+     "UCoUM-UJ7rirJYP8CQ0EIaHA"
+    ]
+   }
   },
   "Bugha (gamer)": {
    "title": "Bugha (gamer)",
@@ -1271,7 +2275,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bugha_sig.svg/500px-Bugha_sig.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Bugha_sig.svg",
    "by": "Bugha",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q106527913",
+   "also": {
+    "instagram": [
+     "bugha"
+    ],
+    "twitch": [
+     "bugha"
+    ],
+    "x": [
+     "bugha"
+    ],
+    "youtube": [
+     "UCgIoEgOk3wzhhORNC9AbzhQ"
+    ]
+   }
   },
   "CNN": {
    "title": "CNN",
@@ -1280,7 +2299,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/500px-CNN_Logo_%282014%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:CNN_Logo_(2014).svg",
    "by": "Cable News Network",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q48340",
+   "also": {
+    "facebook": [
+     "cnn"
+    ],
+    "instagram": [
+     "cnn"
+    ],
+    "tiktok": [
+     "cnn"
+    ],
+    "youtube": [
+     "UCupvZG-5ko_eiXAupbDfxWw"
+    ]
+   }
   },
   "CZN Burak": {
    "title": "CZN Burak",
@@ -1290,7 +2324,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:CZN_Burak_2022.jpg",
    "by": "Tuba Geçkil",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q67367529",
+   "also": {
+    "facebook": [
+     "cznburak"
+    ],
+    "instagram": [
+     "cznburak"
+    ],
+    "tiktok": [
+     "cznburak"
+    ],
+    "x": [
+     "CznBurak"
+    ],
+    "youtube": [
+     "UCUcfej7lPDoeqTlferD2mcw"
+    ]
+   }
   },
   "Calvin Harris": {
    "title": "Calvin Harris",
@@ -1300,7 +2352,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Press_Image_1.tif",
    "by": "Sony BMG",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q81637",
+   "also": {
+    "facebook": [
+     "calvinharris"
+    ],
+    "instagram": [
+     "calvinharris",
+     "loveregenerator"
+    ],
+    "spotify": [
+     "05KDKIpxshxrB9BMewaCBW",
+     "7CajNmpbOovFoOoasH2HaY"
+    ],
+    "tiktok": [
+     "calvinharris"
+    ],
+    "x": [
+     "CalvinHarris"
+    ]
+   }
   },
   "Camila Cabello": {
    "title": "Camila Cabello",
@@ -1310,12 +2382,43 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_(cropped).jpg",
    "by": "Jorge Jaramillo",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q18810940",
+   "also": {
+    "facebook": [
+     "camilacabello"
+    ],
+    "instagram": [
+     "camila_cabello"
+    ],
+    "spotify": [
+     "4nDoRrQiYLoBzwC5BhVJzF"
+    ],
+    "tiktok": [
+     "camilacabello"
+    ],
+    "x": [
+     "Camila_Cabello"
+    ]
+   }
   },
   "Candy Crush Saga": {
    "title": "Candy Crush Saga",
    "text": "Candy Crush Saga is a free-to-play match-three video game released by King on April 12, 2012, originally for Facebook; other versions for iOS, Android, Windows Phone, and Windows 10 followed. It is a variation of their browser game Candy Crush.",
-   "link": "https://en.wikipedia.org/wiki/Candy_Crush_Saga"
+   "link": "https://en.wikipedia.org/wiki/Candy_Crush_Saga",
+   "item": "Q8768018",
+   "also": {
+    "facebook": [
+     "CandyCrush.jp"
+    ],
+    "instagram": [
+     "candycrushsaga"
+    ],
+    "x": [
+     "CandyCrushSaga",
+     "candycrush"
+    ]
+   }
   },
   "Cardi B": {
    "title": "Cardi B",
@@ -1325,7 +2428,35 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Cardi_B_at_2026_Essence_Festival_of_Culture_02_(cropped)_(cropped).jpg",
    "by": "Runawaymo",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q29033668",
+   "also": {
+    "facebook": [
+     "cardib"
+    ],
+    "instagram": [
+     "iamcardib"
+    ],
+    "spotify": [
+     "4kYSro6naA4h99UJvo89HB"
+    ],
+    "tiktok": [
+     "iamcardib"
+    ],
+    "x": [
+     "iamcardib"
+    ],
+    "youtube": [
+     "UCxMAbVFmxKUVGAll0WVGpFw"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Rhythm + Flow",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80216665"
+    }
+   ]
   },
   "Casimiro (streamer)": {
    "title": "Casimiro (streamer)",
@@ -1335,7 +2466,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Casimiro.png",
    "by": "Humor Multishow",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q108757134",
+   "also": {
+    "instagram": [
+     "casimiro"
+    ],
+    "twitch": [
+     "Casimito"
+    ],
+    "x": [
+     "Casimiro"
+    ],
+    "youtube": [
+     "UC4aiJNDUviw_vMhdCq5Kq1Q",
+     "UCKxn56z2qU-LJi3KRgMiaUg"
+    ]
+   }
   },
   "Cellbit": {
    "title": "Cellbit",
@@ -1345,7 +2492,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Cellbit_com_seu_cachorrinho_(Eredin).png",
    "by": "Cellbitos",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q104555562",
+   "also": {
+    "facebook": [
+     "Cellbit"
+    ],
+    "instagram": [
+     "cellbitos"
+    ],
+    "twitch": [
+     "Cellbit"
+    ],
+    "x": [
+     "cellbit"
+    ],
+    "youtube": [
+     "UCnU2EtUW8Z4DxSqXxJ5cMQg"
+    ]
+   }
   },
   "Charli D'Amelio": {
    "title": "Charli D'Amelio",
@@ -1355,7 +2520,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Charli_D%27Amelio_at_KCA_2022.jpg",
    "by": "NickRewind",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q83648587",
+   "also": {
+    "facebook": [
+     "thecharlidamelio"
+    ],
+    "instagram": [
+     "charlidamelio"
+    ],
+    "tiktok": [
+     "charlidamelio"
+    ],
+    "x": [
+     "charlidamelio"
+    ],
+    "youtube": [
+     "UCi3OE-aN09WOcN9d2stCvPg"
+    ]
+   }
   },
   "Charlie Puth": {
    "title": "Charlie Puth",
@@ -1365,12 +2548,52 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Charlie_Puth.jpg",
    "by": "Juan J. Carlos",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q19810390",
+   "also": {
+    "facebook": [
+     "charlieputh"
+    ],
+    "instagram": [
+     "charlieputh"
+    ],
+    "spotify": [
+     "6VuMaDnrHyPL1p4EHjYLi7"
+    ],
+    "tiktok": [
+     "charlieputh"
+    ],
+    "x": [
+     "charlieputh"
+    ],
+    "youtube": [
+     "UCwppdrjsBPAZg5_cUwQjfMQ"
+    ]
+   }
   },
   "Chelsea F.C.": {
    "title": "Chelsea F.C.",
    "text": "Chelsea Football Club is a professional association football club based in Fulham, West London, England. They compete in the Premier League, the top tier of English football, and rank among the most successful clubs in English football history. The club was founded in 1905, taking its name from the adjacent area of Chelsea, and plays its home matches at Stamford Bridge.",
-   "link": "https://en.wikipedia.org/wiki/Chelsea_F.C."
+   "link": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+   "item": "Q9616",
+   "also": {
+    "facebook": [
+     "ChelseaFC"
+    ],
+    "instagram": [
+     "chelseafc"
+    ],
+    "tiktok": [
+     "chelseafc"
+    ],
+    "x": [
+     "ChelseaFC",
+     "chelseafc_indo"
+    ],
+    "youtube": [
+     "UCU2PacFf99vhb3hNiYDmxww"
+    ]
+   }
   },
   "China Central Television": {
    "title": "China Central Television",
@@ -1380,7 +2603,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:China_Central_Television_HQ,_from_China_World_Trade_Centre_(Cropped).jpg",
    "by": "Dayton12345",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q207936",
+   "also": {
+    "facebook": [
+     "cctvcom"
+    ],
+    "instagram": [
+     "cctv.chinese"
+    ],
+    "x": [
+     "CCTV"
+    ],
+    "youtube": [
+     "UCcLK3j-XWdGBnt5bR9NJHaQ"
+    ]
+   }
   },
   "China Daily": {
    "title": "China Daily",
@@ -1390,12 +2628,40 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:China_Daily_headquarters_(20251115112846).jpg",
    "by": "N509FZ",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q851422",
+   "also": {
+    "facebook": [
+     "chinadaily"
+    ],
+    "x": [
+     "ChinaDaily",
+     "chinadailyusa"
+    ],
+    "youtube": [
+     "UCahujLjSL34EPNxtwKRi_vg"
+    ]
+   }
   },
   "China Global Television Network": {
    "title": "China Global Television Network",
    "text": "China Global Television Network (CGTN) is the international division of China Central Television (CCTV) under the China Media Group. Headquartered in Beijing, CGTN broadcasts news in multiple languages. China Media Group is led by the Publicity Department of the Chinese Communist Party.",
-   "link": "https://en.wikipedia.org/wiki/China_Global_Television_Network"
+   "link": "https://en.wikipedia.org/wiki/China_Global_Television_Network",
+   "item": "Q28089296",
+   "also": {
+    "facebook": [
+     "ChinaGlobalTVNetwork"
+    ],
+    "instagram": [
+     "cgtn"
+    ],
+    "x": [
+     "CGTNOfficial"
+    ],
+    "youtube": [
+     "UCgrNz-aDmcr2uuto8_DL2jg"
+    ]
+   }
   },
   "Chris Brown": {
    "title": "Chris Brown",
@@ -1405,7 +2671,35 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:A1_Chris_Brown_2025.jpg",
    "by": "B.a.B swag",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q155700",
+   "also": {
+    "facebook": [
+     "chrisbrown"
+    ],
+    "instagram": [
+     "chrisbrownofficial"
+    ],
+    "spotify": [
+     "7bXgB6jMjp9ATFy66eO08Z"
+    ],
+    "tiktok": [
+     "chrisbrownofficial"
+    ],
+    "x": [
+     "chrisbrown"
+    ],
+    "youtube": [
+     "UCcYrdFJF7hmPXRNaWdrko4w"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Chris Brown: Welcome to My Life",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80196216"
+    }
+   ]
   },
   "Chris Hemsworth": {
    "title": "Chris Hemsworth",
@@ -1415,12 +2709,36 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
    "by": "Kevin Paul",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q54314",
+   "also": {
+    "facebook": [
+     "chrishemsworth"
+    ],
+    "instagram": [
+     "chrishemsworth"
+    ],
+    "tiktok": [
+     "chrishemsworth"
+    ],
+    "x": [
+     "chrishemsworth"
+    ]
+   }
   },
   "ChuChu TV": {
    "title": "ChuChu TV",
    "text": "ChuChu TV is an Indian network of YouTube channels that creates edutainment content for children from ages 1 to 6. The network offers animated 2D and 3D videos featuring traditional nursery rhymes, available in English, Hindi, Tamil and other languages, as well as original children's songs, stories and Surprise Eggs videos. As of February 2026, ChuChu TV became the 19th most-subscribed channel on the platform YouTube.",
-   "link": "https://en.wikipedia.org/wiki/ChuChu_TV"
+   "link": "https://en.wikipedia.org/wiki/ChuChu_TV",
+   "item": "Q27999339",
+   "also": {
+    "facebook": [
+     "chuchutv"
+    ],
+    "youtube": [
+     "UCBnZ16ahKA2DZ_T5W0FPUXg"
+    ]
+   }
   },
   "Clix (gamer)": {
    "title": "Clix (gamer)",
@@ -1430,7 +2748,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Cody_%22Clix%22_Conrod_at_SXSW_2025_(cropped).jpg",
    "by": "Bea Phi",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q84589368",
+   "also": {
+    "instagram": [
+     "clix"
+    ],
+    "tiktok": [
+     "clix"
+    ],
+    "twitch": [
+     "clix"
+    ],
+    "x": [
+     "Clix",
+     "ClixHimself"
+    ],
+    "youtube": [
+     "UCym0XKpmoSl594oT9yhEk0Q"
+    ]
+   }
   },
   "Coca-Cola": {
    "title": "Coca-Cola",
@@ -1440,12 +2777,46 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Flasche_-_Original_Taste.jpg",
    "by": "DYVER",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q2813",
+   "also": {
+    "facebook": [
+     "CocaColaUnitedStates"
+    ],
+    "instagram": [
+     "cocacola"
+    ],
+    "x": [
+     "CocaCola",
+     "CocaCola_NG"
+    ],
+    "youtube": [
+     "UCosXctaTYxN4YPIvI5Fpcrw"
+    ]
+   }
   },
   "Cocomelon": {
    "title": "Cocomelon",
    "text": "Cocomelon (, stylized as CoComelon) is a children's YouTube channel operated by the Candle Media-owned Moonbug Entertainment. The channel specializes in CGI animation videos of nursery rhymes and children's songs. As of April 2026, Cocomelon is the 3rd most-subscribed and 2nd most-viewed channel on YouTube, with over 200 million subscribers and over 220.04 billion views.",
-   "link": "https://en.wikipedia.org/wiki/Cocomelon"
+   "link": "https://en.wikipedia.org/wiki/Cocomelon",
+   "item": "Q65091168",
+   "also": {
+    "facebook": [
+     "Cocomelonkids"
+    ],
+    "instagram": [
+     "cocomelon_official"
+    ],
+    "spotify": [
+     "6SXTTUJxIVwMbc1POrviTr"
+    ],
+    "x": [
+     "cocomelonkids"
+    ],
+    "youtube": [
+     "UCbCmjCuTUZos6Inko4u57UQ"
+    ]
+   }
   },
   "Coldplay": {
    "title": "Coldplay",
@@ -1455,7 +2826,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:ColdplayWembley120925_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q45188",
+   "also": {
+    "facebook": [
+     "coldplay"
+    ],
+    "instagram": [
+     "coldplay"
+    ],
+    "spotify": [
+     "4gzpq5DPGxSnKTe4SA8HAU"
+    ],
+    "tiktok": [
+     "coldplay"
+    ],
+    "x": [
+     "coldplay"
+    ],
+    "youtube": [
+     "UCDPM_n1atn2ijUwHd0NNRQw",
+     "UCfJOsk44wjzby9H64jDd4Nw"
+    ]
+   }
   },
   "Colors TV": {
    "title": "Colors TV",
@@ -1464,7 +2857,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Colors_TV_logo.svg/500px-Colors_TV_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Colors_TV_logo.svg",
    "by": "Viacom18",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q3595312",
+   "also": {
+    "facebook": [
+     "colorstv"
+    ],
+    "x": [
+     "ColorsTV"
+    ],
+    "youtube": [
+     "UC55IWqFLDH1Xp7iu1_xknRA"
+    ]
+   }
   },
   "Coringa (streamer)": {
    "title": "Coringa (streamer)",
@@ -1474,7 +2879,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Lucasjones-wsummit-rastro-0221_(54487758504)_(cropped).jpg",
    "by": "Web Summit Rio from Rio de Janeiro, Brazil",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q124788599",
+   "also": {
+    "instagram": [
+     "coringa"
+    ],
+    "tiktok": [
+     "loud_coringa"
+    ],
+    "twitch": [
+     "coringa"
+    ],
+    "x": [
+     "loud_victor"
+    ],
+    "youtube": [
+     "UCnYjd7cPNluC7Hi9AZrBNMw"
+    ]
+   }
   },
   "Coscu": {
    "title": "Coscu",
@@ -1484,12 +2907,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Coscu_in_2021.jpg",
    "by": "TRESCO",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q105669629"
   },
   "Criminal Case (video game)": {
    "title": "Criminal Case (video game)",
    "text": "Criminal Case is a detective-themed hidden object game released on November 15, 2012, for Facebook. An iOS version was released worldwide on August 28, 2014, followed by an Android version on April 15, 2015. In 2018, the Facebook version was converted from Adobe Flash to HTML5. Developed and published by Paris indie studio Pretty Simple, Criminal Case has over ten million average monthly users. On December 9, 2013, Criminal Case was crowned the Facebook Game of the Year 2013.",
-   "link": "https://en.wikipedia.org/wiki/Criminal_Case_(video_game)"
+   "link": "https://en.wikipedia.org/wiki/Criminal_Case_(video_game)",
+   "item": "Q16927679",
+   "also": {
+    "facebook": [
+     "CriminalCaseGame"
+    ]
+   }
   },
   "Cristiano Ronaldo": {
    "title": "Cristiano Ronaldo",
@@ -1499,7 +2929,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q11571",
+   "also": {
+    "facebook": [
+     "Cristiano"
+    ],
+    "instagram": [
+     "cristiano"
+    ],
+    "x": [
+     "Cristiano"
+    ],
+    "youtube": [
+     "UCtxD0x6AuNNqdXO9Wp5GHew"
+    ]
+   }
   },
   "Céline Dept": {
    "title": "Céline Dept",
@@ -1509,7 +2954,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Celine_Dept_video_screenshot_(cropped).jpg",
    "by": "Edward van Cuilenborg",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q87749922",
+   "also": {
+    "instagram": [
+     "celineenmichiel"
+    ],
+    "tiktok": [
+     "celinedept"
+    ],
+    "youtube": [
+     "UC1a2ZCw7tugRZYRMnecNj3A"
+    ]
+   }
   },
   "Daddy Yankee": {
    "title": "Daddy Yankee",
@@ -1519,17 +2976,55 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0320_-_Daddy_Yankee_(cropped).jpg",
    "by": "Jorge Jaramillo",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q272591",
+   "also": {
+    "facebook": [
+     "daddyyankee"
+    ],
+    "instagram": [
+     "daddyyankee"
+    ],
+    "spotify": [
+     "4VMYDCV2IEDYJArk749S6m",
+     "4bB4RtgglECAqYMNt1l8zQ"
+    ],
+    "tiktok": [
+     "daddyyankee"
+    ],
+    "x": [
+     "daddy_yankee"
+    ]
+   }
   },
   "Dakotaz": {
    "title": "Dakotaz",
    "text": "Brett Hoffman (born July 13, 1986), better known as dakotaz, is an American Twitch streamer and YouTuber from Dearborn, Michigan who plays Fortnite: Battle Royale as well as other titles. While he has streamed other games in the past, including Fortnite almost exclusively, he now plays a variety including Valorant. He also uses the tag \"Dark\", or the abbreviated \"DK\".",
-   "link": "https://en.wikipedia.org/wiki/Dakotaz"
+   "link": "https://en.wikipedia.org/wiki/Dakotaz",
+   "item": "Q98636223",
+   "also": {
+    "facebook": [
+     "DakotaWolves"
+    ],
+    "instagram": [
+     "dakotaz"
+    ],
+    "twitch": [
+     "dakotaz"
+    ],
+    "x": [
+     "dakotaz"
+    ],
+    "youtube": [
+     "UC6ktW65B9xSqrGZVLDn2uEA"
+    ]
+   }
   },
   "Dangal (TV channel)": {
    "title": "Dangal (TV channel)",
    "text": "Dangal TV is an Indian general entertainment television channel owned by Enterr10 Television Network. It was launched in 2009 as a Bhojpuri-language movie channel but was later converted into a Hindi entertainment channel. Its programming consists of scripted television shows.",
-   "link": "https://en.wikipedia.org/wiki/Dangal_(TV_channel)"
+   "link": "https://en.wikipedia.org/wiki/Dangal_(TV_channel)",
+   "item": "Q17997068"
   },
   "David Beckham": {
    "title": "David Beckham",
@@ -1539,7 +3034,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg",
    "by": "Soccer Aid for Unicef",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q10520",
+   "also": {
+    "facebook": [
+     "Beckham"
+    ],
+    "instagram": [
+     "davidbeckham"
+    ],
+    "tiktok": [
+     "davidbeckham"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Beckham",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81223488"
+    }
+   ]
   },
   "David Guetta": {
    "title": "David Guetta",
@@ -1549,7 +3063,30 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg",
    "by": "Junta de Andalucía",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q8298",
+   "also": {
+    "facebook": [
+     "DavidGuetta",
+     "fmifofficial"
+    ],
+    "instagram": [
+     "davidguetta"
+    ],
+    "spotify": [
+     "1Cs0zKBU1kc0i8ypK3B9ai"
+    ],
+    "tiktok": [
+     "davidguetta"
+    ],
+    "twitch": [
+     "davidguetta"
+    ],
+    "x": [
+     "davidguetta",
+     "fmifofficial"
+    ]
+   }
   },
   "Dean Martin": {
    "title": "Dean Martin",
@@ -1558,7 +3095,26 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dean_Martin_1958.jpg/500px-Dean_Martin_1958.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Dean_Martin_1958.jpg",
    "by": "NBC Photo by Elmer Holloway",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q215359",
+   "also": {
+    "facebook": [
+     "DeanMartin"
+    ],
+    "instagram": [
+     "deanmartinofficial"
+    ],
+    "spotify": [
+     "49e4v89VmlDcFCMyDv9wQ9"
+    ],
+    "x": [
+     "kingofcool"
+    ],
+    "youtube": [
+     "UCWbQ2D5aaB4tpqIE4TzTAAA",
+     "UC_mPFw8OyrxpIlo9TH325Wg"
+    ]
+   }
   },
   "Deepika Padukone": {
    "title": "Deepika Padukone",
@@ -1568,7 +3124,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Deepika_Padukone_2025_(1).png",
    "by": "Narendra Modi",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q159178",
+   "also": {
+    "facebook": [
+     "DeepikaPadukone"
+    ],
+    "instagram": [
+     "deepikapadukone"
+    ],
+    "spotify": [
+     "2hEZEgzGbHSTc4Kfu975bw"
+    ],
+    "tiktok": [
+     "deepikapadukone"
+    ],
+    "x": [
+     "deepikapadukone"
+    ]
+   }
   },
   "Demi Lovato": {
    "title": "Demi Lovato",
@@ -1578,7 +3152,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Demi_Lovato_(Red_carpet)_-_Global_Citizen_Festival_Hamburg_06_(cropped).jpg",
    "by": "Frank Schwichtenberg",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q41173",
+   "also": {
+    "facebook": [
+     "DemiLovato"
+    ],
+    "instagram": [
+     "ddlovato"
+    ],
+    "spotify": [
+     "6S2OmqARrzebs0tKUEyXyp"
+    ],
+    "tiktok": [
+     "ddlovato"
+    ],
+    "x": [
+     "ddlovato"
+    ]
+   }
   },
   "Dhar Mann": {
    "title": "Dhar Mann",
@@ -1588,7 +3180,13 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Dhar_Mann_Updated_(cropped_3).jpg",
    "by": "Dhar Mann",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q5269081",
+   "also": {
+    "youtube": [
+     "UC_hK9fOxyy_TM8FJGXIyG8Q"
+    ]
+   }
   },
   "Disha Patani": {
    "title": "Disha Patani",
@@ -1598,7 +3196,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Disha_Patani_grace_the_premiere_of_Awarapan_2_(cropped).jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q22007335",
+   "also": {
+    "facebook": [
+     "DishaPatani"
+    ],
+    "instagram": [
+     "dishapatani"
+    ],
+    "spotify": [
+     "0G14W4sYyxWBqmMzqBbUz7"
+    ],
+    "tiktok": [
+     "dishapatani"
+    ],
+    "x": [
+     "DishPatani"
+    ],
+    "youtube": [
+     "UCv8j8BrOjCMcT8fwVHYRPgg"
+    ]
+   }
   },
   "Dixie D'Amelio": {
    "title": "Dixie D'Amelio",
@@ -1608,7 +3227,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Dixie_D%27Amelio_Performing_in_Chicago.jpg",
    "by": "Photobra",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q83708517",
+   "also": {
+    "facebook": [
+     "dixiedamelio"
+    ],
+    "instagram": [
+     "dixiedamelio"
+    ],
+    "spotify": [
+     "3DKkhRCGOG4e8IUPYFPfWs"
+    ],
+    "tiktok": [
+     "dixiedamelio"
+    ],
+    "x": [
+     "dixiedamelio"
+    ],
+    "youtube": [
+     "UCLOEGprmycLLbyzBj2jozLg"
+    ]
+   }
   },
   "Doja Cat": {
    "title": "Doja Cat",
@@ -1618,7 +3258,31 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Doja_Cat_x_Amazon1.1_(cropped).jpg",
    "by": "Nate the Director",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q51120673",
+   "also": {
+    "facebook": [
+     "DojaCat"
+    ],
+    "instagram": [
+     "dojacat"
+    ],
+    "spotify": [
+     "5cj0lLjcoR7YOSnhnX0Po5"
+    ],
+    "tiktok": [
+     "dojacat"
+    ],
+    "twitch": [
+     "dojacattington"
+    ],
+    "x": [
+     "dojacat"
+    ],
+    "youtube": [
+     "UCzpl23pGTHVYqvKsgY0A-_w"
+    ]
+   }
   },
   "Domelipa": {
    "title": "Domelipa",
@@ -1628,7 +3292,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Domelipa_2019.jpg",
    "by": "JuanFe Castro",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q110492646",
+   "also": {
+    "facebook": [
+     "domelipa"
+    ],
+    "instagram": [
+     "domelipa"
+    ],
+    "spotify": [
+     "2FU49QY6B4RA6orPrbC8P5"
+    ],
+    "tiktok": [
+     "domelipa"
+    ]
+   }
   },
   "Don Toliver": {
    "title": "Don Toliver",
@@ -1638,7 +3317,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo_(cropped).jpg",
    "by": "Premeditated",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q56513383",
+   "also": {
+    "facebook": [
+     "DonToliver"
+    ],
+    "instagram": [
+     "dontoliver"
+    ],
+    "spotify": [
+     "4Gso3d4CscCijv0lmajZWs"
+    ],
+    "tiktok": [
+     "dontolivermusic"
+    ],
+    "x": [
+     "dontoliver"
+    ],
+    "youtube": [
+     "UCgT01FILdWB9BsXBXKjpQ7A"
+    ]
+   }
   },
   "Donald Trump": {
    "title": "Donald Trump",
@@ -1647,7 +3347,37 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
    "by": "Daniel Torok",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q22686",
+   "also": {
+    "facebook": [
+     "DonaldTrump",
+     "POTUS45"
+    ],
+    "instagram": [
+     "realdonaldtrump"
+    ],
+    "spotify": [
+     "1YElgxZ25jerlMGCQsHaYw",
+     "23U808v5GbnGrEIqalCIXi"
+    ],
+    "tiktok": [
+     "realdonaldtrump"
+    ],
+    "twitch": [
+     "donaldtrump"
+    ],
+    "youtube": [
+     "UCAql2DyGU2un1Ei2nMYsqOA"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Trump: An American Dream",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80206395"
+    }
+   ]
   },
   "DrLupo": {
    "title": "DrLupo",
@@ -1657,17 +3387,44 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Dr_Lupo_threw_out_a_first_pitch_and_signed_a_billion_autos.jpg",
    "by": "Minda Haas Kuhlmann",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q98969297",
+   "also": {
+    "twitch": [
+     "drlupo"
+    ],
+    "x": [
+     "DrLupo"
+    ]
+   }
   },
   "Drake (musician)": {
    "title": "Drake (musician)",
-   "text": "Aubrey Drake Graham (born October 24, 1986) is a Canadian rapper, singer, and actor. He is considered as one of the greatest rappers of all time and is credited with popularizing R&B sensibilities in hip-hop.",
+   "text": "Aubrey Drake Graham (born October 24, 1986) is a Canadian rapper, singer, and actor. He is often considered as one of the greatest rappers of all time and is credited with popularizing R&B sensibilities in hip-hop.",
    "link": "https://en.wikipedia.org/wiki/Drake_(musician)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
    "by": "GabboT",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q33240",
+   "also": {
+    "facebook": [
+     "Drake"
+    ],
+    "instagram": [
+     "champagnepapi"
+    ],
+    "spotify": [
+     "3TVXtAsR1Inumwj472S9r4"
+    ],
+    "x": [
+     "drake"
+    ],
+    "youtube": [
+     "UCByOQJjav0CUDwxCk-jVNRQ"
+    ]
+   }
   },
   "Dream (YouTuber)": {
    "title": "Dream (YouTuber)",
@@ -1676,7 +3433,17 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dream_YouTube_icon.webp",
    "file": "https://commons.wikimedia.org/wiki/File:Dream_YouTube_icon.webp",
    "by": "Dream",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q99196256",
+   "also": {
+    "instagram": [
+     "dreamwastaken",
+     "dreamwastakenlive"
+    ],
+    "tiktok": [
+     "dreamwastakenwastaken"
+    ]
+   }
   },
   "Dua Lipa": {
    "title": "Dua Lipa",
@@ -1686,7 +3453,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg",
    "by": "Harald Krichel",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q21914464",
+   "also": {
+    "facebook": [
+     "DuaLipa"
+    ],
+    "instagram": [
+     "dualipa"
+    ],
+    "spotify": [
+     "6M2wZ9GZgrQXHCFfjv46we"
+    ],
+    "tiktok": [
+     "dualipaofficial"
+    ],
+    "x": [
+     "dualipa"
+    ],
+    "youtube": [
+     "UC-J-KZfRV8c13fOCkhXdLiQ",
+     "UCzVb0SIXp9q9PeKCcFjsBtA"
+    ]
+   }
   },
   "Dude Perfect": {
    "title": "Dude Perfect",
@@ -1695,7 +3484,26 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dude_Perfect_logo.svg/500px-Dude_Perfect_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Dude_Perfect_logo.svg",
    "by": "Dude Perfect",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q15995039",
+   "also": {
+    "facebook": [
+     "DudePerfect"
+    ],
+    "instagram": [
+     "dudeperfect"
+    ],
+    "tiktok": [
+     "dudeperfect"
+    ],
+    "x": [
+     "dudeperfect"
+    ],
+    "youtube": [
+     "UCRijo3ddMTht_IHyNSNXpNQ",
+     "UCmo9ZEJ3ipgaZdkiRRYtLAg"
+    ]
+   }
   },
   "Duke Dennis": {
    "title": "Duke Dennis",
@@ -1705,7 +3513,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Duke_Dennis_2023_(2).jpg",
    "by": "ImDavisss Live",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q124466749",
+   "also": {
+    "instagram": [
+     "dukedennis"
+    ],
+    "tiktok": [
+     "dukedennis"
+    ],
+    "twitch": [
+     "duke"
+    ],
+    "x": [
+     "ImDukeDennis"
+    ]
+   }
   },
   "Dwayne Johnson": {
    "title": "Dwayne Johnson",
@@ -1715,7 +3538,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg",
    "by": "Harald Krichel",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q10738",
+   "also": {
+    "facebook": [
+     "DwayneJohnson"
+    ],
+    "instagram": [
+     "therock"
+    ],
+    "tiktok": [
+     "therock"
+    ],
+    "x": [
+     "TheRock"
+    ],
+    "youtube": [
+     "UCBdw4dLCLLHmTgAOnW4V0hQ",
+     "UCUsyzSctz8ZkE6RBHs8Vwxg"
+    ]
+   }
   },
   "EA Sports FC": {
    "title": "EA Sports FC",
@@ -1724,17 +3566,45 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/EA_Sports_FC_logo.svg/500px-EA_Sports_FC_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:EA_Sports_FC_logo.svg",
    "by": "Electronic Arts",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q120657541"
   },
   "ESL (company)": {
    "title": "ESL (company)",
    "text": "ESL Gaming GmbH (formerly known as Electronic Sports League) is a German esports organizer and production company that produces video game competitions worldwide. ESL was the world's largest esports company in 2015, and the oldest that is still operational. Based in Cologne, North Rhine-Westphalia, ESL has eleven offices and multiple international TV studios globally. ESL is the largest esports company to broadcast on Twitch.",
-   "link": "https://en.wikipedia.org/wiki/ESL_(company)"
+   "link": "https://en.wikipedia.org/wiki/ESL_(company)",
+   "item": "Q1326127",
+   "also": {
+    "facebook": [
+     "ESL"
+    ],
+    "instagram": [
+     "eslgaming"
+    ],
+    "youtube": [
+     "UC0G2qz-hoaCswQNgoWU_LTw"
+    ]
+   }
   },
   "ESPN": {
    "title": "ESPN",
    "text": "ESPN (an initialism of their original name, Entertainment and Sports Programming Network until 1985) is an American basic cable sports broadcasting network and the flagship property of ESPN, LLC, a joint venture of the Walt Disney Company (72% and operational control via indirect subsidiary ABC Inc.), Hearst Communications (18%) and the National Football League (10%).",
-   "link": "https://en.wikipedia.org/wiki/ESPN"
+   "link": "https://en.wikipedia.org/wiki/ESPN",
+   "item": "Q217776",
+   "also": {
+    "facebook": [
+     "ESPN"
+    ],
+    "instagram": [
+     "espnmx"
+    ],
+    "tiktok": [
+     "espn"
+    ],
+    "youtube": [
+     "UCiWLfSweyRNmLpgEHekhoAg"
+    ]
+   }
   },
   "Eagles (band)": {
    "title": "Eagles (band)",
@@ -1744,7 +3614,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:The_Eagles_in_performance,_2008.jpg",
    "by": "Steve Alexander",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q189635",
+   "also": {
+    "facebook": [
+     "EaglesBand"
+    ],
+    "instagram": [
+     "eagles"
+    ],
+    "spotify": [
+     "0ECwFtbIWEVNwjlrfc6xoL"
+    ],
+    "x": [
+     "TheEaglesBand"
+    ],
+    "youtube": [
+     "UC49r4GNHHpc-eQ9hmD2Rg6A",
+     "UCPTypnDNlOZVnD7MY30_YBw"
+    ]
+   }
   },
   "Ed Sheeran": {
    "title": "Ed Sheeran",
@@ -1754,12 +3643,42 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_(3x4_crop).jpg",
    "by": "Number 10",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q47447",
+   "also": {
+    "facebook": [
+     "EdSheeranMusic"
+    ],
+    "instagram": [
+     "teddysphotos"
+    ],
+    "spotify": [
+     "6eUKZXaKkcviH0Ku9w2n3V"
+    ],
+    "tiktok": [
+     "edsheeran"
+    ],
+    "x": [
+     "edsheeran"
+    ],
+    "youtube": [
+     "UC0C-w0YjGpqDXGB8IHb662A"
+    ]
+   }
   },
   "El Reino Infantil": {
    "title": "El Reino Infantil",
    "text": "El Reino Infantil (The Children's Kingdom), is a Spanish language Argentine channel featuring music for children owned by Leader Music. It was founded by Roberto Pumar in 2011.",
-   "link": "https://en.wikipedia.org/wiki/El_Reino_Infantil"
+   "link": "https://en.wikipedia.org/wiki/El_Reino_Infantil",
+   "item": "Q104589984",
+   "also": {
+    "facebook": [
+     "elreinoinfantil"
+    ],
+    "x": [
+     "Reino_Infantil"
+    ]
+   }
   },
   "El Rubius": {
    "title": "El Rubius",
@@ -1769,7 +3688,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:El_Rubius_en_el_Festival_de_cinema_de_Sitges_2018_(recorte).jpg",
    "by": "Moritz Barcelona from Barcelona, Catalunya",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q20746902",
+   "also": {
+    "facebook": [
+     "ElrubiusOMG-337992166223323"
+    ],
+    "instagram": [
+     "elrubiuswtf"
+    ],
+    "tiktok": [
+     "rubius"
+    ],
+    "twitch": [
+     "Rubius"
+    ],
+    "x": [
+     "Rubiu5"
+    ],
+    "youtube": [
+     "UCXazgXDIYyWH-yXLAkcrFxw",
+     "UCcjIvuxmWlS5IEQ0JdPV4Ng"
+    ]
+   }
   },
   "Ellen DeGeneres": {
    "title": "Ellen DeGeneres",
@@ -1779,7 +3720,20 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Ellen_DeGeneres_2011.jpg",
    "by": "Toglenn",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q483325",
+   "also": {
+    "instagram": [
+     "ellendegeneres"
+    ],
+    "tiktok": [
+     "ellendegeneres"
+    ],
+    "x": [
+     "TheEllenShow",
+     "ellendegeneres"
+    ]
+   }
   },
   "Ellie Goulding": {
    "title": "Ellie Goulding",
@@ -1789,7 +3743,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_%D1%83_%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%BC%D1%83_%D0%A1%D0%B0%D0%BC%D1%96%D1%82%D1%96_%D0%BF%D0%B5%D1%80%D1%88%D0%B8%D1%85_%D0%BB%D0%B5%D0%B4%D1%96_%D1%82%D0%B0_%D0%B4%D0%B6%D0%B5%D0%BD%D1%82%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%96%D0%B2_95_(cropped)_(cropped).jpg",
    "by": "PRESIDENT OF UKRAINE VOLODYMYR ZELENSKYY Official website",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q31164",
+   "also": {
+    "facebook": [
+     "elliegoulding"
+    ],
+    "instagram": [
+     "elliegoulding"
+    ],
+    "spotify": [
+     "0X2BH1fck6amBIoJhDVmmJ"
+    ],
+    "tiktok": [
+     "elliegoulding"
+    ],
+    "x": [
+     "elliegoulding"
+    ]
+   }
   },
   "Elon Musk": {
    "title": "Elon Musk",
@@ -1799,7 +3771,18 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
    "by": "Gage Skidmore",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q317521",
+   "also": {
+    "spotify": [
+     "2WUTOhBxG2HjyKYFJrcSPB",
+     "4aO8LByZvivXp37FC3LBSP"
+    ],
+    "x": [
+     "cyb3rgam3r420",
+     "elonmusk"
+    ]
+   }
   },
   "Elton John": {
    "title": "Elton John",
@@ -1809,7 +3792,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q2808",
+   "also": {
+    "facebook": [
+     "EltonJohn"
+    ],
+    "instagram": [
+     "eltonjohn"
+    ],
+    "spotify": [
+     "3PhoLpVuITZKcymswpck5b"
+    ],
+    "tiktok": [
+     "eltonjohn"
+    ],
+    "x": [
+     "eltonofficial"
+    ],
+    "youtube": [
+     "UCcd0tBtip8YzdTCUw3OVv_Q",
+     "UCn9i4cdLe14CbsOycTbKMoA"
+    ]
+   }
   },
   "Elvis Presley": {
    "title": "Elvis Presley",
@@ -1818,12 +3823,42 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/500px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
    "by": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- B",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q303",
+   "also": {
+    "facebook": [
+     "elvis"
+    ],
+    "instagram": [
+     "elvis"
+    ],
+    "spotify": [
+     "43ZHCT0cAZBISjO8DG9PnE"
+    ],
+    "x": [
+     "ElvisPresley"
+    ]
+   }
   },
   "Elxokas": {
    "title": "Elxokas",
    "text": "Joaquín Domínguez Portela (born 13 April 1991), known as El Xokas, is a Spanish influencer, content creator, and Twitch streamer. He gained popularity on Twitch and YouTube. In 2022 he was the most subscribed channel on Twitch in Spain.",
-   "link": "https://en.wikipedia.org/wiki/Elxokas"
+   "link": "https://en.wikipedia.org/wiki/Elxokas",
+   "item": "Q105702868",
+   "also": {
+    "instagram": [
+     "elxokas"
+    ],
+    "twitch": [
+     "elxokas"
+    ],
+    "x": [
+     "elxokas"
+    ],
+    "youtube": [
+     "UC9c4rND1mNP-XrWQjbFxp8g"
+    ]
+   }
   },
   "Eminem": {
    "title": "Eminem",
@@ -1833,7 +3868,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg",
    "by": "Brendan_linden",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q5608",
+   "also": {
+    "facebook": [
+     "eminem"
+    ],
+    "instagram": [
+     "eminem"
+    ],
+    "spotify": [
+     "7dGJo4pcD2V6oG8kP0tJRR"
+    ],
+    "tiktok": [
+     "eminem"
+    ],
+    "x": [
+     "Eminem"
+    ],
+    "youtube": [
+     "UC20vb-R_px4CguHzzBPhoyQ",
+     "UCfM3zsQsOnfWNUppiycmBuw"
+    ]
+   }
   },
   "Emma Watson": {
    "title": "Emma Watson",
@@ -1843,7 +3900,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg",
    "by": "Georges Biard",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q39476",
+   "also": {
+    "facebook": [
+     "EmmaWatson"
+    ],
+    "instagram": [
+     "emmawatson"
+    ],
+    "spotify": [
+     "4N3cNXg5phUzRzuJYYxQlV"
+    ],
+    "x": [
+     "EmmaWatson"
+    ]
+   }
   },
   "Enhypen": {
    "title": "Enhypen",
@@ -1853,7 +3925,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Enhypen,_June_2026.jpg",
    "by": "K-POPIT",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q99479445",
+   "also": {
+    "facebook": [
+     "officialENHYPEN"
+    ],
+    "instagram": [
+     "enhypen"
+    ],
+    "spotify": [
+     "5t5FqBwTcgKTaWmfEbwQY9"
+    ],
+    "tiktok": [
+     "enhypen"
+    ],
+    "youtube": [
+     "UCArLZtok93cO5R9RI4_Y5Jw"
+    ]
+   }
   },
   "Erling Haaland": {
    "title": "Erling Haaland",
@@ -1863,7 +3953,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg",
    "by": "Jahrenvisuals",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q28967995",
+   "also": {
+    "facebook": [
+     "erlinghaaland"
+    ],
+    "instagram": [
+     "erling",
+     "erling.haaland"
+    ],
+    "spotify": [
+     "3vld3cccnTHpUyoYiLSoov",
+     "5ducg8qTQPfJJSSsO3D8hB"
+    ],
+    "x": [
+     "ErlingHaaland"
+    ],
+    "youtube": [
+     "UCOlyWftmF4SxONwrS1KUsxA"
+    ]
+   }
   },
   "FC Barcelona": {
    "title": "FC Barcelona",
@@ -1872,7 +3982,34 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/500px-FC_Barcelona_%28crest%29.svg.png",
    "file": "https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg",
    "by": "FC Barcelona",
-   "license": "PD"
+   "license": "PD",
+   "item": "Q7156",
+   "also": {
+    "facebook": [
+     "fcbarcelona"
+    ],
+    "instagram": [
+     "fcbarcelona"
+    ],
+    "spotify": [
+     "2zfI0nMFZdaQrFDx9l5OSR"
+    ],
+    "tiktok": [
+     "fcbarcelona"
+    ],
+    "twitch": [
+     "fcbarcelona"
+    ],
+    "youtube": [
+     "UC14UlmYlSNiQCBe9Eookf_A"
+    ]
+   },
+   "shows": [
+    {
+     "title": "FC Barcelona, A New Era",
+     "on": "Prime Video"
+    }
+   ]
   },
   "FC Bayern Munich": {
    "title": "FC Bayern Munich",
@@ -1881,12 +4018,42 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg/500px-FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2024).svg",
    "by": "FC Bayern Munich",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q15789",
+   "also": {
+    "facebook": [
+     "FCBayern"
+    ],
+    "instagram": [
+     "fcbayern"
+    ],
+    "tiktok": [
+     "fcbayern"
+    ],
+    "youtube": [
+     "UCZkcxFIsqW5htimoUQKA0iA"
+    ]
+   }
   },
   "FIFA World Cup": {
    "title": "FIFA World Cup",
    "text": "The FIFA World Cup is an international association football competition among the senior men's national teams of the members of the Fédération Internationale de Football Association (FIFA), the sport's global governing body. The tournament was founded by Jules Rimet and has been held every four years since the inaugural tournament in 1930, with the exception of 1942 and 1946 during and shortly after World War II.",
-   "link": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+   "link": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+   "item": "Q19317",
+   "also": {
+    "facebook": [
+     "fifaworldcup"
+    ],
+    "instagram": [
+     "fifaworldcup"
+    ],
+    "tiktok": [
+     "fifaworldcup"
+    ],
+    "youtube": [
+     "UCpcTrCXblq78GZrTUTLWeBw"
+    ]
+   }
   },
   "Fabrizio Romano": {
    "title": "Fabrizio Romano",
@@ -1896,12 +4063,42 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2021_-_SportsTrade_DG4_2088_(51649003892)_(cropped).jpg",
    "by": "Web Summit",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q105064384",
+   "also": {
+    "instagram": [
+     "fabriziorom"
+    ],
+    "twitch": [
+     "fabrizioromano"
+    ],
+    "x": [
+     "FabrizioRomano"
+    ],
+    "youtube": [
+     "UCX1em-uaFMS02Rrk_Bowyng"
+    ]
+   }
   },
   "Facebook": {
    "title": "Facebook",
    "text": "Facebook is a social networking service owned by the American technology conglomerate Meta Platforms. It was founded in 2004 by Mark Zuckerberg, along with his Harvard College roommates and fellow students Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes. The name Facebook derives from the face book directories often given to American university students.",
-   "link": "https://en.wikipedia.org/wiki/Facebook"
+   "link": "https://en.wikipedia.org/wiki/Facebook",
+   "item": "Q355",
+   "also": {
+    "facebook": [
+     "facebook"
+    ],
+    "instagram": [
+     "facebook"
+    ],
+    "x": [
+     "FacebookApp"
+    ],
+    "youtube": [
+     "UCcr9tciZbuvJrEVAgIXCp8Q"
+    ]
+   }
   },
   "Faker (gamer)": {
    "title": "Faker (gamer)",
@@ -1911,12 +4108,45 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:T1_Faker_Lee_Sang-Hyeok_in_a_2026_Interview.png",
    "by": "Marie Claire",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q15618298",
+   "also": {
+    "facebook": [
+     "fakerkorea"
+    ],
+    "instagram": [
+     "faker"
+    ],
+    "twitch": [
+     "faker"
+    ],
+    "x": [
+     "faker"
+    ],
+    "youtube": [
+     "UCpJw2H9KKqwCCGQKRh1Bf2w"
+    ]
+   }
   },
   "Fast & Furious": {
    "title": "Fast & Furious",
    "text": "Fast & Furious (formerly known as The Fast and the Furious) is an American action media franchise centered on a series of films revolving around street racing, heists, and spies. The franchise also includes short films, a television series, toys, video games, live shows, theme park and museum attractions. The films are distributed by Universal Pictures.",
-   "link": "https://en.wikipedia.org/wiki/Fast_%26_Furious"
+   "link": "https://en.wikipedia.org/wiki/Fast_%26_Furious",
+   "item": "Q1576873",
+   "also": {
+    "facebook": [
+     "TheFastSaga"
+    ],
+    "instagram": [
+     "fastandfuriouslive"
+    ],
+    "x": [
+     "TheFastSaga"
+    ],
+    "youtube": [
+     "UCJCx8aQrdx_ueXPmxTD2odQ"
+    ]
+   }
   },
   "Fede Vigevani": {
    "title": "Fede Vigevani",
@@ -1926,7 +4156,13 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Fede_Vigevani.jpg",
    "by": "Carlos Lang",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q108931836",
+   "also": {
+    "instagram": [
+     "fedevigevani"
+    ]
+   }
   },
   "Fernanfloo": {
    "title": "Fernanfloo",
@@ -1936,7 +4172,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Fernanfloo_Creatour_Social_Media_Day.jpg",
    "by": "La Prensa Gráfica Noticias de El Salvador (Remixed by Sebaspikyaq)",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q38202210",
+   "also": {
+    "facebook": [
+     "FERNANFL00"
+    ],
+    "instagram": [
+     "fernanfloo"
+    ],
+    "x": [
+     "Fernanfloo"
+    ],
+    "youtube": [
+     "UCV4xOVpbcV8SdueDCOxLXtQ"
+    ]
+   }
   },
   "Fiersa Besari": {
    "title": "Fiersa Besari",
@@ -1946,7 +4197,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Fiersa_Besari_at_the_Mata_Najwa_eps._Kita_Bisa_Apa.png",
    "by": "Najwa Shihab",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q65208181",
+   "also": {
+    "instagram": [
+     "fiersabesari"
+    ],
+    "x": [
+     "fiersabesari"
+    ],
+    "youtube": [
+     "UCw9dUbhQi971MzsLAL8Cwlw"
+    ]
+   }
   },
   "Fleetwood Mac": {
    "title": "Fleetwood Mac",
@@ -1955,12 +4218,46 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Fleetwood_Mac_Billboard_1977.jpg/500px-Fleetwood_Mac_Billboard_1977.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Fleetwood_Mac_Billboard_1977.jpg",
    "by": "Warner Bros. Records",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q106648",
+   "also": {
+    "facebook": [
+     "FleetwoodMac"
+    ],
+    "spotify": [
+     "08GQAI4eElDnROBrJRGE0X"
+    ],
+    "x": [
+     "fleetwoodmac"
+    ],
+    "youtube": [
+     "UCAb60rVrvVQVfSgrX1UWb0g",
+     "UCCzULu3prrEaPvM2ZtkJlYQ"
+    ]
+   }
   },
   "Fortnite Battle Royale": {
    "title": "Fortnite Battle Royale",
    "text": "Fortnite Battle Royale is a 2017 battle royale video game produced by Epic Games. Part of the overall Fortnite platform, the game follows up to 100 players competing to be the last player or team remaining. Matches begin with players descending onto a large island, where they gather weapons, items, and resources from scattered locations while attempting to avoid damage from other players and a continuously shrinking safe zone.",
-   "link": "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale"
+   "link": "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale",
+   "item": "Q50822580",
+   "also": {
+    "facebook": [
+     "Fortnite"
+    ],
+    "instagram": [
+     "fortnite"
+    ],
+    "twitch": [
+     "fortnite"
+    ],
+    "x": [
+     "FortniteGame"
+    ],
+    "youtube": [
+     "UClG8odDC8TS6Zpqk9CGVQiQ"
+    ]
+   }
   },
   "Fox News": {
    "title": "Fox News",
@@ -1969,16 +4266,52 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/500px-Fox_News_Channel_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Fox_News_Channel_logo.svg",
    "by": "Fox Corporation",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q186068",
+   "also": {
+    "facebook": [
+     "FoxNews"
+    ],
+    "instagram": [
+     "foxnews"
+    ],
+    "youtube": [
+     "UCXIJgqnII2ZOINSWNOGFThA"
+    ]
+   }
   },
   "Frank Sinatra": {
    "title": "Frank Sinatra",
-   "text": "Francis Albert Sinatra (December 12, 1915 – May 14, 1998) was an American singer, conductor, and actor. Nicknamed \"Ol' Blue Eyes\" and \"Chairman of the Board\", he is regarded as one of the most influential entertainers of the 20th century.",
+   "text": "Francis Albert Sinatra (December 12, 1915 – May 14, 1998) was an American singer, conductor, and actor. Nicknamed \"Ol' Blue Eyes,\" \"The Voice\" and \"Chairman of the Board\", he is regarded as one of the most influential entertainers of the 20th century.",
    "link": "https://en.wikipedia.org/wiki/Frank_Sinatra",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg/500px-Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Frank_Sinatra_(1957_studio_portrait_close-up).jpg",
    "by": "Photograph by Capitol Records , per a credit found in the 1959 edition of the In",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q40912",
+   "also": {
+    "facebook": [
+     "sinatra"
+    ],
+    "spotify": [
+     "1Mxqyy3pSjf8kZZL4QVxS0"
+    ],
+    "x": [
+     "FrankSinatra",
+     "franksinatra"
+    ],
+    "youtube": [
+     "UC1zsfp3OD8qWQ0HfLbz2TXg",
+     "UCJtvg6ZFwzdFdtcHBqetvwg"
+    ]
+   },
+   "shows": [
+    {
+     "title": "To Be Frank, Sinatra at 100",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80176323"
+    }
+   ]
   },
   "Fuerza Regida": {
    "title": "Fuerza Regida",
@@ -1988,7 +4321,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._(cropped).jpeg",
    "by": "Floppykart",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q118466501",
+   "also": {
+    "facebook": [
+     "fuerzaregida"
+    ],
+    "instagram": [
+     "fuerzaregida"
+    ],
+    "spotify": [
+     "0ys2OFYzWYB5hRDLCsBqxt"
+    ],
+    "tiktok": [
+     "fuerzaregida"
+    ],
+    "x": [
+     "FuerzaRegidafr"
+    ],
+    "youtube": [
+     "UCFLI6KAjrKRtydD7KqiYvAw"
+    ]
+   }
   },
   "Future (rapper)": {
    "title": "Future (rapper)",
@@ -1998,7 +4352,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Future_in_2026.jpg",
    "by": "FreeTrash",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q3445057",
+   "also": {
+    "facebook": [
+     "FutureOfficial"
+    ],
+    "instagram": [
+     "future"
+    ],
+    "spotify": [
+     "1RyvyyTE3xzB2ZywiAwp0i",
+     "7FAnawAJI7lHt4s1Ohde8w"
+    ],
+    "youtube": [
+     "UCSDvKdIQOwTfcyOimSi9oYA"
+    ]
+   }
   },
   "Gal Gadot": {
    "title": "Gal Gadot",
@@ -2008,17 +4378,59 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg",
    "by": "Gage Skidmore",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q185654",
+   "also": {
+    "facebook": [
+     "GalGadot"
+    ],
+    "instagram": [
+     "gal_gadot"
+    ],
+    "tiktok": [
+     "galgadot"
+    ],
+    "x": [
+     "GalGadot"
+    ],
+    "youtube": [
+     "UCL8oxjGMFo6UvTSjGe2sNOA"
+    ]
+   }
   },
   "Gaules": {
    "title": "Gaules",
    "text": "Alexandre Borba Chiqueta (São Paulo, December 2, 1983), known as Gaules, is a Brazilian Counter-Strike streamer, YouTuber, philanthropist, and former professional player.",
-   "link": "https://en.wikipedia.org/wiki/Gaules"
+   "link": "https://en.wikipedia.org/wiki/Gaules",
+   "item": "Q106545515",
+   "also": {
+    "instagram": [
+     "gaules"
+    ],
+    "twitch": [
+     "Gaules"
+    ]
+   }
   },
   "Geo Entertainment": {
    "title": "Geo Entertainment",
    "text": "Geo Entertainment or Har Pal Geo is a Pakistani entertainment television channel established by Geo Television Network in May 2002. Its test transmission started on 14 August 2002 on the PAS 10 digital satellite whereas on 1 October 2002 the regular transmission of Geo Entertainment was started.",
-   "link": "https://en.wikipedia.org/wiki/Geo_Entertainment"
+   "link": "https://en.wikipedia.org/wiki/Geo_Entertainment",
+   "item": "Q18125070",
+   "also": {
+    "facebook": [
+     "harpalgeotv"
+    ],
+    "instagram": [
+     "harpalgeotv"
+    ],
+    "x": [
+     "harpalgeotv"
+    ],
+    "youtube": [
+     "UCe9JSDmyqNgA_l2BzGHq1Ug"
+    ]
+   }
   },
   "GeorgeNotFound": {
    "title": "GeorgeNotFound",
@@ -2027,7 +4439,22 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/GeorgeNotFound.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:GeorgeNotFound.jpg",
    "by": "George Henry Davidson",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q106650126",
+   "also": {
+    "facebook": [
+     "Georgenotfound-108924740954340"
+    ],
+    "instagram": [
+     "georgenotfound"
+    ],
+    "tiktok": [
+     "stickyboy69"
+    ],
+    "twitch": [
+     "georgenotfound"
+    ]
+   }
   },
   "Georgina Rodríguez": {
    "title": "Georgina Rodríguez",
@@ -2037,7 +4464,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Georgina_Rodriguez-1234.jpg",
    "by": "Harald Krichel",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q33729164",
+   "also": {
+    "facebook": [
+     "GeorginaRodriguezofficiial"
+    ],
+    "instagram": [
+     "georginagio"
+    ]
+   },
+   "shows": [
+    {
+     "title": "I Am Georgina",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81423622"
+    }
+   ]
   },
   "Germán Garmendia": {
    "title": "Germán Garmendia",
@@ -2047,7 +4490,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:German_Garmendia_2023.png",
    "by": "Escorpion Dorado (PelucheEnElEstuche)",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q16890578",
+   "also": {
+    "facebook": [
+     "germangarmendia"
+    ],
+    "instagram": [
+     "germangarmendia"
+    ],
+    "tiktok": [
+     "germangarmendia"
+    ],
+    "twitch": [
+     "GermanGarmendia"
+    ],
+    "x": [
+     "GermanGarmendia"
+    ],
+    "youtube": [
+     "UCYiGq8XF7YQD00x7wAd62Zg",
+     "UCZJ7m7EnCNodqnu5SAtg8eQ"
+    ]
+   }
   },
   "Gigi Hadid": {
    "title": "Gigi Hadid",
@@ -2057,17 +4522,56 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Marina_Ruy_Barbosa_com_Gigi_Hadid_em_Paris_(Gigi_Hadid).jpg",
    "by": "Manuela Muniz Feijó Scarpa",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q16843706",
+   "also": {
+    "facebook": [
+     "officialgigihadid"
+    ],
+    "instagram": [
+     "gigihadid"
+    ],
+    "tiktok": [
+     "gigihadid"
+    ]
+   }
   },
   "Global Times": {
    "title": "Global Times",
    "text": "The Global Times is a state-owned media outlet under the auspices of the Chinese Communist Party's flagship newspaper, the People's Daily, commenting on international issues from a nationalistic perspective.",
-   "link": "https://en.wikipedia.org/wiki/Global_Times"
+   "link": "https://en.wikipedia.org/wiki/Global_Times",
+   "item": "Q970443",
+   "also": {
+    "facebook": [
+     "globaltimesnews"
+    ],
+    "x": [
+     "globaltimesnews"
+    ],
+    "youtube": [
+     "UCO9SfFMUHEeMXt1EKIcN1oA"
+    ]
+   }
   },
   "Goldmines Telefilms": {
    "title": "Goldmines Telefilms",
    "text": "Goldmines Telefilms Pvt. Ltd. is an Indian film distribution and production company based in Mumbai, Maharashtra. Founded in 2000 by producer Manish Shah, the company is best known for acquiring and dubbing South Indian films—primarily in Tamil and Telugu—into Hindi, Bhojpuri and Bengali for distribution across television, satellite channels, and digital platforms such as Youtube.",
-   "link": "https://en.wikipedia.org/wiki/Goldmines_Telefilms"
+   "link": "https://en.wikipedia.org/wiki/Goldmines_Telefilms",
+   "item": "Q109252817",
+   "also": {
+    "facebook": [
+     "OfficialGoldminesTelefilms"
+    ],
+    "instagram": [
+     "officialgoldminestelefilms"
+    ],
+    "x": [
+     "GTelefilms"
+    ],
+    "youtube": [
+     "UCyoXW-Dse7fURq30EWl_CUA"
+    ]
+   }
   },
   "Google": {
    "title": "Google",
@@ -2077,7 +4581,20 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
    "by": "Asoundd",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q95",
+   "also": {
+    "facebook": [
+     "GoogleArabia",
+     "google"
+    ],
+    "instagram": [
+     "google"
+    ],
+    "tiktok": [
+     "google"
+    ]
+   }
   },
   "Gordon Ramsay": {
    "title": "Gordon Ramsay",
@@ -2087,7 +4604,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_(3x4_cropped).jpg",
    "by": "Dave Pullig",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q15280",
+   "also": {
+    "facebook": [
+     "gordonramsay"
+    ],
+    "instagram": [
+     "gordongram"
+    ],
+    "tiktok": [
+     "gordonramsayofficial"
+    ],
+    "x": [
+     "GordonRamsay"
+    ],
+    "youtube": [
+     "UCIEv3lZ_tNXHzL3ox-_uUGQ"
+    ]
+   }
   },
   "Got Talent": {
    "title": "Got Talent",
@@ -2096,12 +4631,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Got_Talent_logo.PNG/500px-Got_Talent_logo.PNG",
    "file": "https://commons.wikimedia.org/wiki/File:Got_Talent_logo.PNG",
    "by": "Got Talent",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q8327345"
   },
   "Grand Theft Auto VI": {
    "title": "Grand Theft Auto VI",
    "text": "Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Florida, the story follows Jason Duval (Dylan Rourke) and Lucia Caminos (Manni L. Perez) as they lead a life of crime to secure a better future for themselves and their son, Tomás.",
-   "link": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+   "link": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+   "item": "Q23648408",
+   "also": {
+    "spotify": [
+     "15o7qdDTBzs6xWRUYUtZc1"
+    ],
+    "youtube": [
+     "UCVv06WgQHmobWrtnna5nkhw"
+    ]
+   }
   },
   "Halsey (singer)": {
    "title": "Halsey (singer)",
@@ -2111,7 +4656,30 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Halsey_@_Hollywood_Forever_10_14_2025_(54925500921).jpg",
    "by": "Justin Higuchi",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q18534249",
+   "also": {
+    "facebook": [
+     "HalseyMusic"
+    ],
+    "instagram": [
+     "iamhalsey"
+    ],
+    "spotify": [
+     "26VFTg2z8YR0cCuwLzESi2"
+    ],
+    "tiktok": [
+     "halsey"
+    ],
+    "x": [
+     "halsey",
+     "halseyandone"
+    ],
+    "youtube": [
+     "UC3BBS0-pODIeS8QGX_qtrCg",
+     "UCOCgB3xd-B-1qAm-hR9OLrA"
+    ]
+   }
   },
   "Harry Potter": {
    "title": "Harry Potter",
@@ -2120,7 +4688,13 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Harry_Potter_logo.svg/500px-Harry_Potter_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Harry_Potter_logo.svg",
    "by": "Warner Bros.",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q8337",
+   "also": {
+    "instagram": [
+     "harrypotterfilm"
+    ]
+   }
   },
   "Harry Styles": {
    "title": "Harry Styles",
@@ -2130,7 +4704,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q3626966",
+   "also": {
+    "facebook": [
+     "harrystyles"
+    ],
+    "instagram": [
+     "harrystyles"
+    ],
+    "spotify": [
+     "6KImCVD70vtIoJWnq6nGn3"
+    ],
+    "x": [
+     "Harry_Styles",
+     "hshq"
+    ],
+    "youtube": [
+     "UCZFWPqqPkFlNwIxcpsLOwew",
+     "UCbOCbp5gXL8jigIBZLqMPrw"
+    ]
+   }
   },
   "Hillary Clinton": {
    "title": "Hillary Clinton",
@@ -2139,7 +4733,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Former_United_States_Secretary_of_State_Hillary_Rodham_Clinton_at_the_U.S._Department_of_State_on_September_26%2C_2023_in_Washington%2C_D.C._14_%28cropped%29.jpg/500px-Former_United_States_Secretary_of_State_Hillary_Rodham_Clinton_at_the_U.S._Department_of_State_on_September_26%2C_2023_in_Washington%2C_D.C._14_%28cropped%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Former_United_States_Secretary_of_State_Hillary_Rodham_Clinton_at_the_U.S._Department_of_State_on_September_26,_2023_in_Washington,_D.C._14_(cropped).jpg",
    "by": "U.S. Department of State",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q6294",
+   "also": {
+    "facebook": [
+     "hillaryclinton"
+    ],
+    "instagram": [
+     "hillaryclinton"
+    ],
+    "x": [
+     "HillaryClinton"
+    ],
+    "youtube": [
+     "UCLRYsOHrkk5qcIhtq033bLQ"
+    ]
+   }
   },
   "History Channel": {
    "title": "History Channel",
@@ -2148,7 +4757,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:History_(2021).svg",
    "by": "A&E Networks",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q1621107",
+   "also": {
+    "facebook": [
+     "History"
+    ],
+    "instagram": [
+     "history"
+    ],
+    "x": [
+     "HISTORY"
+    ],
+    "youtube": [
+     "UC9MAhZQQd9egwWCxrwSIsJQ"
+    ]
+   }
   },
   "Hrithik Roshan": {
    "title": "Hrithik Roshan",
@@ -2158,7 +4782,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Hrithik_Roshan_in_2024_(cropped).jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q233619",
+   "also": {
+    "facebook": [
+     "hrithikroshan"
+    ],
+    "instagram": [
+     "hrithikroshan"
+    ],
+    "x": [
+     "iHrithik"
+    ]
+   }
   },
   "Huawei": {
    "title": "Huawei",
@@ -2167,17 +4803,51 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/Huawei_Standard_logo.svg/500px-Huawei_Standard_logo.svg.png",
    "file": "https://en.wikipedia.org/wiki/File:Huawei_Standard_logo.svg",
    "by": "Huawei",
-   "license": "PD"
+   "license": "PD",
+   "item": "Q160120",
+   "also": {
+    "facebook": [
+     "huaweimobile"
+    ],
+    "instagram": [
+     "huawei"
+    ],
+    "tiktok": [
+     "huawei"
+    ],
+    "x": [
+     "Huawei"
+    ],
+    "youtube": [
+     "UCtjV1_XU6gvPYyreaFScxBQ"
+    ]
+   }
   },
   "Hum TV": {
    "title": "Hum TV",
    "text": "Hum TV HD is a 24-hour Urdu general entertainment TV channel based in Karachi, Pakistan. It was founded by Sultana Siddiqui and Duraid Qureshi in 2005.",
-   "link": "https://en.wikipedia.org/wiki/Hum_TV"
+   "link": "https://en.wikipedia.org/wiki/Hum_TV",
+   "item": "Q640903"
   },
   "Hybe": {
    "title": "Hybe",
    "text": "Hybe Co., Ltd. (Korean: 주식회사 하이브), commonly known as Hybe (Korean: 하이브; stylized in all caps), is a South Korean multinational music and entertainment conglomerate headquartered in Seoul. Founded as Big Hit Entertainment in 2005 by Bang Si-hyuk, it initially focused on music production and artist management. The company adopted the Hybe name in March 2021 as part of a corporate restructuring that broadened its business activities beyond its original record label.",
-   "link": "https://en.wikipedia.org/wiki/Hybe"
+   "link": "https://en.wikipedia.org/wiki/Hybe",
+   "item": "Q16161254",
+   "also": {
+    "instagram": [
+     "hybe.labels.audition"
+    ],
+    "tiktok": [
+     "hybelabels.audition"
+    ],
+    "x": [
+     "HYBEOFFICIALtwt"
+    ],
+    "youtube": [
+     "UC3IZKseVpdzPSBaWxBxundA"
+    ]
+   }
   },
   "IShowSpeed": {
    "title": "IShowSpeed",
@@ -2187,7 +4857,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:IShowSpeed_at_Chinatown_(Portrait)_04.jpg",
    "by": "Chin Yu Chu",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q114834007",
+   "also": {
+    "facebook": [
+     "Ishowspeed"
+    ],
+    "instagram": [
+     "ishowspeed"
+    ],
+    "spotify": [
+     "0V5bkwV2Bd90bMLMc8JFeS"
+    ],
+    "tiktok": [
+     "ishowspeed"
+    ],
+    "twitch": [
+     "IShowSpeed"
+    ],
+    "x": [
+     "ishowspeedsui"
+    ]
+   }
   },
   "Ibai Llanos": {
    "title": "Ibai Llanos",
@@ -2197,7 +4888,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:As%C3%AD_fue_la_Presentaci%C3%B3n_de_la_Velada_del_A%C3%B1o_5_24.jpg",
    "by": "Suzyroxx",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q83566876",
+   "also": {
+    "instagram": [
+     "ibaillanos"
+    ],
+    "spotify": [
+     "7FqD7vZX9rr9O2PZS0XXo5"
+    ],
+    "tiktok": [
+     "ibaillanos"
+    ],
+    "twitch": [
+     "ibai"
+    ],
+    "x": [
+     "IbaiLlanos"
+    ],
+    "youtube": [
+     "UCaY_-ksFSQtTGk0y1HA_3YQ"
+    ]
+   }
   },
   "IlloJuan": {
    "title": "IlloJuan",
@@ -2207,7 +4919,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Illojuan.png",
    "by": "Santos Peralta, aka Dumas",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q109388431",
+   "also": {
+    "instagram": [
+     "illojuan"
+    ],
+    "twitch": [
+     "IlloJuan"
+    ],
+    "x": [
+     "illojuan"
+    ],
+    "youtube": [
+     "UCKvoBRFqMNqvuSvFBiNadgw",
+     "UCYLtdpKKvlzXe4ifcBU3cjw"
+    ]
+   }
   },
   "Imagine Dragons": {
    "title": "Imagine Dragons",
@@ -2217,7 +4945,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg",
    "by": "Danazar",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q391348",
+   "also": {
+    "facebook": [
+     "imaginedragons"
+    ],
+    "instagram": [
+     "imaginedragons"
+    ],
+    "spotify": [
+     "53XhwfbYqKCa1cC15pYq2q"
+    ],
+    "tiktok": [
+     "imaginedragons"
+    ],
+    "x": [
+     "Imaginedragons"
+    ]
+   }
   },
   "Instagram": {
    "title": "Instagram",
@@ -2226,7 +4972,20 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png/500px-Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png",
    "file": "https://commons.wikimedia.org/wiki/File:Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png",
    "by": "Instagram / Wikimedia Foundation",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q209330",
+   "also": {
+    "facebook": [
+     "instagram"
+    ],
+    "x": [
+     "InstagramES",
+     "instagram"
+    ],
+    "youtube": [
+     "UCHQU99yKRd_BQVSci2MZ08w"
+    ]
+   }
   },
   "International Cricket Council": {
    "title": "International Cricket Council",
@@ -2235,12 +4994,40 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/ICC_logo_%282026%29.svg/500px-ICC_logo_%282026%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:ICC_logo_(2026).svg",
    "by": "International Cricket Council",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q722694",
+   "also": {
+    "facebook": [
+     "icc"
+    ],
+    "instagram": [
+     "icc"
+    ],
+    "tiktok": [
+     "icc"
+    ],
+    "x": [
+     "ICC",
+     "ICCLive"
+    ],
+    "youtube": [
+     "UCt2JXOLNxqry7B_4rRZME3Q"
+    ]
+   }
   },
   "Issei (internet personality)": {
    "title": "Issei (internet personality)",
    "text": "Issei Toita (Japanese: 問田一誠, Hepburn: Toita Issei; born August 6, 1999), professionally known as Issei (Japanese: いっせい; stylized in all caps), is a Japanese YouTuber and TikToker. As of August 2026, he had amassed over 12.5 million followers on TikTok and 76 million subscribers on YouTube, making him the most subscribed Japanese YouTube channel. He was listed in Forbes Japan's 30 Under 30 in 2025.",
-   "link": "https://en.wikipedia.org/wiki/Issei_(internet_personality)"
+   "link": "https://en.wikipedia.org/wiki/Issei_(internet_personality)",
+   "item": "Q135689324",
+   "also": {
+    "instagram": [
+     "issei_0806"
+    ],
+    "youtube": [
+     "UC6QZ_ss3i_8qLV_RczPZBkw"
+    ]
+   }
   },
   "Ivana Alawi": {
    "title": "Ivana Alawi",
@@ -2250,7 +5037,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Ivana_Alawi.jpg",
    "by": "Patrick Cristiano",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q87876939",
+   "also": {
+    "facebook": [
+     "IvanaAlawi"
+    ],
+    "instagram": [
+     "ivanaalawi"
+    ],
+    "tiktok": [
+     "ivanaalawi"
+    ],
+    "youtube": [
+     "UCypeLkg3Ne5-LIyiB41b1GQ"
+    ]
+   }
   },
   "J Balvin": {
    "title": "J Balvin",
@@ -2260,7 +5062,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:J_Balvin,_Noisey_Meets;_Oct_2018.jpg",
    "by": "Jeff Pinilla",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q966845",
+   "also": {
+    "facebook": [
+     "JBalvinOficial"
+    ],
+    "instagram": [
+     "jbalvin"
+    ],
+    "spotify": [
+     "1vyhD5VmyZ7KMfW5gqLgo5"
+    ],
+    "tiktok": [
+     "jbalvin"
+    ],
+    "x": [
+     "JBALVIN"
+    ],
+    "youtube": [
+     "UCt-k6JwNWHMXDBGm9IYHdsg"
+    ]
+   }
   },
   "Jackie Chan": {
    "title": "Jackie Chan",
@@ -2270,7 +5093,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg",
    "by": "Segolene Liger",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q36970",
+   "also": {
+    "facebook": [
+     "jackie"
+    ],
+    "instagram": [
+     "actuallyjackiechan",
+     "jackiechan"
+    ],
+    "spotify": [
+     "0wVKXWiOMLfqmFCdCPR7Ar"
+    ],
+    "x": [
+     "EyeOfJackieChan"
+    ]
+   }
   },
   "Jacqueline Fernandez": {
    "title": "Jacqueline Fernandez",
@@ -2280,7 +5119,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jacqueline_Fernandez_in_2025.jpg",
    "by": "Ranjeet7556",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q2312801",
+   "also": {
+    "facebook": [
+     "AsliJacquelineFernandez"
+    ],
+    "instagram": [
+     "jacquelienefernandez",
+     "jacquelinef143"
+    ],
+    "spotify": [
+     "3HrBxG64scPxP1mrTmZxM6"
+    ],
+    "x": [
+     "Asli_Jacqueline"
+    ],
+    "youtube": [
+     "UCB2IrnvMrqlz0ngNtmtBfKg"
+    ]
+   }
   },
   "James Charles": {
    "title": "James Charles",
@@ -2290,7 +5148,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:James_Charles_-_GLAAD_Media_Awards_2024_(cropped).png",
    "by": "Stay Tuned",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q58816418",
+   "also": {
+    "facebook": [
+     "JamesCharles"
+    ],
+    "instagram": [
+     "jamescharles"
+    ],
+    "spotify": [
+     "6vVKDOi4hznfqrgep9avDW"
+    ],
+    "tiktok": [
+     "jamescharles"
+    ],
+    "x": [
+     "jamescharles"
+    ],
+    "youtube": [
+     "UCucot-Zp428OwkyRm2I7v2Q"
+    ]
+   }
   },
   "Jason Derulo": {
    "title": "Jason Derulo",
@@ -2300,7 +5179,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jason_Derulo_2.0.jpg",
    "by": "Amy Martin Photography",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q243639",
+   "also": {
+    "facebook": [
+     "jasonderulo"
+    ],
+    "instagram": [
+     "jasonderulo"
+    ],
+    "spotify": [
+     "07YZf4WDAMNwqr4jfgOZ8y"
+    ],
+    "tiktok": [
+     "jasonderulo"
+    ],
+    "x": [
+     "jasonderulo"
+    ],
+    "youtube": [
+     "UCA7oqkXUZIlT8QXhxaIR4RA",
+     "UCe3yZzUwpmy2eKKmF9svX0Q"
+    ]
+   }
   },
   "Jason Statham": {
    "title": "Jason Statham",
@@ -2310,7 +5211,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jason_Statham_2018.jpg",
    "by": "MTV International",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q169963",
+   "also": {
+    "facebook": [
+     "JasonStatham"
+    ],
+    "instagram": [
+     "jasonstatham"
+    ]
+   }
   },
   "Jay-Z": {
    "title": "Jay-Z",
@@ -2320,7 +5230,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp",
    "by": "Photo Courtesy of NYS Senate Media Services",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q62766",
+   "also": {
+    "facebook": [
+     "JayZ"
+    ],
+    "instagram": [
+     "jayz"
+    ],
+    "spotify": [
+     "3nFkdlSjzX9mRTtwJOzDYB"
+    ],
+    "x": [
+     "sc"
+    ],
+    "youtube": [
+     "UCN-sc1xJr-QQNj_uNIM9wTA",
+     "UC_Bf08Y-3m6CMAvTms3EkKg"
+    ]
+   }
   },
   "Jennie (singer)": {
    "title": "Jennie (singer)",
@@ -2330,7 +5259,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:20260526_Jennie_Kim_04.jpg",
    "by": "티비텐",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q26262599",
+   "also": {
+    "instagram": [
+     "jennierubyjane",
+     "lesyeuxdenini"
+    ],
+    "spotify": [
+     "250b0Wlc5Vk0CoUsaCY84M"
+    ],
+    "tiktok": [
+     "jennierubyjane"
+    ],
+    "x": [
+     "jennierubyjane"
+    ],
+    "youtube": [
+     "UCNYi_zGmR519r5gYdOKLTjQ"
+    ]
+   }
   },
   "Jennifer Lopez": {
    "title": "Jennifer Lopez",
@@ -2340,12 +5288,53 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_(cropped_3).jpg",
    "by": "Everwest",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q40715",
+   "also": {
+    "facebook": [
+     "jenniferlopez"
+    ],
+    "instagram": [
+     "jlo"
+    ],
+    "spotify": [
+     "2DlGxzQSjYe5N6G9nkYghR"
+    ],
+    "tiktok": [
+     "jlo"
+    ],
+    "x": [
+     "JLo"
+    ],
+    "youtube": [
+     "UCr8RjWUQ_9KYcIPmWiqBroQ",
+     "UCx1f1u4XlFFr0YgqF3wB4lQ"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Como Ama una Mujer",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/70085949"
+    }
+   ]
   },
   "Jess No Limit": {
    "title": "Jess No Limit",
    "text": "Tobias Justin (born 5 February 1996), known professionally as Jess No Limit, is an Indonesian YouTuber and internet celebrity of Chinese descent. Jess No Limit is Justin's main YouTube channel with the most subscribers in Indonesia. He also runs several other YouTube channels named Grace No Limit, Jess No Limit Gaming and Jess No Limit Shorts. In 2023, Jess No Limit succeeded in surpassing Ricis Official as the YouTuber with the most subscribers in Indonesia.",
-   "link": "https://en.wikipedia.org/wiki/Jess_No_Limit"
+   "link": "https://en.wikipedia.org/wiki/Jess_No_Limit",
+   "item": "Q97194647",
+   "also": {
+    "instagram": [
+     "jessnolimit"
+    ],
+    "tiktok": [
+     "jessnolimit999"
+    ],
+    "youtube": [
+     "UCvh1at6xpV1ytYOAzxmqUsA"
+    ]
+   }
   },
   "Jimin": {
    "title": "Jimin",
@@ -2355,7 +5344,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg",
    "by": "K-POPIT 케이팝잇 TV10",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q20947093",
+   "also": {
+    "instagram": [
+     "j.m"
+    ],
+    "spotify": [
+     "1oSPZhvZMIrWW5I41kPkkY"
+    ]
+   }
   },
   "Jimmy Fallon": {
    "title": "Jimmy Fallon",
@@ -2365,7 +5363,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jimmy_Fallon-TTL_4575_(11046141004)_(5x7_cropped_and_rotated).jpg",
    "by": "Montclair Film",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q335680",
+   "also": {
+    "facebook": [
+     "JimmyFallon"
+    ],
+    "instagram": [
+     "jimmyfallon"
+    ],
+    "tiktok": [
+     "jimmyfallon"
+    ],
+    "x": [
+     "jimmyfallon"
+    ]
+   }
   },
   "Jisoo": {
    "title": "Jisoo",
@@ -2375,7 +5388,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_(12).png",
    "by": "티비텐 TV10",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q27655361",
+   "also": {
+    "instagram": [
+     "sooyaaa__"
+    ],
+    "spotify": [
+     "6UZ0ba50XreR4TM8u322gs"
+    ],
+    "tiktok": [
+     "jisoo"
+    ],
+    "youtube": [
+     "UCRE-097LGtx_Zo7LrHvkycA"
+    ]
+   }
   },
   "JoJo Siwa": {
    "title": "JoJo Siwa",
@@ -2385,7 +5413,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:JoJo_Siwa_2026_(cropped).jpg",
    "by": "KLHam01",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q24174947",
+   "also": {
+    "facebook": [
+     "itsjojosiwa"
+    ],
+    "instagram": [
+     "itsjojosiwa"
+    ],
+    "spotify": [
+     "3Iq6waFNaQnjLjEjp2l3nc"
+    ],
+    "tiktok": [
+     "itsjojosiwa"
+    ],
+    "x": [
+     "itsjojosiwa"
+    ],
+    "youtube": [
+     "UCeV2O_6QmFaaKBZHY3bJgsA"
+    ]
+   }
   },
   "Joe Biden": {
    "title": "Joe Biden",
@@ -2394,7 +5443,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/500px-Joe_Biden_presidential_portrait.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
    "by": "Adam Schultz",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q6279",
+   "also": {
+    "facebook": [
+     "joebiden"
+    ],
+    "spotify": [
+     "45XQFDcLnwZoEq5g3hRo5Q"
+    ],
+    "youtube": [
+     "UCWNpXitY8eJ-ku6M-v25MKw"
+    ]
+   }
   },
   "John Cena": {
    "title": "John Cena",
@@ -2404,7 +5465,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:John_Cena_by_Gage_Skidmore.jpg",
    "by": "Gage Skidmore",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q44437",
+   "also": {
+    "facebook": [
+     "johncena"
+    ],
+    "instagram": [
+     "johncena"
+    ],
+    "tiktok": [
+     "johncena"
+    ],
+    "x": [
+     "JohnCena"
+    ]
+   }
   },
   "John Lennon": {
    "title": "John Lennon",
@@ -2413,7 +5489,28 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg/500px-John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_(color)_(cropped).jpg",
    "by": "Bob Gruen; Distributed by Capitol Records",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q1203",
+   "also": {
+    "facebook": [
+     "johnlennon"
+    ],
+    "instagram": [
+     "johnlennonofficial"
+    ],
+    "spotify": [
+     "4x1nvY2FN8jxqAFA0DA02H"
+    ],
+    "tiktok": [
+     "johnlennon"
+    ],
+    "x": [
+     "johnlennon"
+    ],
+    "youtube": [
+     "UCYU4eunPInnHTNWfGvOgkbg"
+    ]
+   }
   },
   "José Feliciano": {
    "title": "José Feliciano",
@@ -2423,7 +5520,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jose_Feliciano_1998.jpg",
    "by": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q315784",
+   "also": {
+    "facebook": [
+     "JoseFelicianoFanArea"
+    ],
+    "spotify": [
+     "7K78lVZ8XzkjfRSI7570FF"
+    ],
+    "youtube": [
+     "UCr8cOYxkxaG_NOjQMd6D_CQ"
+    ]
+   }
   },
   "Justin Bieber": {
    "title": "Justin Bieber",
@@ -2432,7 +5541,25 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg/500px-P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg",
    "by": "Daniel Torok",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q34086",
+   "also": {
+    "facebook": [
+     "JustinBieber"
+    ],
+    "instagram": [
+     "lilbieber"
+    ],
+    "spotify": [
+     "1uNFoZAHBGtllmzznpCI3s"
+    ],
+    "tiktok": [
+     "justinbieber"
+    ],
+    "x": [
+     "justinbieber"
+    ]
+   }
   },
   "Justin Timberlake": {
    "title": "Justin Timberlake",
@@ -2442,7 +5569,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Justin_Timberlake_(27868667044)_(cropped).jpg",
    "by": "Gage Skidmore from Peoria, AZ, United States of America",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q43432",
+   "also": {
+    "facebook": [
+     "justintimberlake"
+    ],
+    "instagram": [
+     "justintimberlake"
+    ],
+    "spotify": [
+     "31TPClRtHm23RisEBtV3X7"
+    ],
+    "tiktok": [
+     "justintimberlake"
+    ],
+    "x": [
+     "jtimberlake"
+    ],
+    "youtube": [
+     "UC-y8ci7xfsu4L3zkSuHae0A",
+     "UC6VwktUsQQDCkHG1h6YftAQ"
+    ]
+   }
   },
   "Juventus FC": {
    "title": "Juventus FC",
@@ -2451,7 +5600,25 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/500px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
    "by": "Interbrand – Global Brand Consultancy / Juventus Football Club SpA",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q1422",
+   "also": {
+    "facebook": [
+     "Juventus"
+    ],
+    "instagram": [
+     "juventus"
+    ],
+    "tiktok": [
+     "juventus"
+    ],
+    "twitch": [
+     "juventus"
+    ],
+    "youtube": [
+     "UCLzKhsxrExAC6yAdtZ-BOWw"
+    ]
+   }
   },
   "Jynxzi": {
    "title": "Jynxzi",
@@ -2461,7 +5628,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Jynxzi_2026.png",
    "by": "ohnepixel",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q124515827",
+   "also": {
+    "instagram": [
+     "jynxzilive"
+    ],
+    "twitch": [
+     "Jynxzi"
+    ],
+    "x": [
+     "jynxzi"
+    ]
+   }
   },
   "KFC": {
    "title": "KFC",
@@ -2471,7 +5650,8 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kentucky_Fried_Chicken_(Tallulah,_Louisiana)_01.jpg",
    "by": "Ktkvtsh",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q524757"
   },
   "Kai Cenat": {
    "title": "Kai Cenat",
@@ -2481,7 +5661,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kai_Cenat_in_2026.jpg",
    "by": "FreeTrash",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q113818347",
+   "also": {
+    "instagram": [
+     "kaicenat"
+    ],
+    "spotify": [
+     "5pOnZ90CPqPp4FjW9AOVHU"
+    ],
+    "tiktok": [
+     "kai_cenat"
+    ],
+    "twitch": [
+     "kaicenat"
+    ],
+    "x": [
+     "KaiCenat"
+    ],
+    "youtube": [
+     "UCoEmptob-eEGKk18c2VplJg",
+     "UCvCfpQXRXdJdL07pzTIA6Cw"
+    ]
+   }
   },
   "KallMeKris": {
    "title": "KallMeKris",
@@ -2491,7 +5693,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:KallMeKris_at_VidCon_(cropped).jpg",
    "by": "Rosie Revolts",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q117912469",
+   "also": {
+    "instagram": [
+     "kriscollins"
+    ],
+    "tiktok": [
+     "kallmekris"
+    ],
+    "twitch": [
+     "kallmekris"
+    ],
+    "x": [
+     "Kristoffcollins"
+    ],
+    "youtube": [
+     "UCiciOsypkXcqSFqSPd-NRVA"
+    ]
+   }
   },
   "Kanye West": {
    "title": "Kanye West",
@@ -2500,7 +5720,35 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/500px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg",
    "by": "David Shankbone",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q15935",
+   "also": {
+    "facebook": [
+     "kanyewest"
+    ],
+    "instagram": [
+     "ye"
+    ],
+    "spotify": [
+     "5K4W6rqBFWDnAN6FQUkS6x"
+    ],
+    "tiktok": [
+     "ye"
+    ],
+    "x": [
+     "kanyewest"
+    ],
+    "youtube": [
+     "UCs6eXM7s8Vl5WcECcRHc2qQ"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Jeen-Yuhs",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81426972"
+    }
+   ]
   },
   "Karim Benzema": {
    "title": "Karim Benzema",
@@ -2510,7 +5758,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_wearing_Real_Madrid_home_kit_2021-2022.jpg",
    "by": "Real Madrid",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q1912",
+   "also": {
+    "facebook": [
+     "KarimBenzema"
+    ],
+    "instagram": [
+     "karimbenzema"
+    ],
+    "x": [
+     "Benzema"
+    ],
+    "youtube": [
+     "UCwh_gGqXKgbasRRtY9W3ofA"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Le K Benzema",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80241876"
+    }
+   ]
   },
   "Karl Jacobs": {
    "title": "Karl Jacobs",
@@ -2520,7 +5790,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Karl_Jacobs_2023.jpg",
    "by": "Fidias",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q105070859",
+   "also": {
+    "instagram": [
+     "karljacobs"
+    ],
+    "tiktok": [
+     "karlojacobs"
+    ],
+    "twitch": [
+     "karljacobs"
+    ],
+    "youtube": [
+     "UCrYrcFGGs_nke1MggS8Jvqg"
+    ]
+   }
   },
   "Karol G": {
    "title": "Karol G",
@@ -2530,7 +5815,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_15.jpg",
    "by": "Junta de Andalucía",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q22001324",
+   "also": {
+    "facebook": [
+     "KarolGOficial"
+    ],
+    "instagram": [
+     "karolg"
+    ],
+    "spotify": [
+     "790FomKkXshlbRYZFtlgla"
+    ],
+    "tiktok": [
+     "karolg"
+    ],
+    "x": [
+     "KarolGmusic",
+     "karolg"
+    ]
+   }
   },
   "Katrina Kaif": {
    "title": "Katrina Kaif",
@@ -2540,7 +5844,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Katrina_Kaif_at_the_Bharat_audio_launch.jpg",
    "by": "PR WIRE Silverscreen Media Inc. (https://silverscreen.in)",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q9550",
+   "also": {
+    "facebook": [
+     "KatrinaKaif"
+    ],
+    "instagram": [
+     "katrinakaif"
+    ],
+    "spotify": [
+     "7y7SGkCJV9VXKD6lMpaNDj"
+    ],
+    "youtube": [
+     "UCf85V7re9yyXpj4sBjDI-Vg"
+    ]
+   }
   },
   "Katy Perry": {
    "title": "Katy Perry",
@@ -2550,7 +5869,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Katy_Perry_2026_Tribeca_Film_Festival_(cropped).jpg",
    "by": "Colleen Sturtevant",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q42493",
+   "also": {
+    "facebook": [
+     "katyperry"
+    ],
+    "instagram": [
+     "katyperry"
+    ],
+    "spotify": [
+     "6jJ0s89eD6GaHleKKya26X"
+    ],
+    "tiktok": [
+     "katyperry"
+    ],
+    "x": [
+     "katyperry"
+    ]
+   }
   },
   "Kelly Clarkson": {
    "title": "Kelly Clarkson",
@@ -2559,7 +5896,28 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kelly_Clarkson_2018_DoD_Warrior_Games_Opening_Ceremony_14_-_Cropped_01.jpg/500px-Kelly_Clarkson_2018_DoD_Warrior_Games_Opening_Ceremony_14_-_Cropped_01.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Kelly_Clarkson_2018_DoD_Warrior_Games_Opening_Ceremony_14_-_Cropped_01.jpg",
    "by": "Stephen Schester/Carlin Leslie",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q483507",
+   "also": {
+    "facebook": [
+     "kellyclarkson"
+    ],
+    "instagram": [
+     "kellyclarkson"
+    ],
+    "spotify": [
+     "3BmGtnKgCSGYIUhmivXKWX"
+    ],
+    "tiktok": [
+     "kellyclarkson"
+    ],
+    "x": [
+     "kellyclarkson"
+    ],
+    "youtube": [
+     "UCoRUmyNL8KEYftmxRA2n3SQ"
+    ]
+   }
   },
   "Kendall Jenner": {
    "title": "Kendall Jenner",
@@ -2569,7 +5927,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kendall_Jenner_Venice_Film_Festival_2_(cropped).jpg",
    "by": "Colleen Sturtevant",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q1375057",
+   "also": {
+    "facebook": [
+     "KendallJenner"
+    ],
+    "instagram": [
+     "kendalljenner"
+    ],
+    "x": [
+     "KendallJenner",
+     "kendalljenner"
+    ],
+    "youtube": [
+     "UCnQnYo2NI4ozagGFCcsj9DQ"
+    ]
+   }
   },
   "Kendrick Lamar": {
    "title": "Kendrick Lamar",
@@ -2579,7 +5953,37 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q130798",
+   "also": {
+    "facebook": [
+     "kendricklamar"
+    ],
+    "instagram": [
+     "jojoruski",
+     "kendricklamar"
+    ],
+    "spotify": [
+     "2YZyLoL8N0Wb9xBt1NhZWg"
+    ],
+    "tiktok": [
+     "kendricklamar"
+    ],
+    "x": [
+     "kendricklamar"
+    ],
+    "youtube": [
+     "UC3lBXcrKFnFAFkfVk5WuKcQ",
+     "UCoYfzC2zMlc9M-Odgaf6OSg"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Kendrick Lamar Live: The Big Steppers Tour",
+     "on": "Prime Video",
+     "link": "https://en.wikipedia.org/wiki/Kendrick_Lamar_Live:_The_Big_Steppers_Tour"
+    }
+   ]
   },
   "Kevin Durant": {
    "title": "Kevin Durant",
@@ -2589,7 +5993,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg",
    "by": "Clément Bardot",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q29545",
+   "also": {
+    "facebook": [
+     "KevinDurant"
+    ],
+    "instagram": [
+     "easymoneysniper"
+    ]
+   }
   },
   "Kevin Hart": {
    "title": "Kevin Hart",
@@ -2599,7 +6012,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_2014_(cropped_2).jpg",
    "by": "Eva Rinaldi",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q618352",
+   "also": {
+    "facebook": [
+     "hartkevin"
+    ],
+    "instagram": [
+     "kevinhart4real"
+    ],
+    "tiktok": [
+     "imkevinhart"
+    ],
+    "x": [
+     "KevinHart4real"
+    ]
+   }
   },
   "Khaby Lame": {
    "title": "Khaby Lame",
@@ -2609,7 +6037,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Khaby_Lame,_Nov_2025_(cropped1).jpg",
    "by": "Web Summit",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q106839925",
+   "also": {
+    "instagram": [
+     "khaby00"
+    ],
+    "tiktok": [
+     "khaby.lame"
+    ],
+    "x": [
+     "KhabyLame"
+    ],
+    "youtube": [
+     "UC86suRFnqiw8zN6LIYxddYQ"
+    ]
+   }
   },
   "Khalid (singer)": {
    "title": "Khalid (singer)",
@@ -2619,7 +6062,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Khalid_World_Pride_DC_03_(cropped).jpg",
    "by": "Thesavagenorwegian",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q28816483",
+   "also": {
+    "facebook": [
+     "thegreatkhalid"
+    ],
+    "instagram": [
+     "thegr8khalid"
+    ],
+    "spotify": [
+     "6LuN9FCkKOj5PcnpouEgny"
+    ],
+    "tiktok": [
+     "thegr8khalid"
+    ],
+    "x": [
+     "thegreatkhalid"
+    ],
+    "youtube": [
+     "UCkntT5Je5DDopF70YUsnuEQ"
+    ]
+   }
   },
   "Khloé Kardashian": {
    "title": "Khloé Kardashian",
@@ -2629,12 +6093,42 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Khloe_Kardashian_Glamour_2.png",
    "by": "Eric Longden",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q231270",
+   "also": {
+    "facebook": [
+     "KhloeKardashian"
+    ],
+    "instagram": [
+     "khloekardashian"
+    ],
+    "x": [
+     "khloekardashian"
+    ],
+    "youtube": [
+     "UCJy0RHFC64EC-kqWOfhCb_g"
+    ]
+   }
   },
   "Kids Diana Show": {
    "title": "Kids Diana Show",
    "text": "Eva Diana Kidisyuk (born March 31, 2014), known online as Kids Diana Show (stylized as ✿ Kids Diana Show), is a YouTuber. Together with her brother Roma (born October 22, 2012) and parents Volodymyr and Olena, she hosts several YouTube channels producing roleplay-oriented content. As of March 2026, her main channel was the 5th most-viewed and 6th most-subscribed in the world.",
-   "link": "https://en.wikipedia.org/wiki/Kids_Diana_Show"
+   "link": "https://en.wikipedia.org/wiki/Kids_Diana_Show",
+   "item": "Q61722634",
+   "also": {
+    "facebook": [
+     "Kids-Diana-Show-966945990063956"
+    ],
+    "instagram": [
+     "kidsdianashow"
+    ],
+    "tiktok": [
+     "kidsdianashow"
+    ],
+    "youtube": [
+     "UCk8GzjMOrta8yxDcKfylJYw"
+    ]
+   }
   },
   "Kim Kardashian": {
    "title": "Kim Kardashian",
@@ -2644,7 +6138,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg",
    "by": "Eva Rinaldi",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q186304",
+   "also": {
+    "facebook": [
+     "kimkardashian"
+    ],
+    "instagram": [
+     "kimkardashian"
+    ],
+    "spotify": [
+     "0VyNiaUWxot9V0efpoi0qt"
+    ],
+    "tiktok": [
+     "kimkardashian"
+    ],
+    "x": [
+     "KimKardashian"
+    ],
+    "youtube": [
+     "UCeNhHgTE36tTQkJsjPaPwnA"
+    ]
+   }
   },
   "Kimberly Loaiza": {
    "title": "Kimberly Loaiza",
@@ -2654,7 +6169,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kimberly_Loaiza.jpg",
    "by": "Juan De Dios Pantoja OFICIAL",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q63565821",
+   "also": {
+    "facebook": [
+     "Kimberly Loaiza"
+    ],
+    "instagram": [
+     "kimberly.loaiza"
+    ],
+    "tiktok": [
+     "kimberly.loaiza"
+    ],
+    "x": [
+     "KimberlyLoaiza_"
+    ],
+    "youtube": [
+     "UCQZfFRohQ7UX-0CdXl-6pwQ"
+    ]
+   }
   },
   "KondZilla": {
    "title": "KondZilla",
@@ -2664,7 +6197,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:KondZilla_(52864335157)_(cropped).jpg",
    "by": "Web Summit Rio from Rio de Janeiro, Brazil",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q16940180",
+   "also": {
+    "facebook": [
+     "kondzilla"
+    ],
+    "instagram": [
+     "kond"
+    ],
+    "x": [
+     "kondzilla"
+    ]
+   }
   },
   "Kourtney Kardashian": {
    "title": "Kourtney Kardashian",
@@ -2674,7 +6219,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kourtney_Kardashian_2_2009.jpg",
    "by": "Toglenn",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q575689",
+   "also": {
+    "facebook": [
+     "KourtneyKardashian"
+    ],
+    "instagram": [
+     "kourtneykardash"
+    ],
+    "tiktok": [
+     "kourtneykardashian"
+    ],
+    "x": [
+     "kourtneykardash"
+    ]
+   }
   },
   "Kylian Mbappé": {
    "title": "Kylian Mbappé",
@@ -2684,7 +6244,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q21621995",
+   "also": {
+    "facebook": [
+     "kylianmbappeofficiel"
+    ],
+    "instagram": [
+     "k.mbappe"
+    ],
+    "x": [
+     "KMbappe"
+    ],
+    "youtube": [
+     "UCTiJGWJiDJYlMQYUchNrHkA"
+    ]
+   }
   },
   "Kylie Jenner": {
    "title": "Kylie Jenner",
@@ -2694,7 +6269,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Kylie_Jenner2_(cropped).png",
    "by": "Hayu",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q1770624",
+   "also": {
+    "facebook": [
+     "KylieJenner"
+    ],
+    "instagram": [
+     "kyliejenner"
+    ],
+    "tiktok": [
+     "kyliejenner"
+    ],
+    "x": [
+     "KylieJenner"
+    ],
+    "youtube": [
+     "UCWkYXtnAuu7VTLPwUcRSB6A"
+    ]
+   }
   },
   "La Liga": {
    "title": "La Liga",
@@ -2703,12 +6296,36 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/LaLiga_EA_Sports_2023_Vertical_Logo.svg/500px-LaLiga_EA_Sports_2023_Vertical_Logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:LaLiga_EA_Sports_2023_Vertical_Logo.svg",
    "by": "LaLiga",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q324867",
+   "also": {
+    "facebook": [
+     "LaLiga"
+    ],
+    "instagram": [
+     "laliga"
+    ],
+    "tiktok": [
+     "laliga"
+    ],
+    "youtube": [
+     "UCTv-XvfzLX3i4IGWAm4sbmA"
+    ]
+   }
   },
   "La rosa de Guadalupe": {
    "title": "La rosa de Guadalupe",
    "text": "La Rosa de Guadalupe (English title: The Rose of Guadalupe) is a long-running Mexican anthology drama television series created by Carlos Mercado Orduña and produced by Miguel Ángel Herros. The series blends moral story telling with Mexican Catholic religiosity, specifically to the Virgin of Guadalupe. Each episode presents a self-contained drama in which characters confront personal or societal dilemmas, often finding resolution through faith.",
-   "link": "https://en.wikipedia.org/wiki/La_rosa_de_Guadalupe"
+   "link": "https://en.wikipedia.org/wiki/La_rosa_de_Guadalupe",
+   "item": "Q6466395",
+   "also": {
+    "facebook": [
+     "LaRosaDeGuadalupeOf"
+    ],
+    "instagram": [
+     "larosadeguadalupeof"
+    ]
+   }
   },
   "Lady Gaga": {
    "title": "Lady Gaga",
@@ -2718,7 +6335,36 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden%27s_inauguration_(cropped_5).jpg",
    "by": "Carlos M. Vazquez II",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q19848",
+   "also": {
+    "facebook": [
+     "ladygaga"
+    ],
+    "instagram": [
+     "ladygaga"
+    ],
+    "spotify": [
+     "1HY2Jd0NmPuamShAr6KMms"
+    ],
+    "tiktok": [
+     "ladygaga"
+    ],
+    "x": [
+     "ladygaga"
+    ],
+    "youtube": [
+     "UC07Kxew-cMIaykMOkzqHtBQ",
+     "UCNL1ZadSjHpjm4q9j2sVtOA"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Gaga: Five Foot Two",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80196586"
+    }
+   ]
   },
   "Lamine Yamal": {
    "title": "Lamine Yamal",
@@ -2728,7 +6374,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-142.jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q113704154",
+   "also": {
+    "instagram": [
+     "lamineyamal"
+    ],
+    "tiktok": [
+     "lamine.yamal"
+    ]
+   }
   },
   "Lana Del Rey": {
    "title": "Lana Del Rey",
@@ -2738,7 +6393,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q37150",
+   "also": {
+    "facebook": [
+     "lanadelrey"
+    ],
+    "instagram": [
+     "honeymoon"
+    ],
+    "spotify": [
+     "00FQb4jTyendYWaN8pK0wa"
+    ],
+    "tiktok": [
+     "lanadelrey"
+    ],
+    "youtube": [
+     "UCqk3CdGN_j8IR9z4uBbVPSg"
+    ]
+   }
   },
   "LeBron James": {
    "title": "LeBron James",
@@ -2748,7 +6421,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
    "by": "Erik Drost",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q36159",
+   "also": {
+    "facebook": [
+     "LeBron"
+    ],
+    "instagram": [
+     "kingjames"
+    ],
+    "x": [
+     "KingJames"
+    ]
+   }
   },
   "Liam Payne": {
    "title": "Liam Payne",
@@ -2758,7 +6443,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:One_Direction_NRJ_2013_2.jpg",
    "by": "Georges Biard",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q2756349",
+   "also": {
+    "facebook": [
+     "LiamPayne"
+    ],
+    "instagram": [
+     "liampayne"
+    ],
+    "spotify": [
+     "5pUo3fmmHT8bhCyHE52hA6"
+    ],
+    "tiktok": [
+     "liampayne"
+    ],
+    "x": [
+     "LiamPayne"
+    ],
+    "youtube": [
+     "UCZIrDb4j3_dJf3G9jROboZQ",
+     "UCcG6pdVejvmvWSDRJfmeB8A"
+    ]
+   }
   },
   "Like Nastya": {
    "title": "Like Nastya",
@@ -2768,7 +6475,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Anastasia_Radzinskaya.png",
    "by": "Like Nastya",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q61722637",
+   "also": {
+    "instagram": [
+     "like_nastya_vlog"
+    ],
+    "tiktok": [
+     "likenastya"
+    ]
+   }
   },
   "Lil Wayne": {
    "title": "Lil Wayne",
@@ -2778,7 +6494,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Lil_Wayne_(23513397583).jpg",
    "by": "Megan Elice Meadows",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q15615",
+   "also": {
+    "facebook": [
+     "LilWayne"
+    ],
+    "instagram": [
+     "liltunechi"
+    ],
+    "spotify": [
+     "55Aa2cqylxrFIXC767Z865"
+    ],
+    "tiktok": [
+     "lilwayne"
+    ],
+    "x": [
+     "LilTunechi"
+    ]
+   }
   },
   "Linkin Park": {
    "title": "Linkin Park",
@@ -2788,7 +6522,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg",
    "by": "James Minchin III (rights holder), CeriRoberts (Warner Records representative)",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q261",
+   "also": {
+    "facebook": [
+     "linkinPark"
+    ],
+    "instagram": [
+     "linkinpark"
+    ],
+    "spotify": [
+     "6XyY86QOPPrYVGvF9ch6wz"
+    ],
+    "tiktok": [
+     "linkinpark"
+    ],
+    "x": [
+     "linkinpark"
+    ],
+    "youtube": [
+     "UCZU9T1ceaOgwfLRq7OKFU4Q",
+     "UCxgN32UVVztKAQd2HkXzBtw"
+    ]
+   }
   },
   "Lionel Messi": {
    "title": "Lionel Messi",
@@ -2798,7 +6554,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q615",
+   "also": {
+    "facebook": [
+     "LeoMessi"
+    ],
+    "instagram": [
+     "leomessi"
+    ],
+    "x": [
+     "fundacionmessi"
+    ],
+    "youtube": [
+     "UCmkNr8WQC7zAC5TnYDI0wQw"
+    ]
+   }
   },
   "Lisa (rapper)": {
    "title": "Lisa (rapper)",
@@ -2808,12 +6579,45 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:20240314_Lisa_Manoban_07.jpg",
    "by": "티비텐",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q26707663",
+   "also": {
+    "instagram": [
+     "lalalalisa_m"
+    ],
+    "spotify": [
+     "5L1lO4eRHmJ7a0Q6csE5cT"
+    ],
+    "tiktok": [
+     "lalalalisa_m"
+    ],
+    "youtube": [
+     "UC35HKvKYPkri4Grd5KXl3wQ"
+    ]
+   }
   },
   "Liverpool F.C.": {
    "title": "Liverpool F.C.",
    "text": "Liverpool Football Club is a professional football club based in Liverpool, Merseyside, England. The club competes in the Premier League, the top tier of English football. Founded in 1892, the club joined the Football League the following year and has played its home games at Anfield since its formation. Liverpool is one of the most valuable and widely supported clubs in the world.",
-   "link": "https://en.wikipedia.org/wiki/Liverpool_F.C."
+   "link": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+   "item": "Q1130849",
+   "also": {
+    "facebook": [
+     "LiverpoolFC"
+    ],
+    "instagram": [
+     "liverpoolfc"
+    ],
+    "tiktok": [
+     "liverpoolfc"
+    ],
+    "x": [
+     "LFC"
+    ],
+    "youtube": [
+     "UC9LQwHZoucFT94I2h6JOcjw"
+    ]
+   }
   },
   "Liza Anokhina": {
    "title": "Liza Anokhina",
@@ -2823,7 +6627,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B8%D0%B7%D0%B0_%D0%90%D0%BD%D0%BE%D1%85%D0%B8%D0%BD%D0%B0_%D0%BD%D0%B0_%D1%81%D1%8A%D0%B5%D0%BC%D0%BA%D0%B0%D1%85_%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0_%D0%94%D0%AD%D0%9C_(2).jpg",
    "by": "Okras",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q65137192",
+   "also": {
+    "facebook": [
+     "AnokhinaLiza"
+    ],
+    "instagram": [
+     "anokhina_elizabeth",
+     "vikaamoraeva"
+    ],
+    "tiktok": [
+     "anokhinalz"
+    ],
+    "x": [
+     "anokhinalol"
+    ],
+    "youtube": [
+     "UCAAX74k3LXOeu2mjlDV0n9A"
+    ]
+   }
   },
   "Loren Gray": {
    "title": "Loren Gray",
@@ -2833,7 +6656,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Loren_Gray_-_Girl_Group_-_TIFF_2026.jpg",
    "by": "Sarran Hamilton",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q56043305",
+   "also": {
+    "facebook": [
+     "thelorengray"
+    ],
+    "instagram": [
+     "loren"
+    ],
+    "spotify": [
+     "3MbrazQE12UdSdFunXcft1"
+    ],
+    "tiktok": [
+     "lorengray"
+    ],
+    "x": [
+     "iamlorengray"
+    ],
+    "youtube": [
+     "UCRYe4G08okte96rmocFNU1g"
+    ]
+   }
   },
   "Louis Tomlinson": {
    "title": "Louis Tomlinson",
@@ -2843,12 +6687,40 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Louis_Tomlinson_2019_MTV.png",
    "by": "MTV International",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q3624971",
+   "also": {
+    "facebook": [
+     "louis.tomlinson"
+    ],
+    "instagram": [
+     "louist91"
+    ],
+    "spotify": [
+     "57WHJIHrjOE3iAxpihhMnp"
+    ],
+    "x": [
+     "LTHQOfficial",
+     "Louis_Tomlinson"
+    ],
+    "youtube": [
+     "UCBSxVE6JoMg0WXvpm47OS3g"
+    ]
+   }
   },
   "Lucas and Marcus": {
    "title": "Lucas and Marcus",
    "text": "Lucas and Marcus Dobre-Mofid (born January 28, 1999), collectively known as the Dobre Twins, are an American dancing duo and YouTube personalities who rose to prominence on the now-defunct video application Vine. They are part of the Dobre Brothers, where they are joined by their older brothers, Cyrus and Darius.",
-   "link": "https://en.wikipedia.org/wiki/Lucas_and_Marcus"
+   "link": "https://en.wikipedia.org/wiki/Lucas_and_Marcus",
+   "item": "Q34373881",
+   "also": {
+    "instagram": [
+     "dobretwins"
+    ],
+    "tiktok": [
+     "dobretwins"
+    ]
+   }
   },
   "Luccas Neto": {
    "title": "Luccas Neto",
@@ -2858,7 +6730,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Luccas_Neto_em_2024_(cropped_3x4_2).jpg",
    "by": "Web Summit Rio",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q56289603",
+   "also": {
+    "facebook": [
+     "luccasnetoreal"
+    ],
+    "instagram": [
+     "luccasneto"
+    ],
+    "spotify": [
+     "6DrnsQDUqLAQNZVoPb5OmG"
+    ],
+    "youtube": [
+     "UC_gV70G_Y51LTa3qhu8KiEA"
+    ]
+   }
   },
   "Ludwig Ahgren": {
    "title": "Ludwig Ahgren",
@@ -2868,7 +6755,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Ludwig_and_Typical_Gamer_(52900893088)_(Ludwig_crop).jpg",
    "by": "State Farm",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q104833873",
+   "also": {
+    "instagram": [
+     "ludwigahgren"
+    ],
+    "spotify": [
+     "7dicaSC16N5UkDPLfojKhX"
+    ],
+    "tiktok": [
+     "ludwig"
+    ],
+    "twitch": [
+     "ludwig"
+    ],
+    "x": [
+     "LudwigAhgren"
+    ]
+   }
   },
   "Madonna": {
    "title": "Madonna",
@@ -2878,7 +6783,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q1744",
+   "also": {
+    "facebook": [
+     "madonna"
+    ],
+    "instagram": [
+     "madonna"
+    ],
+    "spotify": [
+     "6tbjWDEIzxoDsBA1FuhfPW"
+    ],
+    "tiktok": [
+     "madonna"
+    ],
+    "x": [
+     "Madonna"
+    ]
+   }
   },
   "Maluma": {
    "title": "Maluma",
@@ -2888,17 +6811,66 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_20_(Maluma).jpg",
    "by": "Junta de Andalucía",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q17517186",
+   "also": {
+    "facebook": [
+     "MALUMAMUSIK"
+    ],
+    "instagram": [
+     "maluma"
+    ],
+    "spotify": [
+     "1r4hJ1h58CWwUQe3MxPuau"
+    ],
+    "x": [
+     "maluma"
+    ]
+   }
   },
   "Manchester City F.C.": {
    "title": "Manchester City F.C.",
    "text": "Manchester City Football Club, commonly referred to as Man City or simply City, is a professional football club based in Manchester, England. The club competes in the Premier League, the top flight of English football. Founded in 1880 as St. Mark's (West Gorton), they became Ardwick Association Football Club in 1887 and Manchester City in 1894, when they also adopted their sky blue home shirts.",
-   "link": "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+   "link": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+   "item": "Q50602",
+   "also": {
+    "facebook": [
+     "mancity"
+    ],
+    "instagram": [
+     "mancity"
+    ],
+    "tiktok": [
+     "mancity"
+    ],
+    "youtube": [
+     "UCkzCjdRMrW2vXLx8mvPVLdQ"
+    ]
+   }
   },
   "Manchester United F.C.": {
    "title": "Manchester United F.C.",
    "text": "Manchester United Football Club, commonly referred to as Man United (often stylised as Man Utd) or simply United, is a professional football club based in Old Trafford, Greater Manchester, England. They compete in the Premier League, the top tier of English football. Manchester United are among the most successful football clubs in England, as well as one of the most successful football clubs in the world.",
-   "link": "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+   "link": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+   "item": "Q18656",
+   "also": {
+    "facebook": [
+     "manchesterunited"
+    ],
+    "instagram": [
+     "manchesterunited"
+    ],
+    "tiktok": [
+     "manutd"
+    ],
+    "x": [
+     "ManUtd",
+     "ManUtd_ES"
+    ],
+    "youtube": [
+     "UC6yW44UGJJBvYTlfC7CRg2Q"
+    ]
+   }
   },
   "Marcelo (footballer, born 1988)": {
    "title": "Marcelo (footballer, born 1988)",
@@ -2908,7 +6880,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Marcelo_Vieira_in_2022.jpg",
    "by": "Fotografías Archimadrid.es",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q38136",
+   "also": {
+    "facebook": [
+     "marcelom12"
+    ],
+    "instagram": [
+     "marcelotwelve"
+    ],
+    "tiktok": [
+     "marcelotwelve"
+    ],
+    "x": [
+     "MarceloM12"
+    ],
+    "youtube": [
+     "UC7Atj6-H_v-MaXc7CbC7lRw"
+    ]
+   }
   },
   "Mariah Carey": {
    "title": "Mariah Carey",
@@ -2917,7 +6907,40 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png",
    "file": "https://commons.wikimedia.org/wiki/File:Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png",
    "by": "Shawn Miller",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q41076",
+   "also": {
+    "facebook": [
+     "mariahcarey"
+    ],
+    "instagram": [
+     "mariahcarey"
+    ],
+    "spotify": [
+     "4iHNK0tOyZPYnBU7nGAgpQ"
+    ],
+    "tiktok": [
+     "mariahcarey"
+    ],
+    "x": [
+     "MariahCarey"
+    ],
+    "youtube": [
+     "UCurpiDXSkcUbgdMwHNZkrCg"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Mariah Carey's Magical Christmas Special",
+     "on": "Apple TV",
+     "link": "https://en.wikipedia.org/wiki/Mariah_Carey%27s_Magical_Christmas_Special"
+    },
+    {
+     "title": "Mariah Carey's Merriest Christmas",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80160347"
+    }
+   ]
   },
   "Mark Rober": {
    "title": "Mark Rober",
@@ -2927,7 +6950,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Mark_Rober-_Close.png",
    "by": "Newhcrossaint",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q24088544",
+   "also": {
+    "facebook": [
+     "MarkRoberYouTube"
+    ],
+    "instagram": [
+     "markrober"
+    ],
+    "tiktok": [
+     "markrober"
+    ],
+    "x": [
+     "MarkRober"
+    ],
+    "youtube": [
+     "UCY1kMZp36IQSyNx_9h4mpCg"
+    ]
+   }
   },
   "Mark Zuckerberg": {
    "title": "Mark Zuckerberg",
@@ -2936,7 +6977,19 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg",
    "by": "The White House",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q36215",
+   "also": {
+    "facebook": [
+     "zuck"
+    ],
+    "instagram": [
+     "zuck"
+    ],
+    "x": [
+     "finkd"
+    ]
+   }
   },
   "Maroon 5": {
    "title": "Maroon 5",
@@ -2946,7 +6999,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Maroon_5_Current_Lineup_Collage.jpg",
    "by": "Justin Higuchi , Lunchbox LP , Eva Rinaldi, flickr./com/photos/amanda_munoz",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q182223",
+   "also": {
+    "facebook": [
+     "maroon5"
+    ],
+    "instagram": [
+     "maroon5"
+    ],
+    "spotify": [
+     "04gDigrS5kc9YWfZHwBETP"
+    ],
+    "tiktok": [
+     "maroon5"
+    ],
+    "x": [
+     "maroon5"
+    ],
+    "youtube": [
+     "UCBVjMGOIkavEAhyqpxJ73Dw",
+     "UCN1hnUccO4FD5WfM7ithXaw"
+    ]
+   }
   },
   "Marshmello": {
    "title": "Marshmello",
@@ -2956,7 +7031,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2016_Open_Beatz_-_Marshmello_-_by_2eight_-DSC_4448.jpg",
    "by": "Stefan Brending ( 2eight )",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q26334949",
+   "also": {
+    "facebook": [
+     "marshmellomusic"
+    ],
+    "instagram": [
+     "marshmellomusic"
+    ],
+    "spotify": [
+     "64KEffDW9EtZ1y2vBYgq8T"
+    ],
+    "tiktok": [
+     "marshmellomusic"
+    ],
+    "x": [
+     "marshmellomusic"
+    ],
+    "youtube": [
+     "UCEdvpU2pFRCVqU6yIPyTpMQ"
+    ]
+   }
   },
   "Marvel Entertainment": {
    "title": "Marvel Entertainment",
@@ -2966,12 +7062,39 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:1290_Avenue_of_the_Americas.jpg",
    "by": "Fletcher6",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q1200552",
+   "also": {
+    "instagram": [
+     "marvel"
+    ],
+    "x": [
+     "Marvel"
+    ]
+   }
   },
   "Masha and the Bear": {
    "title": "Masha and the Bear",
    "text": "Masha and the Bear is a Russian preschool comedy animated television series created by Oleg Kuzovkov and produced by Animaccord Animation Studio, loosely based on the oral children's folk story of the same name. The series focuses on the adventures of a very young girl named Masha and a bear (whom she dubs \"Mishka\"), her caring friend who always keeps her safe from disasters.",
-   "link": "https://en.wikipedia.org/wiki/Masha_and_the_Bear"
+   "link": "https://en.wikipedia.org/wiki/Masha_and_the_Bear",
+   "item": "Q2667119",
+   "also": {
+    "facebook": [
+     "MashaAndTheBear",
+     "Taiwan.MashaBear"
+    ],
+    "instagram": [
+     "mashaandthebear",
+     "mashaimedvedrus"
+    ],
+    "tiktok": [
+     "mashaandthebear_official",
+     "mashabear_official"
+    ],
+    "x": [
+     "MashaAndTheBear"
+    ]
+   }
   },
   "McDonald's": {
    "title": "McDonald's",
@@ -2980,7 +7103,8 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/500px-McDonald%27s_Golden_Arches.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Golden_Arches.svg",
    "by": "McDonald's",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q38076"
   },
   "Meta Platforms": {
    "title": "Meta Platforms",
@@ -2990,7 +7114,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
    "by": "InvadingInvader",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q380",
+   "also": {
+    "facebook": [
+     "Meta"
+    ],
+    "instagram": [
+     "meta"
+    ],
+    "x": [
+     "Facebook",
+     "Meta"
+    ],
+    "youtube": [
+     "UC04FyDIvYXNecpbG8gyOw4A"
+    ]
+   }
   },
   "Mia Khalifa": {
    "title": "Mia Khalifa",
@@ -3000,7 +7140,31 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Mia_Khalifa_in_2019.png",
    "by": "Hey B*tch! Highlights",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q18735049",
+   "also": {
+    "facebook": [
+     "miakhalifa"
+    ],
+    "instagram": [
+     "imiakhalifa",
+     "miakhalifa"
+    ],
+    "tiktok": [
+     "miakhalifa"
+    ],
+    "twitch": [
+     "miakhalifa",
+     "miakhalifa5"
+    ],
+    "x": [
+     "miakhalifa"
+    ],
+    "youtube": [
+     "UCZditekzWG-XNa4Utxzl_oA",
+     "UCn_Cb9ZwZfzL0Uh6f0zJ_1g"
+    ]
+   }
   },
   "Michael Bublé": {
    "title": "Michael Bublé",
@@ -3010,7 +7174,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Michael_Bubl%C3%A9_(53695559289)_(cropped2).jpg",
    "by": "Gage Skidmore from Surprise, AZ, United States of America",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q153694",
+   "also": {
+    "facebook": [
+     "MichaelBuble"
+    ],
+    "instagram": [
+     "michaelbuble"
+    ],
+    "spotify": [
+     "1GxkXlMwML1oSg5eLPiAz3"
+    ],
+    "tiktok": [
+     "michaelbuble"
+    ],
+    "x": [
+     "MichaelBuble",
+     "michaelbuble"
+    ],
+    "youtube": [
+     "UCHqQruhGENdmWy_oeH1f8QA"
+    ]
+   }
   },
   "Michael Jackson": {
    "title": "Michael Jackson",
@@ -3019,7 +7205,28 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/500px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
    "by": "Matthew Rolston; Distributed by Epic Records",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q2831",
+   "also": {
+    "facebook": [
+     "michaeljackson"
+    ],
+    "instagram": [
+     "michaeljackson"
+    ],
+    "spotify": [
+     "3fMbdgg4jU18AjLCKBhRSm"
+    ],
+    "tiktok": [
+     "michaeljackson"
+    ],
+    "x": [
+     "michaeljackson"
+    ],
+    "youtube": [
+     "UC5OrDvL9DscpcAstz7JnQGA"
+    ]
+   }
   },
   "Michael Le": {
    "title": "Michael Le",
@@ -3029,7 +7236,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Justmaiko_2019_Michael_Le.png",
    "by": "Justmaiko",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q96251580",
+   "also": {
+    "instagram": [
+     "justmaiko"
+    ],
+    "tiktok": [
+     "justmaiko"
+    ],
+    "youtube": [
+     "UCf9TwPpe3zfQzGOYD2qM68w"
+    ]
+   }
   },
   "Mikecrack": {
    "title": "Mikecrack",
@@ -3039,7 +7258,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Mikecrack_opening_title.png",
    "by": "Miguel Bernal Montes",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q108297017",
+   "also": {
+    "x": [
+     "MikecrackYT"
+    ],
+    "youtube": [
+     "UCqJ5zFEED1hWs0KNQCQuYdQ"
+    ]
+   }
   },
   "Miley Cyrus": {
    "title": "Miley Cyrus",
@@ -3049,7 +7277,30 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Miley_Cyrus_Primavera19_-226_(48986293772)_(cropped).jpg",
    "by": "Raphael Pour-Hashemi",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q4235",
+   "also": {
+    "facebook": [
+     "miley"
+    ],
+    "instagram": [
+     "mileycyrus"
+    ],
+    "spotify": [
+     "14scxEoUN7Dcx1m4EQ7oHe",
+     "5YGY8feqx7naU7z4HrwZM6"
+    ],
+    "tiktok": [
+     "mileycyrus"
+    ],
+    "x": [
+     "MileyCyrus"
+    ],
+    "youtube": [
+     "UCdI8evszfZvyAl2UVCypkTA",
+     "UCn7dB9UMTBDjKtEKBy_XISw"
+    ]
+   }
   },
   "Millie Bobby Brown": {
    "title": "Millie Bobby Brown",
@@ -3059,7 +7310,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
    "by": "TheWrap",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q25936414",
+   "also": {
+    "facebook": [
+     "milliebobbybrown"
+    ],
+    "instagram": [
+     "milliebobbybrown"
+    ]
+   }
   },
   "Mohamed Salah": {
    "title": "Mohamed Salah",
@@ -3069,7 +7329,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q1354960",
+   "also": {
+    "facebook": [
+     "MomoSalah"
+    ],
+    "instagram": [
+     "mosalah"
+    ],
+    "x": [
+     "MoSalah"
+    ]
+   }
   },
   "MoistCr1tikal": {
    "title": "MoistCr1tikal",
@@ -3079,17 +7351,79 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Moistcritical_2026_Documentary_(cropped_3).png",
    "by": "Mike Clum",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q98465764",
+   "also": {
+    "facebook": [
+     "charles.white.129"
+    ],
+    "instagram": [
+     "bigmoistcr1tikal"
+    ],
+    "spotify": [
+     "3NTvftovapkDsi2pc7eeS0"
+    ],
+    "tiktok": [
+     "hugecharles"
+    ],
+    "twitch": [
+     "moistcr1tikal"
+    ],
+    "x": [
+     "MoistCr1TiKaL"
+    ],
+    "youtube": [
+     "UC4EQHfzIbkL_Skit_iKt1aA",
+     "UCq6VFHwMzcMXbuKyG7SQYIg"
+    ]
+   }
   },
   "Mongraal": {
    "title": "Mongraal",
    "text": "Kyle Jackson (born 13 August 2004), better known as Mongraal is a British streamer and professional gamer. Playing Fortnite Battle Royale competitively since 2018, he has earned over $700,000. Streaming on Twitch, he has gained over 7 million followers.",
-   "link": "https://en.wikipedia.org/wiki/Mongraal"
+   "link": "https://en.wikipedia.org/wiki/Mongraal",
+   "item": "Q74851142",
+   "also": {
+    "instagram": [
+     "mongraal"
+    ],
+    "tiktok": [
+     "mongraalreal"
+    ],
+    "twitch": [
+     "mongraal"
+    ],
+    "x": [
+     "Mongraal"
+    ],
+    "youtube": [
+     "UCpWim4NdcGFkG8x8kPROCwA"
+    ]
+   }
   },
   "Mr. Bean": {
    "title": "Mr. Bean",
    "text": "Mr. Bean is a British sitcom created by Rowan Atkinson and Richard Curtis, produced by Tiger Aspect Productions and starring Atkinson as the title character. The sitcom consists of 14 episodes that were co-written by Atkinson alongside Curtis and Robin Driscoll; the pilot episode was co-written by Ben Elton.",
-   "link": "https://en.wikipedia.org/wiki/Mr._Bean"
+   "link": "https://en.wikipedia.org/wiki/Mr._Bean",
+   "item": "Q484020",
+   "also": {
+    "facebook": [
+     "MrBean"
+    ],
+    "instagram": [
+     "mrbean"
+    ],
+    "tiktok": [
+     "mrbean"
+    ],
+    "x": [
+     "mrbean"
+    ],
+    "youtube": [
+     "UCEwIUtFBhaI2L2PuKv0KL2g",
+     "UCkAGrHCLFmlK3H2kd6isipg"
+    ]
+   }
   },
   "MrBeast": {
    "title": "MrBeast",
@@ -3099,7 +7433,32 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:MrBeast_in_2026_(cropped_4).png",
    "by": "Tyren Redd",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q57618112",
+   "also": {
+    "facebook": [
+     "MrBeast6000"
+    ],
+    "instagram": [
+     "mrbeast"
+    ],
+    "tiktok": [
+     "mrbeast"
+    ],
+    "twitch": [
+     "mrbeast6000"
+    ],
+    "x": [
+     "MrBeast"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Beast Games",
+     "on": "Prime Video",
+     "link": "https://en.wikipedia.org/wiki/Beast_Games"
+    }
+   ]
   },
   "Myth (gamer)": {
    "title": "Myth (gamer)",
@@ -3109,7 +7468,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Tsm_myth_2021.jpg",
    "by": "Esfand",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q56248389",
+   "also": {
+    "instagram": [
+     "tsm_myth"
+    ],
+    "tiktok": [
+     "myth"
+    ],
+    "twitch": [
+     "Myth"
+    ],
+    "x": [
+     "TSM_Myth"
+    ],
+    "youtube": [
+     "UCvQczq3aHiHRBGEx-BKdrcg"
+    ]
+   }
   },
   "NASA": {
    "title": "NASA",
@@ -3118,17 +7495,47 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/500px-NASA_seal.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:NASA_seal.svg",
    "by": "The original uploader was Vargklo at English Wikipedia .",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q23548",
+   "also": {
+    "facebook": [
+     "NASA",
+     "nasa"
+    ],
+    "instagram": [
+     "nasa"
+    ],
+    "twitch": [
+     "nasa"
+    ],
+    "youtube": [
+     "UCLA_DiR1FfKNvjuUpBHmylQ",
+     "UC_aP7p621ATY_yAa8jMqUVA"
+    ]
+   }
   },
   "Narendra Modi": {
    "title": "Narendra Modi",
    "text": "Narendra Damodardas Modi (born 17 September 1950) is an Indian politician who has served as the prime minister of India since 26 May 2014. Modi was the chief minister of Gujarat from 2001 to 2014 and is the Member of Parliament (MP) for Varanasi. He is a member of the Bharatiya Janata Party (BJP) and of the Rashtriya Swayamsevak Sangh (RSS), a right-wing Hindutva paramilitary volunteer organisation.",
    "link": "https://en.wikipedia.org/wiki/Narendra_Modi",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Narendra_Modi_Portrait_2026.jpg",
-   "file": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Portrait_2026.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+   "file": "https://commons.wikimedia.org/wiki/File:The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg",
    "by": "Prime Minister's Office",
    "license": "GODL-India",
-   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "item": "Q1058",
+   "also": {
+    "facebook": [
+     "narendramodi"
+    ],
+    "instagram": [
+     "narendramodi",
+     "narendramodi.pmindia"
+    ],
+    "youtube": [
+     "UC1NF71EwP41VdjAU1iXdLkw"
+    ]
+   }
   },
   "Nat King Cole": {
    "title": "Nat King Cole",
@@ -3137,7 +7544,26 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nat_King_Cole_1947.jpg/500px-Nat_King_Cole_1947.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Nat_King_Cole_1947.jpg",
    "by": "General Artists Corporation (management)",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q137042",
+   "also": {
+    "facebook": [
+     "natkingcole"
+    ],
+    "spotify": [
+     "7v4imS0moSyGdXyLgVTIV7"
+    ],
+    "youtube": [
+     "UCirPLQsYtHWBmalEbX1LcAA"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Nat King Cole: Afraid of the Dark",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/80164143"
+    }
+   ]
   },
   "National Basketball Association": {
    "title": "National Basketball Association",
@@ -3146,7 +7572,25 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/National_Basketball_Association_logo_2017-present.svg/500px-National_Basketball_Association_logo_2017-present.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:National_Basketball_Association_logo_2017-present.svg",
    "by": "Alan Siegel (born 1938) (original design)",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q155223",
+   "also": {
+    "facebook": [
+     "nba"
+    ],
+    "instagram": [
+     "nba"
+    ],
+    "tiktok": [
+     "nba"
+    ],
+    "twitch": [
+     "nba"
+    ],
+    "youtube": [
+     "UCWJ2lWNubArHWmf3FIHbfcQ"
+    ]
+   }
   },
   "National Football League": {
    "title": "National Football League",
@@ -3156,7 +7600,28 @@ window.BIG_ABOUT = {
    "file": "https://en.wikipedia.org/wiki/File:National_Football_League_logo.svg",
    "by": "National Football League",
    "license": "CC-BY-4.0",
-   "licenseLink": "http://creativecommons.org/licenses/by/4.0/"
+   "licenseLink": "http://creativecommons.org/licenses/by/4.0/",
+   "item": "Q1215884",
+   "also": {
+    "facebook": [
+     "NFL"
+    ],
+    "instagram": [
+     "nfl"
+    ],
+    "spotify": [
+     "1oj9F8x44ah5gxYecEj8ch"
+    ],
+    "tiktok": [
+     "nfl"
+    ],
+    "x": [
+     "NFL"
+    ],
+    "youtube": [
+     "UCDVYQ4Zhbm3S2dlz7P1GBDg"
+    ]
+   }
   },
   "National Geographic": {
    "title": "National Geographic",
@@ -3165,7 +7630,16 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/National_Geographic_magazine_%E2%80%93_Space_special_issue_%282023-10%29.jpg/500px-National_Geographic_magazine_%E2%80%93_Space_special_issue_%282023-10%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:National_Geographic_magazine_%E2%80%93_Space_special_issue_(2023-10).jpg",
    "by": "National Geographic",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q5973845",
+   "also": {
+    "facebook": [
+     "NGM"
+    ],
+    "instagram": [
+     "natgeo"
+    ]
+   }
   },
   "Neha Kakkar": {
    "title": "Neha Kakkar",
@@ -3175,12 +7649,45 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Neha_Kakkar_in_January_2020.jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q14917099",
+   "also": {
+    "facebook": [
+     "NehaKakkarOfficial"
+    ],
+    "instagram": [
+     "nehakakkar"
+    ],
+    "spotify": [
+     "5f4QpKfy7ptCHwTqspnSJI"
+    ],
+    "tiktok": [
+     "nehakakkar"
+    ],
+    "x": [
+     "iAmNehaKakkar"
+    ],
+    "youtube": [
+     "UCicMnWThgzNjUmqpd-nUTXQ"
+    ]
+   }
   },
   "Netflix": {
    "title": "Netflix",
    "text": "Netflix is an American subscription video on-demand over-the-top streaming media service. The service primarily distributes original and acquired films and television shows from various genres. It is available internationally in multiple languages.",
-   "link": "https://en.wikipedia.org/wiki/Netflix"
+   "link": "https://en.wikipedia.org/wiki/Netflix",
+   "item": "Q907311",
+   "also": {
+    "facebook": [
+     "netflix"
+    ],
+    "tiktok": [
+     "netflix"
+    ],
+    "twitch": [
+     "Netflix"
+    ]
+   }
   },
   "Neymar": {
    "title": "Neymar",
@@ -3190,7 +7697,30 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q142794",
+   "also": {
+    "facebook": [
+     "neymarjr"
+    ],
+    "instagram": [
+     "neymarjr"
+    ],
+    "x": [
+     "neymarjr",
+     "neymarjrsite"
+    ],
+    "youtube": [
+     "UC5da8mf7_m2eLIlq-GUyxRw"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Neymar: The Perfect Chaos",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81005126"
+    }
+   ]
   },
   "Niall Horan": {
    "title": "Niall Horan",
@@ -3200,17 +7730,66 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Niall_Horan_on_iHeartRadio_Canada_in_2023_(1)_(cropped).png",
    "by": "iHeartRadioCA",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q775231",
+   "also": {
+    "facebook": [
+     "Niallofficial"
+    ],
+    "instagram": [
+     "niallhoran"
+    ],
+    "spotify": [
+     "1Hsdzj7Dlq2I7tHP7501T4"
+    ],
+    "tiktok": [
+     "niallhoran"
+    ],
+    "x": [
+     "NiallOfficial"
+    ],
+    "youtube": [
+     "UCPrwhIldj47n8JcqZ4Y_WFQ",
+     "UCQcTX6rX7JhUpHg_T3STtoQ"
+    ]
+   }
   },
   "Niana Guerrero": {
    "title": "Niana Guerrero",
    "text": "Niana Jose Evidente Guerrero (born January 27, 2006) is a Filipino dancer and social media personality. She is known for her dance covers with her brother Ranz Kyle.",
-   "link": "https://en.wikipedia.org/wiki/Niana_Guerrero"
+   "link": "https://en.wikipedia.org/wiki/Niana_Guerrero",
+   "item": "Q35269982",
+   "also": {
+    "facebook": [
+     "nianaguerrero"
+    ],
+    "instagram": [
+     "nianaguerrero"
+    ],
+    "tiktok": [
+     "nianaguerrero"
+    ],
+    "x": [
+     "nianaguerrero"
+    ],
+    "youtube": [
+     "UCLysbxhOO_JPOPgcsPCMb8w"
+    ]
+   }
   },
   "Nick Eh 30": {
    "title": "Nick Eh 30",
    "text": "Nicholas Amyoony (born March 14, 1995), known online as Nick Eh 30, is a Canadian online streamer, YouTuber and professional gamer. Amyoony began making gaming videos as a student at Dalhousie University, and later dropped out to pursue his gaming and streaming career as he received online success while starting to play Fortnite Battle Royale in late 2017. Amyoony is particularly known for being family-friendly.",
-   "link": "https://en.wikipedia.org/wiki/Nick_Eh_30"
+   "link": "https://en.wikipedia.org/wiki/Nick_Eh_30",
+   "item": "Q121085779",
+   "also": {
+    "instagram": [
+     "nickeh30"
+    ],
+    "youtube": [
+     "UCt9nYeSz90lnOnaVFjxFJzw"
+    ]
+   }
   },
   "Nicki Minaj": {
    "title": "Nicki Minaj",
@@ -3220,7 +7799,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Nicki_Minaj_2025_(3x4_cropped).jpg",
    "by": "Gage Skidmore from Surprise, AZ, United States of America",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q162202",
+   "also": {
+    "facebook": [
+     "nickiminaj"
+    ],
+    "instagram": [
+     "nickiminaj"
+    ],
+    "spotify": [
+     "0hCNtLu0JehylgoiP8L4Gh"
+    ],
+    "tiktok": [
+     "nickiminaj"
+    ],
+    "x": [
+     "NICKIMINAJ"
+    ]
+   }
   },
   "Nickmercs": {
    "title": "Nickmercs",
@@ -3229,7 +7826,28 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nickmercs_sig.svg/500px-Nickmercs_sig.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Nickmercs_sig.svg",
    "by": "Nickmercs",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q106011730",
+   "also": {
+    "facebook": [
+     "NickMercs"
+    ],
+    "instagram": [
+     "nickmercs"
+    ],
+    "tiktok": [
+     "nickmercs"
+    ],
+    "twitch": [
+     "NICKMERCS"
+    ],
+    "x": [
+     "NICKMERCS"
+    ],
+    "youtube": [
+     "UCDvm7YoLE5r3ZZ6MWyD2vGQ"
+    ]
+   }
   },
   "Nike, Inc.": {
    "title": "Nike, Inc.",
@@ -3239,7 +7857,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Nike_Campus,_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg",
    "by": "Gary Halvorson, Oregon State Archives",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q483915",
+   "also": {
+    "facebook": [
+     "nike"
+    ],
+    "instagram": [
+     "nike"
+    ],
+    "tiktok": [
+     "nike"
+    ],
+    "youtube": [
+     "UCUFgkRb0ZHc4Rpq15VRCICA"
+    ]
+   }
   },
   "Ninja (gamer)": {
    "title": "Ninja (gamer)",
@@ -3249,7 +7882,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Krystalogy,_Jess,_Ninja,_and_Typical_Gamer_relaxing_in_the_State_Farm_Gamerhood_(52899874282)_(3x4_cropped_on_Ninja_and_rotated).jpg",
    "by": "State Farm",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q50825725",
+   "also": {
+    "facebook": [
+     "NinjaTB"
+    ],
+    "instagram": [
+     "ninja"
+    ],
+    "tiktok": [
+     "Ninja"
+    ],
+    "twitch": [
+     "Ninja"
+    ],
+    "x": [
+     "Ninja"
+    ]
+   }
   },
   "Nobru": {
    "title": "Nobru",
@@ -3259,7 +7910,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Nobru_august_2020.png",
    "by": "BDA - Batalha Da Aldeia",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q110634238",
+   "also": {
+    "instagram": [
+     "nobru"
+    ],
+    "twitch": [
+     "NOBRU"
+    ],
+    "x": [
+     "copanobru"
+    ],
+    "youtube": [
+     "UCqWmLengIKFXRjuL1YyXNSg"
+    ]
+   }
   },
   "ONE Championship": {
    "title": "ONE Championship",
@@ -3268,7 +7934,25 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png",
    "file": "https://en.wikipedia.org/wiki/File:ONE_Championship_company_logo.png",
    "by": "ONE Championship",
-   "license": "PD"
+   "license": "PD",
+   "item": "Q3880200",
+   "also": {
+    "facebook": [
+     "onechampionship"
+    ],
+    "instagram": [
+     "onechampionship"
+    ],
+    "tiktok": [
+     "onechampionship"
+    ],
+    "x": [
+     "ONEChampionship"
+    ],
+    "youtube": [
+     "UCiormkBf3jm6mfb7k0yPbKA"
+    ]
+   }
   },
   "Olivia Dean": {
    "title": "Olivia Dean",
@@ -3278,7 +7962,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Olivia_Dean_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_115_(cropped)_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q108106738",
+   "also": {
+    "facebook": [
+     "oliviadeanmusic"
+    ],
+    "instagram": [
+     "oliviadeano"
+    ],
+    "spotify": [
+     "00x1fYSGhdqScXBRpSj3DW"
+    ],
+    "tiktok": [
+     "oliviadeano_"
+    ],
+    "youtube": [
+     "UCT3cEUoL1X0_BxN6q7LVH1w",
+     "UCYKlku5Zg5FnAc3bgY7kQnA"
+    ]
+   }
   },
   "Olivia Rodrigo": {
    "title": "Olivia Rodrigo",
@@ -3288,7 +7991,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Glasto2025-546_(cropped)_2.jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q63243883",
+   "also": {
+    "facebook": [
+     "OliviaRodrigoOfficial"
+    ],
+    "instagram": [
+     "oliviarodrigo"
+    ],
+    "spotify": [
+     "1McMsnEElThX1knmY4oliG"
+    ],
+    "tiktok": [
+     "livbedumb"
+    ],
+    "x": [
+     "oliviarodrigo"
+    ],
+    "youtube": [
+     "UCy3zgWom-5AGypGX_FVTKpg"
+    ]
+   }
   },
   "OneRepublic": {
    "title": "OneRepublic",
@@ -3298,7 +8022,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:OneRepublic_performing_in_Toronto,_Canada,_Aug_2017.jpg",
    "by": "Keenman76",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q1438730",
+   "also": {
+    "facebook": [
+     "OneRepublic"
+    ],
+    "instagram": [
+     "onerepublic"
+    ],
+    "spotify": [
+     "5Pwc4xIPtQLFEnJriah9YJ"
+    ],
+    "tiktok": [
+     "onerepublic"
+    ],
+    "x": [
+     "OneRepublic"
+    ],
+    "youtube": [
+     "UCQ5kHOKpF3-1_UCKaqXARRg",
+     "UCi4EDAgjULwwNBHOg1aaCig"
+    ]
+   }
   },
   "Oprah Winfrey": {
    "title": "Oprah Winfrey",
@@ -3307,7 +8053,32 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Oprah_Winfrey_2016.jpg/500px-Oprah_Winfrey_2016.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_2016.jpg",
    "by": "US Embassy South Africa",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q55800",
+   "also": {
+    "facebook": [
+     "oprahwinfrey"
+    ],
+    "instagram": [
+     "oprah"
+    ],
+    "tiktok": [
+     "oprah"
+    ],
+    "x": [
+     "Oprah"
+    ],
+    "youtube": [
+     "UChFnGuCZ_Fb4DhbxRm9N9UQ"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Oprah's Book Club",
+     "on": "Apple TV",
+     "link": "https://en.wikipedia.org/wiki/Oprah%27s_Book_Club_(TV_series)"
+    }
+   ]
   },
   "Ozuna": {
    "title": "Ozuna",
@@ -3317,7 +8088,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Ozuna-2019.jpg",
    "by": "Sony Music Entertainment Sweden via Mynewsdesk",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q28739901",
+   "also": {
+    "facebook": [
+     "ozunapr"
+    ],
+    "instagram": [
+     "ozuna",
+     "ozunapr"
+    ],
+    "spotify": [
+     "1i8SpTcr7yvPOmcqrbnVXY"
+    ],
+    "tiktok": [
+     "ozuna"
+    ],
+    "x": [
+     "ozuna"
+    ],
+    "youtube": [
+     "UCjIA3wwhi0QjSOXAZwOXbPA"
+    ]
+   }
   },
   "Paris Saint-Germain FC": {
    "title": "Paris Saint-Germain FC",
@@ -3326,7 +8119,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Paris_Saint-Germain_F.C..svg/500px-Paris_Saint-Germain_F.C..svg.png",
    "file": "https://en.wikipedia.org/wiki/File:Paris_Saint-Germain_F.C..svg",
    "by": "Paris Saint-Germain Football Club",
-   "license": "PD"
+   "license": "PD",
+   "item": "Q483020",
+   "also": {
+    "facebook": [
+     "PSG"
+    ],
+    "instagram": [
+     "psg"
+    ],
+    "tiktok": [
+     "psg"
+    ],
+    "youtube": [
+     "UCt9a_qP9CqHCNwilf-iULag"
+    ]
+   }
   },
   "Paul McCartney": {
    "title": "Paul McCartney",
@@ -3336,7 +8144,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:MaccaLyricsRFH051121_(15_of_18)_(updated)_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q2599",
+   "also": {
+    "facebook": [
+     "PaulMcCartney"
+    ],
+    "instagram": [
+     "paulmccartney"
+    ],
+    "spotify": [
+     "4STHEaNw4mPZ2tzheohgXB"
+    ],
+    "tiktok": [
+     "paulmccartney"
+    ],
+    "x": [
+     "PaulMcCartney"
+    ],
+    "youtube": [
+     "UCvGnJy9RnXX0kGSnDPKCZzQ"
+    ]
+   }
   },
   "Paul Pogba": {
    "title": "Paul Pogba",
@@ -3346,7 +8175,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_Cannes_2025.jpg",
    "by": "Gilzetbase",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q129027",
+   "also": {
+    "facebook": [
+     "PaulPogba"
+    ],
+    "instagram": [
+     "paulpogba"
+    ],
+    "x": [
+     "paulpogba"
+    ]
+   }
   },
   "People's Daily": {
    "title": "People's Daily",
@@ -3355,7 +8196,16 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/People%27s_daily_1_Oct_1949.jpg/500px-People%27s_daily_1_Oct_1949.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:People%27s_daily_1_Oct_1949.jpg",
    "by": "People's daily",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q54340",
+   "also": {
+    "facebook": [
+     "PeoplesDaily"
+    ],
+    "youtube": [
+     "UCOBnN60A_Q6qqs09dU5UQug"
+    ]
+   }
   },
   "PewDiePie": {
    "title": "PewDiePie",
@@ -3365,7 +8215,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Pewdiepie_head_shot_(3x4_cropped).jpg",
    "by": "Cold Ones Clips",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q13423853",
+   "also": {
+    "facebook": [
+     "PewDiePie"
+    ],
+    "instagram": [
+     "pewdiepie"
+    ],
+    "spotify": [
+     "1JOdUvDAzNy3L37rZ4Nigr"
+    ],
+    "twitch": [
+     "pewdiepie"
+    ],
+    "youtube": [
+     "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+     "UCQ4zIVlfhsmvds7WuKeL2Bw"
+    ]
+   }
   },
   "Philza": {
    "title": "Philza",
@@ -3375,7 +8244,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Philza_by_Gage_Skidmore.jpg",
    "by": "Gage Skidmore",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q110621093",
+   "also": {
+    "instagram": [
+     "ph1lza"
+    ],
+    "twitch": [
+     "Philza"
+    ],
+    "x": [
+     "Ph1LzA"
+    ],
+    "youtube": [
+     "UCsodRQuyfNrnM0Q8Qtjzaww",
+     "UCvsdQrg8SkOvS2WiVXA5S4A"
+    ]
+   }
   },
   "Pink (singer)": {
    "title": "Pink (singer)",
@@ -3385,12 +8270,46 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:PinkSpurs160624_(33_of_156)_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q160009",
+   "also": {
+    "facebook": [
+     "pink"
+    ],
+    "instagram": [
+     "pink"
+    ],
+    "spotify": [
+     "1KCSPY1glIKqW2TotWuXOR"
+    ],
+    "tiktok": [
+     "pinkofficial"
+    ],
+    "x": [
+     "Pink"
+    ],
+    "youtube": [
+     "UCE5yTn9ljzSnC_oMp9Jnckg"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Pink: All I Know So Far",
+     "on": "Prime Video",
+     "link": "https://en.wikipedia.org/wiki/Pink:_All_I_Know_So_Far"
+    }
+   ]
   },
   "Pinkfong": {
    "title": "Pinkfong",
    "text": "Pinkfong (Korean: 핑크퐁) is an English-language South Korean children's educational brand of The Pinkfong Company (previously known as Smart Study and Smart Books Media), a South Korean educational entertainment company. Pinkfong content consists mainly of children's songs, the most famous of which is a version of \"Baby Shark\". The dance video associated with that song eventually became the most-viewed YouTube video with over 17 billion views as of August 2026.",
-   "link": "https://en.wikipedia.org/wiki/Pinkfong"
+   "link": "https://en.wikipedia.org/wiki/Pinkfong",
+   "item": "Q55735607",
+   "also": {
+    "spotify": [
+     "7cTXfwpe9peK0UE1bZyIWZ"
+    ]
+   }
   },
   "Pitbull (rapper)": {
    "title": "Pitbull (rapper)",
@@ -3400,12 +8319,51 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Pitbull_(52703405994)_(cropped).jpg",
    "by": "Zach Catanzareti Photo",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q187844",
+   "also": {
+    "facebook": [
+     "pitbull"
+    ],
+    "instagram": [
+     "pitbull"
+    ],
+    "spotify": [
+     "0TnOYISbd1XYRBk9myaseg"
+    ],
+    "tiktok": [
+     "pitbull"
+    ],
+    "x": [
+     "pitbull"
+    ],
+    "youtube": [
+     "UCv8nzwVPQDRjkPCkEsOdEwA"
+    ]
+   }
   },
   "PlayStation": {
    "title": "PlayStation",
    "text": "PlayStation is a video gaming brand owned and produced by Sony Interactive Entertainment (SIE), a subsidiary of Japanese conglomerate Sony. The brand is recognized primarily for its series of home video game consoles, though it also includes handheld devices, online services, and other media products.",
-   "link": "https://en.wikipedia.org/wiki/PlayStation"
+   "link": "https://en.wikipedia.org/wiki/PlayStation",
+   "item": "Q1323662",
+   "also": {
+    "facebook": [
+     "playstation"
+    ],
+    "instagram": [
+     "playstation"
+    ],
+    "tiktok": [
+     "playstation"
+    ],
+    "twitch": [
+     "playstation"
+    ],
+    "youtube": [
+     "UC-2Y8dQb0S6DtpxNgAKoJKA"
+    ]
+   }
   },
   "Pokimane": {
    "title": "Pokimane",
@@ -3414,7 +8372,29 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Pokimane_at_the_Creator_Economy_Caucus_launch%2C_2025_%28cropped%29_3.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Pokimane_at_the_Creator_Economy_Caucus_launch,_2025_(cropped)_3.jpg",
    "by": "Yvette Clarke",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q55956238",
+   "also": {
+    "facebook": [
+     "Pokimane"
+    ],
+    "instagram": [
+     "pokimanelol"
+    ],
+    "spotify": [
+     "1ObtedoqJtZOEzO8RtCLIi",
+     "7qWFcFMH8IKDz7vWI4pH0U"
+    ],
+    "tiktok": [
+     "poki"
+    ],
+    "twitch": [
+     "pokimane"
+    ],
+    "x": [
+     "pokimanelol"
+    ]
+   }
   },
   "Post Malone": {
    "title": "Post Malone",
@@ -3424,12 +8404,54 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Post_Malone_July_2021_(cropped).jpg",
    "by": "Chrisallmeid",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q21621919",
+   "also": {
+    "facebook": [
+     "postmalone"
+    ],
+    "instagram": [
+     "postmalone"
+    ],
+    "spotify": [
+     "246dkjvS1zLTtiykXe5h60"
+    ],
+    "tiktok": [
+     "postmalone"
+    ],
+    "twitch": [
+     "postmalone"
+    ],
+    "x": [
+     "PostMalone"
+    ],
+    "youtube": [
+     "UCeLHszkByNZtPKcaVXOCOQQ"
+    ]
+   }
   },
   "Premier League": {
    "title": "Premier League",
    "text": "The Premier League is a professional association football league in England and the highest level of the English football league system. Contested by 20 clubs, it operates on a system of promotion and relegation with the English Football League (EFL). Seasons usually run from August to May, with each team playing 38 matches: two against each other team, one home and one away. Most games are played on weekend afternoons, with occasional weekday evening fixtures.",
-   "link": "https://en.wikipedia.org/wiki/Premier_League"
+   "link": "https://en.wikipedia.org/wiki/Premier_League",
+   "item": "Q9448",
+   "also": {
+    "facebook": [
+     "premierleague"
+    ],
+    "instagram": [
+     "premierleague"
+    ],
+    "tiktok": [
+     "premierleague"
+    ],
+    "x": [
+     "premierleague"
+    ],
+    "youtube": [
+     "UCG5qGWdu8nIRZqJ_GgDwQ-w"
+    ]
+   }
   },
   "President of India": {
    "title": "President of India",
@@ -3438,7 +8460,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/500px-Flag_of_India.svg.png",
    "file": "https://en.wikipedia.org/wiki/File:Flag_of_India.svg",
    "by": "Unknown",
-   "license": "PD-India"
+   "license": "PD-India",
+   "item": "Q313383",
+   "also": {
+    "facebook": [
+     "presidentofindia"
+    ],
+    "instagram": [
+     "presidentofindia"
+    ],
+    "x": [
+     "rashtrapatibhvn"
+    ],
+    "youtube": [
+     "UCqrJfqXKFIBs4llVPipWppg"
+    ]
+   }
   },
   "Prime Minister's Office (India)": {
    "title": "Prime Minister's Office (India)",
@@ -3447,7 +8484,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/PMO_India_Logo.svg/500px-PMO_India_Logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:PMO_India_Logo.svg",
    "by": "Swapnil1101",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q7243280",
+   "also": {
+    "facebook": [
+     "PMOIndia"
+    ],
+    "x": [
+     "PMOIndia"
+    ],
+    "youtube": [
+     "UCDS9hpqUEXsXUIcf0qDcBIA"
+    ]
+   }
   },
   "Pritam Chakraborty": {
    "title": "Pritam Chakraborty",
@@ -3457,7 +8506,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Pritam_Live_(cropped).jpg",
    "by": "Vikas Nopany",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q3633978",
+   "also": {
+    "facebook": [
+     "Pritam"
+    ],
+    "instagram": [
+     "ipritamofficial"
+    ],
+    "spotify": [
+     "1wRPtKGflJrBx9BmLsSwlU"
+    ],
+    "x": [
+     "ipritamofficial"
+    ],
+    "youtube": [
+     "UCFrjzbol2Zy-FaKaCIKIDVA"
+    ]
+   }
   },
   "Priyanka Chopra": {
    "title": "Priyanka Chopra",
@@ -3467,12 +8534,51 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Priyanka_Chopra_at_Bulgary_launch,_2024_(cropped).jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q158957",
+   "also": {
+    "facebook": [
+     "priyankachopra"
+    ],
+    "instagram": [
+     "priyankachopra"
+    ],
+    "spotify": [
+     "5TPY1mgCEaVjJQnpDPFJVF"
+    ],
+    "x": [
+     "priyankachopra"
+    ],
+    "youtube": [
+     "UCYHfntv8p9G4c5ihe2NQM2w"
+    ]
+   }
   },
   "Q Park": {
    "title": "Q Park",
    "text": "Q Park (also known as QPark) is an American YouTuber, entertainer, and musician. He rose to prominence on Vine, where he gained 3.5 million followers before the platform shut down. He then moved to Facebook, Instagram, and YouTube where he began posting comedy sketches, reaction videos, challenges, and videos in which he performs popular songs in public.",
-   "link": "https://en.wikipedia.org/wiki/Q_Park"
+   "link": "https://en.wikipedia.org/wiki/Q_Park",
+   "item": "Q104112411",
+   "also": {
+    "facebook": [
+     "QPark"
+    ],
+    "instagram": [
+     "qpark"
+    ],
+    "spotify": [
+     "5c7tbUOi4vVEDj2wUxcGi5"
+    ],
+    "tiktok": [
+     "qpark"
+    ],
+    "x": [
+     "qpark"
+    ],
+    "youtube": [
+     "UCEq2mmBydypRUvTlTgm_ghA"
+    ]
+   }
   },
   "Quackity": {
    "title": "Quackity",
@@ -3482,7 +8588,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Quackity_by_Gage_Skidmore.jpg",
    "by": "Gage Skidmore",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q105071044",
+   "also": {
+    "facebook": [
+     "quackityreal"
+    ],
+    "instagram": [
+     "quackity"
+    ],
+    "tiktok": [
+     "realquackity"
+    ],
+    "twitch": [
+     "Quackity",
+     "QuackityToo"
+    ],
+    "youtube": [
+     "UCFbZ2e9IrPejOdp8wsKUxvA",
+     "UC_8NknAFiyhOUaZqHR3lq3Q"
+    ]
+   }
   },
   "Queen (band)": {
    "title": "Queen (band)",
@@ -3491,7 +8617,28 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/500px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
    "by": "Koh Hasebe; Distributed by Elektra Records",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q15862",
+   "also": {
+    "facebook": [
+     "Queen"
+    ],
+    "instagram": [
+     "officialqueenmusic"
+    ],
+    "spotify": [
+     "1dfeR4HaWDbWqFHLkxsg1d"
+    ],
+    "tiktok": [
+     "queenofficial"
+    ],
+    "x": [
+     "QueenWillRock"
+    ],
+    "youtube": [
+     "UCiMhD4jzUqG-IgPzUmmytRQ"
+    ]
+   }
   },
   "Radiohead": {
    "title": "Radiohead",
@@ -3501,7 +8648,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:RadioheadO2211125_composite.jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q44190",
+   "also": {
+    "facebook": [
+     "radiohead"
+    ],
+    "instagram": [
+     "radiohead"
+    ],
+    "spotify": [
+     "4Z8W4fKeB5YxbusRsdQVPb"
+    ],
+    "tiktok": [
+     "radiohead"
+    ],
+    "x": [
+     "radiohead"
+    ],
+    "youtube": [
+     "UCq19-LqvG35A-30oyAiPiqA",
+     "UCr_iyUANcn9OX_yy9piYoLw"
+    ]
+   }
   },
   "Raffi Ahmad": {
    "title": "Raffi Ahmad",
@@ -3511,7 +8680,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Raffi-Ahmad-2020.jpg",
    "by": "Lautner of the king at Indonesian Wikipedia",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q1390640",
+   "also": {
+    "facebook": [
+     "RaffiAhmadLagi"
+    ],
+    "instagram": [
+     "raffinagita1717"
+    ],
+    "tiktok": [
+     "raffi_nagita"
+    ],
+    "x": [
+     "raffiahmadlagi"
+    ],
+    "youtube": [
+     "UCvA9_f5Lwk-poMynabtrZPg"
+    ]
+   }
   },
   "Rahul Gandhi": {
    "title": "Rahul Gandhi",
@@ -3521,7 +8708,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png",
    "by": "Himanshu Arya Khowal",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q10218",
+   "also": {
+    "facebook": [
+     "rahulgandhi"
+    ],
+    "instagram": [
+     "rahulgandhi"
+    ],
+    "x": [
+     "RahulGandhi"
+    ]
+   }
   },
   "Rauw Alejandro": {
    "title": "Rauw Alejandro",
@@ -3531,12 +8730,54 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_13_(cropped).jpg",
    "by": "Junta de Andalucía",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q61586861",
+   "also": {
+    "facebook": [
+     "rauwalejandro"
+    ],
+    "instagram": [
+     "rauwalejandro"
+    ],
+    "spotify": [
+     "1mcTU81TzQhprhouKaTkpq"
+    ],
+    "tiktok": [
+     "rauwalejandro"
+    ],
+    "x": [
+     "rauwalejandro"
+    ],
+    "youtube": [
+     "UC_Av98lDjf5KvFib5elhpYg"
+    ]
+   }
   },
   "Real Madrid CF": {
    "title": "Real Madrid CF",
    "text": "Real Madrid Club de Fútbol (lit. 'Royal Madrid Football Club') is a Spanish professional association football club based in Madrid. The club competes in La Liga, the top tier of Spanish football.",
-   "link": "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+   "link": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+   "item": "Q8682",
+   "also": {
+    "facebook": [
+     "RealMadrid"
+    ],
+    "instagram": [
+     "realmadrid"
+    ],
+    "spotify": [
+     "52tiVHeB0x2XvFAyajG1BZ"
+    ],
+    "tiktok": [
+     "realmadrid"
+    ],
+    "twitch": [
+     "realmadrid"
+    ],
+    "youtube": [
+     "UCWV3obpZVGgJ3j9FVhEjF2Q"
+    ]
+   }
   },
   "Red Bull": {
    "title": "Red Bull",
@@ -3546,7 +8787,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Red_Bull_Mini,_Cape_Town.jpg",
    "by": "Axxter99",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q51482",
+   "also": {
+    "facebook": [
+     "RedBull"
+    ],
+    "instagram": [
+     "redbull"
+    ],
+    "tiktok": [
+     "redbull"
+    ],
+    "twitch": [
+     "redbull"
+    ],
+    "youtube": [
+     "UCblfuW_4rakIf2h6aqANefA"
+    ]
+   }
   },
   "Reuters": {
    "title": "Reuters",
@@ -3555,7 +8814,19 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Exterior_of_5_Canada_Square.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Exterior_of_5_Canada_Square.jpg",
    "by": "Mykjoseph ( talk )Mykjoseph",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q130879",
+   "also": {
+    "facebook": [
+     "Reuters"
+    ],
+    "instagram": [
+     "reuters"
+    ],
+    "youtube": [
+     "UChqUTb7kYRX8-EiaN3XFrSQ"
+    ]
+   }
   },
   "Ria Ricis": {
    "title": "Ria Ricis",
@@ -3565,7 +8836,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Ria_Ricis_(2020).png",
    "by": "Harrisvriza",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q25470016",
+   "also": {
+    "instagram": [
+     "ricis1795"
+    ],
+    "tiktok": [
+     "riaricis"
+    ],
+    "x": [
+     "RiaRicis"
+    ],
+    "youtube": [
+     "UC4tS4Q_Cno5JVcIUXxQOOpA"
+    ]
+   }
   },
   "Rihanna": {
    "title": "Rihanna",
@@ -3575,7 +8861,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png",
    "by": "SIGMA",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q36844",
+   "also": {
+    "facebook": [
+     "rihanna"
+    ],
+    "instagram": [
+     "badgalriri"
+    ],
+    "spotify": [
+     "5pKCCKE2ajJHZ9KAiaK11H"
+    ],
+    "tiktok": [
+     "rihanna"
+    ],
+    "x": [
+     "rihanna"
+    ]
+   }
   },
   "Riot Games": {
    "title": "Riot Games",
@@ -3585,7 +8889,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:12333_Olympic_Boulevard.jpg",
    "by": "Coolcaesar",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q1060165",
+   "also": {
+    "facebook": [
+     "RiotGames"
+    ],
+    "instagram": [
+     "riotgames"
+    ],
+    "tiktok": [
+     "riotgames"
+    ],
+    "twitch": [
+     "riotgames"
+    ],
+    "x": [
+     "riotgames"
+    ],
+    "youtube": [
+     "UCNQmUMv2OIDAfgIa1-ih0hA"
+    ]
+   }
   },
   "Robert Downey Jr.": {
    "title": "Robert Downey Jr.",
@@ -3595,12 +8920,33 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
    "by": "PhilipRomano",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q165219",
+   "also": {
+    "facebook": [
+     "robertdowneyjr"
+    ],
+    "instagram": [
+     "robertdowneyjr"
+    ],
+    "x": [
+     "RobertDowneyJr"
+    ]
+   }
   },
   "Roblox": {
    "title": "Roblox",
    "text": "Roblox is an online game platform and game creation system developed by Roblox Corporation that allows users to program and play games created by themselves or other users. It was developed by David Baszucki and Erik Cassel in 2004, and released to the public in 2006. As of February 2025, the platform has reported an average of 85.3 million daily active users. According to the company, its monthly player base includes half of all American children under the age of 16.",
-   "link": "https://en.wikipedia.org/wiki/Roblox"
+   "link": "https://en.wikipedia.org/wiki/Roblox",
+   "item": "Q692989",
+   "also": {
+    "facebook": [
+     "Roblox"
+    ],
+    "x": [
+     "Roblox"
+    ]
+   }
   },
   "Rocket League": {
    "title": "Rocket League",
@@ -3610,7 +8956,24 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Rocket_League_coverart.jpg",
    "by": "jjdhd Beirnrj Psyonix Studios",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q20031743",
+   "also": {
+    "facebook": [
+     "RocketLeague"
+    ],
+    "twitch": [
+     "RocketLeague"
+    ],
+    "x": [
+     "RL_Support",
+     "RocketLeague"
+    ],
+    "youtube": [
+     "UC4k8bDyIedGSkb7Zo5eOHgQ",
+     "UCBjQwd62OJgixzW49TKGERg"
+    ]
+   }
   },
   "Ronaldinho": {
    "title": "Ronaldinho",
@@ -3620,7 +8983,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg",
    "by": "Web Summit",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q39444",
+   "also": {
+    "facebook": [
+     "ronaldinho"
+    ],
+    "instagram": [
+     "ronaldinho"
+    ],
+    "tiktok": [
+     "ronaldinho"
+    ]
+   }
   },
   "Rosé (singer)": {
    "title": "Rosé (singer)",
@@ -3630,7 +9005,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Blackpink_Ros%C3%A9_Rimowa_1.jpg",
    "by": "TV10",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q27655344",
+   "also": {
+    "facebook": [
+     "rosesarerosieofficial"
+    ],
+    "instagram": [
+     "roses_are_rosie"
+    ],
+    "spotify": [
+     "3eVa5w3URK5duf6eyVDbu9"
+    ],
+    "tiktok": [
+     "roses_are_rosie"
+    ],
+    "youtube": [
+     "UCBo1hnzxV9rz3WVsv__Rn1g"
+    ]
+   }
   },
   "Rotten Tomatoes Movieclips": {
    "title": "Rotten Tomatoes Movieclips",
@@ -3639,7 +9032,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rotten_Tomatoes_Movieclips_logo.jpg/500px-Rotten_Tomatoes_Movieclips_logo.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Rotten_Tomatoes_Movieclips_logo.jpg",
    "by": "Fandango",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q6926885",
+   "also": {
+    "facebook": [
+     "movieclips"
+    ],
+    "instagram": [
+     "movieclips"
+    ],
+    "x": [
+     "MOVIECLIPS"
+    ],
+    "youtube": [
+     "UC3gNmTGu-TTbFPpfSs5kNkg"
+    ]
+   }
   },
   "S1mple": {
    "title": "S1mple",
@@ -3649,7 +9057,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Oleksandr_s1mple_Kostyliev.jpg",
    "by": "Esports Kingdom",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q48428626",
+   "also": {
+    "facebook": [
+     "s1mpleCSGO"
+    ],
+    "instagram": [
+     "s1mpleo"
+    ],
+    "twitch": [
+     "s1mple"
+    ],
+    "x": [
+     "s1mpleo"
+    ],
+    "youtube": [
+     "UCWrZWoNJaF-pkkLWmg3Uzjg"
+    ]
+   }
   },
   "SZA": {
    "title": "SZA",
@@ -3659,7 +9085,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-19_-_54683179509_(cropped)_(cropped).jpg",
    "by": "Raph_PH",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q16210722",
+   "also": {
+    "facebook": [
+     "justsza"
+    ],
+    "instagram": [
+     "justsza",
+     "sza"
+    ],
+    "spotify": [
+     "7tYKF4w9nC0nq9CsPZTHyP"
+    ],
+    "x": [
+     "justsza",
+     "sza"
+    ],
+    "youtube": [
+     "UCO5IQ70V7l-XpHW40HwaGsw"
+    ]
+   }
   },
   "Sabrina Carpenter": {
    "title": "Sabrina Carpenter",
@@ -3669,7 +9115,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2_-_color_adjusted).jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q7396400",
+   "also": {
+    "facebook": [
+     "sabrinacarpenter"
+    ],
+    "instagram": [
+     "sabrinacarpenter"
+    ],
+    "spotify": [
+     "74KM79TiuVKeVCqs8QtB0B"
+    ],
+    "tiktok": [
+     "sabrinacarpenter"
+    ],
+    "x": [
+     "SabrinaAnnLynn"
+    ],
+    "youtube": [
+     "UCPKWE1H6xhxwPlqUlKgHb_w",
+     "UCz51ZodJbYUNfkdPHOjJKKw"
+    ]
+   }
   },
   "Sachin Tendulkar": {
    "title": "Sachin Tendulkar",
@@ -3679,7 +9147,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit(26271019082).jpg",
    "by": "British High Commission, New Delhi",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q9488",
+   "also": {
+    "facebook": [
+     "SachinTendulkar"
+    ],
+    "instagram": [
+     "sachintendulkar"
+    ],
+    "x": [
+     "sachin_rt"
+    ],
+    "youtube": [
+     "UCCmuOqG7RtGc_F_n7GimyVQ"
+    ]
+   }
   },
   "Salman Khan": {
    "title": "Salman Khan",
@@ -3689,7 +9172,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Salman_Khan_in_2023_(1)_(cropped).jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q9543",
+   "also": {
+    "facebook": [
+     "beingsalmankhan"
+    ],
+    "spotify": [
+     "68ePdYvtRgq9CiPzv6fapI"
+    ],
+    "x": [
+     "BeingSalmanKhan"
+    ]
+   }
   },
   "Sam Smith": {
    "title": "Sam Smith",
@@ -3699,7 +9194,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:SamSmith-byPhilipRomano_(cropped2).jpg",
    "by": "PhilipRomanoPhoto",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q15123969",
+   "also": {
+    "facebook": [
+     "samsmithworld"
+    ],
+    "instagram": [
+     "samsmith",
+     "samsmithworld"
+    ],
+    "spotify": [
+     "2wY79sveU1sp5g7SokKOiI"
+    ],
+    "tiktok": [
+     "samsmith"
+    ],
+    "x": [
+     "samsmith"
+    ]
+   }
   },
   "Samsung": {
    "title": "Samsung",
@@ -3709,7 +9223,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
    "by": "Oskar Alexanderson",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q20716",
+   "also": {
+    "facebook": [
+     "Samsung"
+    ],
+    "tiktok": [
+     "samsung"
+    ],
+    "youtube": [
+     "UCWwgaK7x0_FR1goeSRazfsQ"
+    ]
+   }
   },
   "Samy Rivers": {
    "title": "Samy Rivers",
@@ -3719,12 +9245,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Samy_Rivers_2023.jpg",
    "by": "PelucheEn ElEstuche",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q121032138",
+   "also": {
+    "instagram": [
+     "samyrivera"
+    ],
+    "tiktok": [
+     "rivers.gg"
+    ],
+    "twitch": [
+     "rivers_gg"
+    ],
+    "x": [
+     "samyriveratv"
+    ]
+   }
   },
   "Saregama": {
    "title": "Saregama",
    "text": "Saregama India Ltd formerly known as The Gramophone Company of India Ltd., is an Indian music record label and content company headquartered in Kolkata, West Bengal. It is the oldest music label in India, established in 1901 as the Indian branch of the British Gramophone Company. It later became a part of EMI (Electric and Musical Industries), and for several decades, used the His Master's Voice (HMV) trademark on its releases.",
-   "link": "https://en.wikipedia.org/wiki/Saregama"
+   "link": "https://en.wikipedia.org/wiki/Saregama",
+   "item": "Q122575"
   },
   "Sean Paul": {
    "title": "Sean Paul",
@@ -3734,7 +9276,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Sean_Paul_2024_(cropped).jpg",
    "by": "BOSS TALK 101",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q200577",
+   "also": {
+    "facebook": [
+     "seanpaul"
+    ],
+    "instagram": [
+     "duttypaul"
+    ],
+    "spotify": [
+     "3Isy6kedDrgPYoTS1dazA9"
+    ],
+    "tiktok": [
+     "duttypaul"
+    ],
+    "x": [
+     "duttypaul"
+    ]
+   }
   },
   "Selena Gomez": {
    "title": "Selena Gomez",
@@ -3744,7 +9304,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_(cropped).jpg",
    "by": "Frank Sun",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q83287",
+   "also": {
+    "facebook": [
+     "Selena"
+    ],
+    "instagram": [
+     "selenagomez"
+    ],
+    "spotify": [
+     "0C8ZW7ezQVs4URX5aX7Kqx"
+    ],
+    "tiktok": [
+     "selenagomez"
+    ],
+    "x": [
+     "selenagomez"
+    ],
+    "youtube": [
+     "UCPNxhDvTcytIdvwXWAm43cA"
+    ]
+   }
   },
   "Sergio Ramos": {
    "title": "Sergio Ramos",
@@ -3754,7 +9335,34 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Sergio_Ramos_Interview_2021_(cropped).jpg",
    "by": "Real Madrid",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q483309",
+   "also": {
+    "facebook": [
+     "SergioRamosOficial"
+    ],
+    "instagram": [
+     "sergioramos"
+    ],
+    "spotify": [
+     "1nbrjOvQRh3w167UZjjMv4"
+    ],
+    "tiktok": [
+     "sergioramos"
+    ],
+    "x": [
+     "SergioRamos"
+    ],
+    "youtube": [
+     "UC_ixBF2BWlWc9Bxo7fReiSA"
+    ]
+   },
+   "shows": [
+    {
+     "title": "The Real Sergio Ramos",
+     "on": "Prime Video"
+    }
+   ]
   },
   "Shah Rukh Khan": {
    "title": "Shah Rukh Khan",
@@ -3764,7 +9372,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro2_(cropped).jpg",
    "by": "Bollywood Hungama",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q9535",
+   "also": {
+    "facebook": [
+     "IamSRK"
+    ],
+    "instagram": [
+     "iamsrk"
+    ],
+    "spotify": [
+     "3SBWeRybza4sJUr6Kjmft2"
+    ],
+    "x": [
+     "iamsrk"
+    ]
+   }
   },
   "Shakira": {
    "title": "Shakira",
@@ -3774,7 +9397,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_03_(cropped)02.jpg",
    "by": "Junta de Andalucía",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q34424",
+   "also": {
+    "facebook": [
+     "shakira"
+    ],
+    "instagram": [
+     "shakira"
+    ],
+    "spotify": [
+     "0EmeFodog0BfCgMzAIvKQp"
+    ],
+    "tiktok": [
+     "shakira"
+    ],
+    "x": [
+     "shakira"
+    ],
+    "youtube": [
+     "UCGnjeahCJW1AF34HBmQTJ-Q",
+     "UCYLNGLIzMhRTi6ZOLjAPSmw"
+    ]
+   }
   },
   "Shawn Mendes": {
    "title": "Shawn Mendes",
@@ -3784,12 +9429,50 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:191125_Shawn_Mendes_at_the_2019_American_Music_Awards.png",
    "by": "Cosmopolitan UK",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q17198340",
+   "also": {
+    "facebook": [
+     "ShawnMendesOfficial"
+    ],
+    "instagram": [
+     "shawnmendes"
+    ],
+    "spotify": [
+     "7n2wHs1TKAczGzO7Dd2rGr"
+    ],
+    "tiktok": [
+     "shawnmendes"
+    ],
+    "x": [
+     "ShawnMendes"
+    ],
+    "youtube": [
+     "UC4-TgOSMJHn-LtY4zCzbQhw",
+     "UCAvCL8hyXjSUHKEGuUPr1BA"
+    ]
+   }
   },
   "Shemaroo Entertainment": {
    "title": "Shemaroo Entertainment",
    "text": "Shemaroo Entertainment Ltd. is an Indian content creator, aggregator and distributor, specifically in the media and entertainment industry. It was founded by Buddhichand Maroo in 1962 as a book-circulating library under the name Shemaroo. It set up India's first video rental business in 1979. The company went national after it began content distribution in 1987, became aggregators and bought rights to movies for home video.",
-   "link": "https://en.wikipedia.org/wiki/Shemaroo_Entertainment"
+   "link": "https://en.wikipedia.org/wiki/Shemaroo_Entertainment",
+   "item": "Q7494074",
+   "also": {
+    "facebook": [
+     "ShemarooEnt"
+    ],
+    "instagram": [
+     "shemarooent"
+    ],
+    "x": [
+     "ShemarooEnt",
+     "shemarooent"
+    ],
+    "youtube": [
+     "UCF1JIbMUs6uqoZEY1Haw0GQ"
+    ]
+   }
   },
   "Shraddha Kapoor": {
    "title": "Shraddha Kapoor",
@@ -3799,7 +9482,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_(cropped).jpg",
    "by": "Arushii Jaiswal",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q15055683",
+   "also": {
+    "facebook": [
+     "ShraddhaKapoor"
+    ],
+    "instagram": [
+     "shraddhakapoor"
+    ],
+    "spotify": [
+     "6vYL9RV6m4NECOJzbGRbbV"
+    ],
+    "x": [
+     "ShraddhaKapoor"
+    ]
+   }
   },
   "Shreya Ghoshal": {
    "title": "Shreya Ghoshal",
@@ -3809,7 +9507,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Shreya_Ghoshal_Behindwoods_Gold_Icons_Awards_2023_(cropped).jpg",
    "by": "Behindwoods",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q2050788",
+   "also": {
+    "facebook": [
+     "shreyaghoshal"
+    ],
+    "instagram": [
+     "shreyaghoshal"
+    ],
+    "spotify": [
+     "0oOet2f43PA68X5RxKobEy"
+    ],
+    "tiktok": [
+     "shreyaghoshal_"
+    ],
+    "x": [
+     "shreyaghoshal"
+    ],
+    "youtube": [
+     "UCcL78rRNuUQ8t7Dx4CLmRqA"
+    ]
+   }
   },
   "Shroud (gamer)": {
    "title": "Shroud (gamer)",
@@ -3819,7 +9538,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Shroud_cropped.jpg",
    "by": "Nate Herrera n8bit_",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q30502174",
+   "also": {
+    "facebook": [
+     "ShroudOfficial"
+    ],
+    "instagram": [
+     "shroud"
+    ],
+    "twitch": [
+     "shroud"
+    ],
+    "x": [
+     "shroud"
+    ],
+    "youtube": [
+     "UCmteEZzq7A2qVtXPMeYhAHg",
+     "UCoz3Kpu5lv-ALhR4h9bDvcw"
+    ]
+   }
   },
   "Sia": {
    "title": "Sia",
@@ -3829,7 +9567,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Sia_(cropped_2).jpg",
    "by": "Sia performing at The Parish (a music venue) during SxSW in Austin, 2006",
    "license": "CC BY-SA 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/2.0",
+   "item": "Q181484",
+   "also": {
+    "facebook": [
+     "SiaMusic"
+    ],
+    "instagram": [
+     "siamusic"
+    ],
+    "spotify": [
+     "5WUlDfRSoLAfcVSX1WnrxN"
+    ],
+    "tiktok": [
+     "sia"
+    ],
+    "x": [
+     "Sia"
+    ]
+   }
   },
   "Snoop Dogg": {
    "title": "Snoop Dogg",
@@ -3839,7 +9595,32 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Snoop_Dogg,_WrestleMania_XL_(cropped)_(cropped).jpg",
    "by": "Diego Serrano",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q6096",
+   "also": {
+    "facebook": [
+     "snoopdogg",
+     "snooplion"
+    ],
+    "instagram": [
+     "snoopdogg"
+    ],
+    "spotify": [
+     "7hJcb9fa4alzcOq3EaNPoG"
+    ],
+    "tiktok": [
+     "snoopdogg"
+    ],
+    "twitch": [
+     "doggydogg20"
+    ],
+    "x": [
+     "SnoopDogg"
+    ],
+    "youtube": [
+     "UC-OO324clObi3H-U0bP77dw"
+    ]
+   }
   },
   "Sodapoppin": {
    "title": "Sodapoppin",
@@ -3849,7 +9630,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Sodapoppin_at_OTK_Expo_2024_-_01.jpg",
    "by": "Esfand",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q50279901",
+   "also": {
+    "facebook": [
+     "chance.morris.7"
+    ],
+    "instagram": [
+     "sodapoppintv"
+    ],
+    "twitch": [
+     "Sodapoppin",
+     "skippypoppin"
+    ],
+    "x": [
+     "Sodapoppintv"
+    ],
+    "youtube": [
+     "UCtu2BCnJoFGRBOuIh570QWw",
+     "UCwGBF20IvS4CgkKToDtCJdw"
+    ]
+   }
   },
   "Sombr": {
    "title": "Sombr",
@@ -3859,7 +9660,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_184_(cropped1).jpg",
    "by": "SWinxy",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q133444448",
+   "also": {
+    "instagram": [
+     "sombr"
+    ],
+    "spotify": [
+     "4G9NDjRyZFDlJKMRL8hx3S"
+    ],
+    "youtube": [
+     "UCXlqFQmZZOb78teSnAqhuwA"
+    ]
+   }
   },
   "Sony Entertainment Television": {
    "title": "Sony Entertainment Television",
@@ -3868,7 +9681,22 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/en/d/de/Sony_TV_new.png",
    "file": "https://en.wikipedia.org/wiki/File:Sony_TV_new.png",
    "by": "Sony",
-   "license": "PD"
+   "license": "PD",
+   "item": "Q3631750",
+   "also": {
+    "facebook": [
+     "sonytelevision"
+    ],
+    "instagram": [
+     "sonytvofficial"
+    ],
+    "x": [
+     "SonyTV"
+    ],
+    "youtube": [
+     "UCpEhnqL0y41EpW2TvWAHD7Q"
+    ]
+   }
   },
   "Sony Music India": {
    "title": "Sony Music India",
@@ -3877,7 +9705,23 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Music_Entertainment_Logo_2023.svg/500px-Sony_Music_Entertainment_Logo_2023.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Sony_Music_Entertainment_Logo_2023.svg",
    "by": "Sony Music Entertainment Germany GmbH",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q94665355",
+   "also": {
+    "instagram": [
+     "sonymusicindia"
+    ],
+    "tiktok": [
+     "sonymusicindia"
+    ],
+    "x": [
+     "SonyMusicSouth",
+     "sonymusicindia"
+    ],
+    "youtube": [
+     "UC56gTxNs4f9xZ7Pa2i5xNzg"
+    ]
+   }
   },
   "Sony SAB": {
    "title": "Sony SAB",
@@ -3886,7 +9730,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SONY_SAB_SD_Logo_2022.png/500px-SONY_SAB_SD_Logo_2022.png",
    "file": "https://commons.wikimedia.org/wiki/File:SONY_SAB_SD_Logo_2022.png",
    "by": "Culver Max Entertainment Pvt. Ltd. , Sony Group Corporation",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q10366321",
+   "also": {
+    "facebook": [
+     "SonySAB"
+    ],
+    "x": [
+     "sabtv"
+    ],
+    "youtube": [
+     "UC6-F5tO8uklgE9Zy8IvbdFw"
+    ]
+   }
   },
   "SpaceX": {
    "title": "SpaceX",
@@ -3896,7 +9752,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:USA_-_Texas_-_Boca_Chica_-_Starbase_(51285307187).jpg",
    "by": "Alexander Hatley from Spring, Texas, USA",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q193701",
+   "also": {
+    "instagram": [
+     "spacex"
+    ],
+    "x": [
+     "SpaceX"
+    ],
+    "youtube": [
+     "UCtI0Hodo5o5dUb67FeUjDeA"
+    ]
+   }
   },
   "Spencer X": {
    "title": "Spencer X",
@@ -3906,12 +9774,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Spencer_X_2020.png",
    "by": "Spencer X",
    "license": "CC0",
-   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "licenseLink": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "item": "Q94313694",
+   "also": {
+    "tiktok": [
+     "spencerx"
+    ],
+    "youtube": [
+     "UCPMJpsTLBFqt4S6topLGv2w"
+    ]
+   }
   },
   "SportsCenter": {
    "title": "SportsCenter",
    "text": "SportsCenter (SC) is an American television sports news broadcasting show broadcast on ESPN and ABC. Originally anchored by Chris Berman, George Grande, Greg Gumbel, Lee Leonard, Bob Ley, Sal Marchiano and Lou Palmer, it premiered on September 7, 1979.",
-   "link": "https://en.wikipedia.org/wiki/SportsCenter"
+   "link": "https://en.wikipedia.org/wiki/SportsCenter",
+   "item": "Q3131232",
+   "also": {
+    "x": [
+     "SportsCenter",
+     "SportsCenter_nt"
+    ]
+   }
   },
   "Squeezie": {
    "title": "Squeezie",
@@ -3921,7 +9805,32 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Squeezie_Zack_en_Roue_Libre_2025.png",
    "by": "Zack Nani",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q20971386",
+   "also": {
+    "facebook": [
+     "SqueeZiePageOfficielle"
+    ],
+    "instagram": [
+     "xsqueezie"
+    ],
+    "spotify": [
+     "0xECfhlRzRRIIe2Co5HX6n"
+    ],
+    "tiktok": [
+     "squeezie"
+    ],
+    "twitch": [
+     "squeezie"
+    ],
+    "x": [
+     "xSqueeZie"
+    ],
+    "youtube": [
+     "UCWeg2Pkate69NFdBeuRFTAw",
+     "UCY-_QmcW09PHAImgVnKxU2g"
+    ]
+   }
   },
   "Stable Ronaldo": {
    "title": "Stable Ronaldo",
@@ -3931,12 +9840,33 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Stable_Ronaldo_July_2026_(color_corrected).jpg",
    "by": "ImDavisss Live",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q137597192",
+   "also": {
+    "instagram": [
+     "stableronaldo"
+    ],
+    "tiktok": [
+     "realstableronaldo"
+    ],
+    "twitch": [
+     "Stableronaldo"
+    ],
+    "x": [
+     "StableRonaldo"
+    ]
+   }
   },
   "StarPlus": {
    "title": "StarPlus",
    "text": "StarPlus is an Indian Hindi-language general entertainment pay television channel owned by JioStar, a joint venture between Reliance Industries, Viacom18 and Disney India. Its programming consists of family dramas, romantic dramas, comedies, reality shows and crime shows.",
-   "link": "https://en.wikipedia.org/wiki/StarPlus"
+   "link": "https://en.wikipedia.org/wiki/StarPlus",
+   "item": "Q3631478",
+   "also": {
+    "x": [
+     "StarPlus"
+    ]
+   }
   },
   "Stephen Curry": {
    "title": "Stephen Curry",
@@ -3946,7 +9876,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg",
    "by": "Clément Bardot",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q352159",
+   "also": {
+    "facebook": [
+     "StephenCurryOfficial"
+    ],
+    "instagram": [
+     "stephencurry30"
+    ],
+    "tiktok": [
+     "stephencurry30"
+    ],
+    "x": [
+     "StephenCurry30"
+    ]
+   }
   },
   "Stokes Twins": {
    "title": "Stokes Twins",
@@ -3956,7 +9901,30 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:The_Stokes_Twins_2021.png",
    "by": "The Stokes Twins",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q94322433",
+   "also": {
+    "facebook": [
+     "stokestwins"
+    ],
+    "instagram": [
+     "imalanstokes",
+     "imalexstokes"
+    ],
+    "tiktok": [
+     "stokestwins"
+    ],
+    "youtube": [
+     "UCbp9MyKCTEww4CxEzc_Tp0Q"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Stokes Twins",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/82791053"
+    }
+   ]
   },
   "Stray Kids": {
    "title": "Stray Kids",
@@ -3966,7 +9934,32 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Stray_Kids_at_the_40th_Golden_Disc_Awards,_January_10,_2026_(1).png",
    "by": "K-POPIT 케이팝잇",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q46134670",
+   "also": {
+    "facebook": [
+     "JYPEStrayKids"
+    ],
+    "instagram": [
+     "realstraykids",
+     "straykids_official_jp"
+    ],
+    "spotify": [
+     "2dIgFjalVxs4ThymZ67YCE"
+    ],
+    "tiktok": [
+     "jypestraykids",
+     "straykids_japan"
+    ],
+    "x": [
+     "Stray_Kids",
+     "Stray_Kids_JP"
+    ],
+    "youtube": [
+     "UC9rMiEjNaCSsebs31MRDCRA",
+     "UCXhj2pPWvONXmvgHX5wllCA"
+    ]
+   }
   },
   "Summit1g": {
    "title": "Summit1g",
@@ -3976,7 +9969,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Summit1g_in_2019.png",
    "by": "Lacari",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q38458241",
+   "also": {
+    "facebook": [
+     "summit1g"
+    ],
+    "instagram": [
+     "realsummit1g"
+    ],
+    "twitch": [
+     "summit1g"
+    ],
+    "x": [
+     "summit1g"
+    ],
+    "youtube": [
+     "UC9XKrQI5N24RDzZA8fheEjg"
+    ]
+   }
   },
   "Sykkuno": {
    "title": "Sykkuno",
@@ -3986,12 +9997,52 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Sykkuno_2020.png",
    "by": "https://www.youtube.com/c/OfflineTVPodcastClips",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q104883362",
+   "also": {
+    "facebook": [
+     "Sykkuno"
+    ],
+    "instagram": [
+     "sykkuwu"
+    ],
+    "twitch": [
+     "sykkuno"
+    ],
+    "x": [
+     "sykkuno"
+    ],
+    "youtube": [
+     "UCRAEUAmW9kletIzOxhpLRFw",
+     "UCdX7TkIarhKaV1YYNmIhm7Q"
+    ]
+   }
   },
   "SypherPK": {
    "title": "SypherPK",
    "text": "Ali Hassan (born May 10, 1996), better known online as SypherPK, is an American-Palestinian-Jordanian YouTuber and Twitch streamer known for his gaming streams and videos centering around the online video game Fortnite. As of February 3, 2025, he has the 22nd most followed channel on the Twitch platform, and 10.3 million subscribers on YouTube.",
-   "link": "https://en.wikipedia.org/wiki/SypherPK"
+   "link": "https://en.wikipedia.org/wiki/SypherPK",
+   "item": "Q115056670",
+   "also": {
+    "facebook": [
+     "SypherPK"
+    ],
+    "instagram": [
+     "sypherpk"
+    ],
+    "tiktok": [
+     "sypherpk"
+    ],
+    "twitch": [
+     "SypherPK"
+    ],
+    "x": [
+     "SypherPK"
+    ],
+    "youtube": [
+     "UC_q5WZtFp36adwqhKpZzxwQ"
+    ]
+   }
   },
   "T-Series (company)": {
    "title": "T-Series (company)",
@@ -4000,7 +10051,27 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/T-series-logo.svg/500px-T-series-logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:T-series-logo.svg",
    "by": "T-Series",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q7667850",
+   "also": {
+    "facebook": [
+     "tseriesmusic"
+    ],
+    "instagram": [
+     "tseries.official",
+     "tseriesfilms"
+    ],
+    "tiktok": [
+     "tseriesofficial"
+    ],
+    "x": [
+     "TSeries",
+     "tseries"
+    ],
+    "youtube": [
+     "UCq-Fj5jknLsUf-MWSy4_brA"
+    ]
+   }
   },
   "Tame Impala": {
    "title": "Tame Impala",
@@ -4010,7 +10081,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
    "by": "Raph_PH",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q9619",
+   "also": {
+    "facebook": [
+     "tameimpala"
+    ],
+    "instagram": [
+     "tameimpala"
+    ],
+    "spotify": [
+     "5INjqkS1o8h1imAzPqGZBb"
+    ],
+    "x": [
+     "tameimpala"
+    ],
+    "youtube": [
+     "UCGz-eguN8tcic5kUG4s1ZgA",
+     "UCdI8MAC5HoPJSJ4zrgDDI-Q"
+    ]
+   }
   },
   "Tate McRae": {
    "title": "Tate McRae",
@@ -4020,7 +10110,28 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Tate_McRae_in_Manila_01_(cropped)_2.jpg",
    "by": "Patrick Cristiano",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q95129121",
+   "also": {
+    "facebook": [
+     "TateMcRaeOfficial"
+    ],
+    "instagram": [
+     "tatemcrae"
+    ],
+    "spotify": [
+     "45dkTj5sMRSjrmBSBeiHym"
+    ],
+    "tiktok": [
+     "tatemcrae"
+    ],
+    "x": [
+     "tatemcrae"
+    ],
+    "youtube": [
+     "UCQh6LB206jF3JxpCDD-fp5Q"
+    ]
+   }
   },
   "Taylor Swift": {
    "title": "Taylor Swift",
@@ -4030,7 +10141,36 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
    "by": "iHeartRadioCA",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q26876",
+   "also": {
+    "facebook": [
+     "TaylorSwift"
+    ],
+    "instagram": [
+     "taylorswift"
+    ],
+    "spotify": [
+     "06HL4z0CvFAxyc27GXpf02"
+    ],
+    "tiktok": [
+     "taylorswift"
+    ],
+    "x": [
+     "taylorswift13"
+    ],
+    "youtube": [
+     "UCANLZYMidaCbLQFWXBC95Jg",
+     "UCqECaJ8Gagnn7YCbPEzWH6g"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Miss Americana",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81028336"
+    }
+   ]
   },
   "TenZ": {
    "title": "TenZ",
@@ -4040,7 +10180,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:SEN_TENZ_2023.jpg",
    "by": "Billgatenguyen",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q113450352",
+   "also": {
+    "instagram": [
+     "tenzofficial"
+    ],
+    "twitch": [
+     "tenz"
+    ],
+    "x": [
+     "TenZOfficial"
+    ],
+    "youtube": [
+     "UCckPYr9b_iVucz8ID1Q67sw"
+    ]
+   }
   },
   "Tesla, Inc.": {
    "title": "Tesla, Inc.",
@@ -4049,7 +10204,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Motors.svg/500px-Tesla_Motors.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
    "by": "Tesla",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q478214",
+   "also": {
+    "facebook": [
+     "100057777034735"
+    ],
+    "instagram": [
+     "teslamotors"
+    ],
+    "x": [
+     "Tesla"
+    ],
+    "youtube": [
+     "UC5WjFrtBdufl6CZojX3D8dQ"
+    ]
+   }
   },
   "Tfue": {
    "title": "Tfue",
@@ -4059,7 +10229,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Tfue_in_2026.jpg",
    "by": "Odablock Variety",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q61609160",
+   "also": {
+    "facebook": [
+     "Tfuegaming"
+    ],
+    "instagram": [
+     "tfue"
+    ],
+    "twitch": [
+     "Tfue"
+    ],
+    "x": [
+     "TTfue"
+    ],
+    "youtube": [
+     "UC9lSZSYpDDE18hoFA7YlBpw"
+    ]
+   }
   },
   "The Chainsmokers": {
    "title": "The Chainsmokers",
@@ -4069,12 +10257,51 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:The_Chainsmokers_2024_(cropped)_3.jpg",
    "by": "TechCrunch",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q7721993",
+   "also": {
+    "facebook": [
+     "thechainsmokers"
+    ],
+    "instagram": [
+     "thechainsmokers"
+    ],
+    "spotify": [
+     "69GGBxA162lTqCwzJG5jLp"
+    ],
+    "tiktok": [
+     "thechainsmokers"
+    ],
+    "x": [
+     "TheChainsmokers"
+    ],
+    "youtube": [
+     "UCq3Ci-h945sbEYXpVlw7rJg"
+    ]
+   }
   },
   "The Dodo (website)": {
    "title": "The Dodo (website)",
    "text": "The Dodo is an American online publisher focused on animals. The website was launched in 2014 by Izzie Lerer, the daughter of media executive Kenneth Lerer. The Dodo quickly became one of the most popular viral media publishers, thanks to its heavy focus on social media. It is headquartered in New York City.",
-   "link": "https://en.wikipedia.org/wiki/The_Dodo_(website)"
+   "link": "https://en.wikipedia.org/wiki/The_Dodo_(website)",
+   "item": "Q55635167",
+   "also": {
+    "facebook": [
+     "thedodosite"
+    ],
+    "instagram": [
+     "thedodo"
+    ],
+    "tiktok": [
+     "thedodo"
+    ],
+    "x": [
+     "dodo"
+    ],
+    "youtube": [
+     "UCINb0wqPz-A0dV9nARjJlOQ"
+    ]
+   }
   },
   "The Economist": {
    "title": "The Economist",
@@ -4083,7 +10310,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_Economist_Logo.svg/500px-The_Economist_Logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:The_Economist_Logo.svg",
    "by": "Unknown author Unknown author",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q180089",
+   "also": {
+    "facebook": [
+     "TheEconomist"
+    ],
+    "instagram": [
+     "theeconomist"
+    ],
+    "tiktok": [
+     "theeconomist"
+    ],
+    "youtube": [
+     "UC0p5jTq6Xx_DosDFxVXnWaQ"
+    ]
+   }
   },
   "The Neighbourhood": {
    "title": "The Neighbourhood",
@@ -4093,12 +10335,43 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:2018_RiP_-_The_Neighbourhood_-_by_2eight_-_8SC8869.jpg",
    "by": "Stefan Brending ( 2eight )",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q7753383",
+   "also": {
+    "facebook": [
+     "TheNeighbourhood"
+    ],
+    "instagram": [
+     "thenbhd"
+    ],
+    "spotify": [
+     "77SW9BnxLY8rJ0RciFqkHh"
+    ],
+    "x": [
+     "THENBHD",
+     "thenbhd"
+    ],
+    "youtube": [
+     "UCDAXusYwRJpiSP2CHnXnVnw"
+    ]
+   }
   },
   "The New York Times": {
    "title": "The New York Times",
    "text": "The New York Times (NYT) is a newspaper based in Manhattan, New York City. The New York Times covers domestic, national, and international news, and publishes opinion pieces and reviews. The Times is one of the longest-running newspapers in the United States and one of the country's newspapers of record.",
-   "link": "https://en.wikipedia.org/wiki/The_New_York_Times"
+   "link": "https://en.wikipedia.org/wiki/The_New_York_Times",
+   "item": "Q9684",
+   "also": {
+    "facebook": [
+     "nytimes"
+    ],
+    "instagram": [
+     "nytimes"
+    ],
+    "youtube": [
+     "UCqnbDFdCpuN8CMEg0VuEBqA"
+    ]
+   }
   },
   "The Ronettes": {
    "title": "The Ronettes",
@@ -4107,7 +10380,16 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_Ronettes.JPG/500px-The_Ronettes.JPG",
    "file": "https://commons.wikimedia.org/wiki/File:The_Ronettes.JPG",
    "by": "General Artists Corporation-GAC (management)-photographer-James Kriegsmann, New ",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q530886",
+   "also": {
+    "facebook": [
+     "TheRonettesMusic"
+    ],
+    "spotify": [
+     "7CyeXFnOrfC1N6z4naIpgo"
+    ]
+   }
   },
   "The Simpsons": {
    "title": "The Simpsons",
@@ -4116,7 +10398,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Simpsons_yellow_logo.svg/500px-The_Simpsons_yellow_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:The_Simpsons_yellow_logo.svg",
    "by": "20th Television Animation",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q886",
+   "also": {
+    "facebook": [
+     "TheSimpsons"
+    ],
+    "instagram": [
+     "thesimpsons"
+    ],
+    "x": [
+     "TheSimpsons"
+    ]
+   }
   },
   "The Walt Disney Company": {
    "title": "The Walt Disney Company",
@@ -4125,7 +10419,37 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/The_Walt_Disney_company_logo.svg/500px-The_Walt_Disney_company_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:The_Walt_Disney_company_logo.svg",
    "by": "Disney Enterprises, Inc.",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q7414",
+   "also": {
+    "facebook": [
+     "Disney"
+    ],
+    "instagram": [
+     "disney"
+    ],
+    "spotify": [
+     "3xvaSlT4xsyk6lY1ESOspO"
+    ],
+    "tiktok": [
+     "disney"
+    ],
+    "youtube": [
+     "UC0L4FNvqduCM49XPjb8dZHQ",
+     "UC_5niPa-d35gg88HaS7RrIw"
+    ]
+   },
+   "shows": [
+    {
+     "title": "Disney Insider",
+     "on": "Disney+"
+    },
+    {
+     "title": "One Day at Disney",
+     "on": "Disney+",
+     "link": "https://en.wikipedia.org/wiki/One_Day_at_Disney_(film)"
+    }
+   ]
   },
   "The Weeknd": {
    "title": "The Weeknd",
@@ -4135,7 +10459,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg",
    "by": "Brian Ziff",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q2121062",
+   "also": {
+    "facebook": [
+     "theweeknd"
+    ],
+    "instagram": [
+     "gene.hackerman",
+     "theweeknd"
+    ],
+    "spotify": [
+     "1Xyo4u8uXC1ZmMpatF05PJ"
+    ],
+    "tiktok": [
+     "theweeknd"
+    ],
+    "x": [
+     "theweeknd"
+    ],
+    "youtube": [
+     "UC0WP5P-ufpRfjbNrmOWwLBQ"
+    ]
+   }
   },
   "TheGrefg": {
    "title": "TheGrefg",
@@ -4145,12 +10491,50 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:TheGrefg_en_el_torneo_de_p%C3%A1del_de_Ibai_(2021).png",
    "by": "Original: TRESCO Derivative work: Artistosteles",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q63395208",
+   "also": {
+    "facebook": [
+     "TheGrefg"
+    ],
+    "instagram": [
+     "grefg_official"
+    ],
+    "tiktok": [
+     "thegrefg"
+    ],
+    "twitch": [
+     "TheGrefg"
+    ],
+    "x": [
+     "TheGrefg"
+    ],
+    "youtube": [
+     "UCCEmjNPpJYhGDgaEqeeA4HA"
+    ]
+   }
   },
   "TikTok": {
    "title": "TikTok",
    "text": "TikTok is a Chinese social networking service and short-form online video platform. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes. It can be accessed through a mobile app or through its website. Despite being a Chinese-made app, TikTok is blocked in mainland China and Hong Kong, with Douyin being available there instead. While TikTok and Douyin share a similar user interface, the platforms operate separately.",
-   "link": "https://en.wikipedia.org/wiki/TikTok"
+   "link": "https://en.wikipedia.org/wiki/TikTok",
+   "item": "Q48938223",
+   "also": {
+    "facebook": [
+     "tiktok",
+     "tiktokrussia"
+    ],
+    "youtube": [
+     "UChPd_WHrv3O-XAXXHLixs7g"
+    ]
+   },
+   "shows": [
+    {
+     "title": "The Hype House",
+     "on": "Netflix",
+     "link": "https://www.netflix.com/title/81341222"
+    }
+   ]
   },
   "TimTheTatman": {
    "title": "TimTheTatman",
@@ -4160,12 +10544,38 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:TimTheTatMan_at_Complexity_Launch_Event_2021.jpg",
    "by": "Electra",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q61789029",
+   "also": {
+    "instagram": [
+     "timthetatman"
+    ],
+    "twitch": [
+     "NfNf_Pumba",
+     "timthetatman"
+    ],
+    "x": [
+     "timthetatman"
+    ]
+   }
   },
   "Tom Clancy's Rainbow Six Siege": {
    "title": "Tom Clancy's Rainbow Six Siege",
    "text": "Tom Clancy's Rainbow Six Siege is a 2015 tactical shooter game developed by Ubisoft Montreal and published by Ubisoft. The game puts heavy emphasis on environmental destruction and cooperation between players. Each player assumes control of an attacker or a defender in different gameplay modes such as rescuing a hostage, defusing a bomb, or taking control of an objective within a room. The title has no campaign but features offline training modes that can be played solo.",
-   "link": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Rainbow_Six_Siege"
+   "link": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Rainbow_Six_Siege",
+   "item": "Q17183996",
+   "also": {
+    "twitch": [
+     "Rainbow6"
+    ],
+    "x": [
+     "R6esports",
+     "Rainbow6Game"
+    ],
+    "youtube": [
+     "UC0ah-ErQ_SR4c77irHZ6AMQ"
+    ]
+   }
   },
   "Tom Holland": {
    "title": "Tom Holland",
@@ -4175,7 +10585,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg",
    "by": "PhilipRomano",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q2023710",
+   "also": {
+    "facebook": [
+     "tomholland2013"
+    ],
+    "instagram": [
+     "tomholland2013"
+    ],
+    "tiktok": [
+     "realltomholland"
+    ],
+    "x": [
+     "TomHolland1996"
+    ]
+   }
   },
   "TommyInnit": {
    "title": "TommyInnit",
@@ -4185,17 +10610,56 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:HMX_3271_(53332035431)_(cropped).jpg",
    "by": "Harry Murphy/Web Summit",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q104589982",
+   "also": {
+    "instagram": [
+     "tommyinnit"
+    ],
+    "tiktok": [
+     "tommyinnit"
+    ],
+    "twitch": [
+     "tommyinnit"
+    ]
+   }
   },
   "Topper Guild": {
    "title": "Topper Guild",
    "text": "Topper Guild (born August 21, 2002) is an American YouTuber and social media personality. As of July 2026, he is the 20th-biggest YouTube channel in the world with 94.6 million subscribers.",
-   "link": "https://en.wikipedia.org/wiki/Topper_Guild"
+   "link": "https://en.wikipedia.org/wiki/Topper_Guild",
+   "item": "Q136428348",
+   "also": {
+    "youtube": [
+     "UCPuEAY09CtdTzFNWuqVZgDw"
+    ]
+   }
   },
   "Tottenham Hotspur F.C.": {
    "title": "Tottenham Hotspur F.C.",
    "text": "Tottenham Hotspur Football Club, commonly referred to as simply Tottenham or Spurs, is a professional football club based in Tottenham, North London, England. They compete in the Premier League, the top tier of English football. Since 2019, the club has played their home matches in the Tottenham Hotspur Stadium, which was built on the same site as their previous home, White Hart Lane, demolished in 2017.",
-   "link": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+   "link": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+   "item": "Q18741",
+   "also": {
+    "facebook": [
+     "TottenhamHotspur"
+    ],
+    "instagram": [
+     "spursofficial"
+    ],
+    "tiktok": [
+     "spursofficial"
+    ],
+    "twitch": [
+     "tottenhamhotspur"
+    ],
+    "x": [
+     "SpursOfficial"
+    ],
+    "youtube": [
+     "UCEg25rdRZXg32iwai6N6l0w"
+    ]
+   }
   },
   "Travis Scott": {
    "title": "Travis Scott",
@@ -4205,17 +10669,59 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano_(cropped).jpg",
    "by": "PhilipRomano",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q13605596",
+   "also": {
+    "facebook": [
+     "travisscottlaflame"
+    ],
+    "instagram": [
+     "travisscott"
+    ],
+    "spotify": [
+     "0Y5tJX1MQlPlqiwlOH1tJY"
+    ],
+    "x": [
+     "trvisXX"
+    ],
+    "youtube": [
+     "UCtxdfwb9wfkoGocVUAJ-Bmg"
+    ]
+   }
   },
   "Tubbo": {
    "title": "Tubbo",
-   "text": "Tobias James Smith (born 23 December 2003), known online as Tubbo, is a British online streamer and YouTuber. His content focuses primarily on the video game Minecraft. He is known for his time on the Dream SMP, an invitation-only survival multiplayer (SMP) Minecraft server. As of July 2026, he has 5.2 million followers on Twitch, making him its 48th-most-followed streamer. He was nominated for Best Minecraft streamer at the Streamer Awards in 2021, 2022, 2023 and 2025.",
+   "text": "Tobias James Smith (born 23 December 2003), known online as Tubbo, is a British online streamer and YouTuber. His content focuses primarily on the video game Minecraft. He is known for his time on the Dream SMP, an invitation-only survival multiplayer (SMP) Minecraft server. As of December 2026, he has 5.2 million followers on Twitch, making him its 48th-most-followed streamer. He was nominated for Best Minecraft streamer at the Streamer Awards in 2021, 2022, 2023 and 2025.",
    "link": "https://en.wikipedia.org/wiki/Tubbo",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tubbo_by_Gage_Skidmore.jpg/500px-Tubbo_by_Gage_Skidmore.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Tubbo_by_Gage_Skidmore.jpg",
    "by": "Gage Skidmore",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q108688199",
+   "also": {
+    "instagram": [
+     "tubbolive"
+    ],
+    "spotify": [
+     "4B1kkhDbhSyiS3VDgbKV2T"
+    ],
+    "tiktok": [
+     "tubbolive"
+    ],
+    "twitch": [
+     "Tubbo",
+     "tubbolive"
+    ],
+    "x": [
+     "TubboLive",
+     "TubboTWO"
+    ],
+    "youtube": [
+     "UCAz5JW1_oryewk0eR-eP7Bw",
+     "UCciaY1iXR8udqTAxfRn-ffg"
+    ]
+   }
   },
   "Twitter": {
    "title": "X (social network)",
@@ -4224,7 +10730,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/X_%28formerly_Twitter%29_logo_late_2025.svg/500px-X_%28formerly_Twitter%29_logo_late_2025.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:X_(formerly_Twitter)_logo_late_2025.svg",
    "by": "X Corp.",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q918",
+   "also": {
+    "facebook": [
+     "TwitterInc"
+    ],
+    "instagram": [
+     "x"
+    ],
+    "tiktok": [
+     "twitter"
+    ],
+    "youtube": [
+     "UCpg-U3_G3ZVck6QO6uhW_OA"
+    ]
+   }
   },
   "Tyler1": {
    "title": "Tyler1",
@@ -4234,7 +10755,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Tyler1Portrait2026-2_(cropped).png",
    "by": "Ruddy",
    "license": "CC BY 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/4.0",
+   "item": "Q56486675",
+   "also": {
+    "facebook": [
+     "loltyler1"
+    ],
+    "instagram": [
+     "tyler1_alpha"
+    ],
+    "twitch": [
+     "loltyler1"
+    ],
+    "x": [
+     "loltyler1"
+    ],
+    "youtube": [
+     "UCwV_0HmQkRrTcrReaMxPeDw"
+    ]
+   }
   },
   "UEFA Champions League": {
    "title": "UEFA Champions League",
@@ -4243,7 +10782,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/500px-UEFA_Champions_League.svg.png",
    "file": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
    "by": "UEFA",
-   "license": "PD"
+   "license": "PD",
+   "item": "Q18756",
+   "also": {
+    "facebook": [
+     "uefachampionsleague"
+    ],
+    "instagram": [
+     "championsleague"
+    ],
+    "tiktok": [
+     "championsleague"
+    ]
+   }
   },
   "Ultimate Fighting Championship": {
    "title": "Ultimate Fighting Championship",
@@ -4252,7 +10803,25 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/500px-UFC_Logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:UFC_Logo.svg",
    "by": "UFC",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q186471",
+   "also": {
+    "facebook": [
+     "UFC"
+    ],
+    "instagram": [
+     "ufc"
+    ],
+    "tiktok": [
+     "ufc"
+    ],
+    "twitch": [
+     "ufc"
+    ],
+    "youtube": [
+     "UCvgfXK4nTYKudb0rFR6noLA"
+    ]
+   }
   },
   "Urvashi Rautela": {
    "title": "Urvashi Rautela",
@@ -4262,7 +10831,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Urvashi_Rautela_at_Miss_Universe_India_2026.jpg",
    "by": "Vikas Tanwar",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q7901587",
+   "also": {
+    "facebook": [
+     "ImUrvashiRautela"
+    ],
+    "instagram": [
+     "urvashirautela"
+    ],
+    "spotify": [
+     "1XXWItEn94D2cNXBX3j7wf"
+    ],
+    "x": [
+     "UrvashiRautela"
+    ],
+    "youtube": [
+     "UCreLQqwkwGhzk__hkCHUJIA"
+    ]
+   }
   },
   "Usher (musician)": {
    "title": "Usher (musician)",
@@ -4271,7 +10858,25 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Usher_Milan_2026.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Usher_Milan_2026.jpg",
    "by": "US Embassy Italy",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q165911",
+   "also": {
+    "facebook": [
+     "usher"
+    ],
+    "instagram": [
+     "usher"
+    ],
+    "spotify": [
+     "23zg3TcAtWQy7J6upgbUnj"
+    ],
+    "tiktok": [
+     "usher"
+    ],
+    "x": [
+     "Usher"
+    ]
+   }
   },
   "V (singer)": {
    "title": "V (singer)",
@@ -4281,7 +10886,16 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_04.jpg",
    "by": "티비텐",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q18388296",
+   "also": {
+    "instagram": [
+     "thv"
+    ],
+    "spotify": [
+     "3JsHnjpbhX4SnySpvpa9DK"
+    ]
+   }
   },
   "Valorant": {
    "title": "Valorant",
@@ -4290,12 +10904,42 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Valorant_logo_-_pink_color_version.svg/500px-Valorant_logo_-_pink_color_version.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Valorant_logo_-_pink_color_version.svg",
    "by": "Riot Games",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q86919275",
+   "also": {
+    "facebook": [
+     "103808897687593"
+    ],
+    "instagram": [
+     "playvalorantofficial"
+    ],
+    "twitch": [
+     "valorant"
+    ],
+    "x": [
+     "PlayVALORANT"
+    ]
+   }
   },
   "Vegetta777": {
    "title": "Vegetta777",
    "text": "Samuel de Luque Batuecas (born 12 April 1989), known online as Vegetta777, is a Spanish gaming YouTuber known for his videos about different games and variety of content. He currently lives in Andorra.",
-   "link": "https://en.wikipedia.org/wiki/Vegetta777"
+   "link": "https://en.wikipedia.org/wiki/Vegetta777",
+   "item": "Q63383300",
+   "also": {
+    "facebook": [
+     "Vegetta777paginaoficial"
+    ],
+    "instagram": [
+     "vegetta777"
+    ],
+    "x": [
+     "vegetta777"
+    ],
+    "youtube": [
+     "UCam8T03EOFBsNdR0thrFHdQ"
+    ]
+   }
   },
   "Victoria's Secret": {
    "title": "Victoria's Secret",
@@ -4305,7 +10949,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Victoria%27s_Secret_Store_9,_722_Lexington_Ave,_New_York,_NY_10022,_USA_-_Dec_2012.JPG",
    "by": "WestportWiki",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q332477",
+   "also": {
+    "facebook": [
+     "victoriassecret"
+    ],
+    "instagram": [
+     "victoriassecret"
+    ],
+    "tiktok": [
+     "victoriassecret"
+    ],
+    "x": [
+     "VictoriaSport",
+     "VictoriasSecret"
+    ],
+    "youtube": [
+     "UChWXY0e-HUhoXZZ_2GlvojQ"
+    ]
+   }
   },
   "Vin Diesel": {
    "title": "Vin Diesel",
@@ -4315,7 +10978,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg",
    "by": "Gage Skidmore",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q178166",
+   "also": {
+    "facebook": [
+     "VinDiesel"
+    ],
+    "instagram": [
+     "vindiesel"
+    ],
+    "spotify": [
+     "3dtkct6MUrKfxCUWLgnGAD"
+    ],
+    "x": [
+     "vindiesel"
+    ]
+   }
   },
   "Vinícius Júnior": {
    "title": "Vinícius Júnior",
@@ -4325,7 +11003,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
    "by": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q28973866",
+   "also": {
+    "facebook": [
+     "viniiciusjunior11"
+    ],
+    "instagram": [
+     "vinijr"
+    ],
+    "tiktok": [
+     "vinijr"
+    ],
+    "x": [
+     "vinijr"
+    ],
+    "youtube": [
+     "UCMWk5KfRcscl-Gl-csepzfQ"
+    ]
+   }
   },
   "Virat Kohli": {
    "title": "Virat Kohli",
@@ -4335,7 +11031,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg",
    "by": "Prime Minister's Office",
    "license": "GODL-India",
-   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "item": "Q213854",
+   "also": {
+    "facebook": [
+     "virat.kohli"
+    ],
+    "instagram": [
+     "virat.kohli"
+    ],
+    "x": [
+     "imVkohli"
+    ]
+   }
   },
   "Virginia Fonseca": {
    "title": "Virginia Fonseca",
@@ -4345,7 +11053,19 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS.jpg",
    "by": "Edilson Rodrigues/Agência Senado",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q61298033",
+   "also": {
+    "instagram": [
+     "virginia"
+    ],
+    "x": [
+     "virgfonseca"
+    ],
+    "youtube": [
+     "UCsaB2VrLZrtGbum6Eo0ClbA"
+    ]
+   }
   },
   "Vlad A4": {
    "title": "Vlad A4",
@@ -4355,12 +11075,33 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4_%D0%91%D1%83%D0%BC%D0%B0%D0%B3%D0%B0_(3)_%D0%BD%D0%B0_VK_Fest_5_(cropped).jpg",
    "by": "Okras",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q99375148",
+   "also": {
+    "instagram": [
+     "a4omg"
+    ],
+    "spotify": [
+     "2NpXFkL1eQ5TmeyJq6AdmR"
+    ],
+    "tiktok": [
+     "a4omg"
+    ],
+    "youtube": [
+     "UC2tsySbe9TNrI-xh2lximHA"
+    ]
+   }
   },
   "Vlad and Niki": {
    "title": "Vlad and Niki",
    "text": "Vlad and Niki is a YouTube channel featuring Russian–American siblings Vlad Vashketov (born February 26, 2013), Niki Vashketov (born June 4, 2015), Chris Vashketov (born September 11, 2019), and Alice Vashketova (born January 1, 2022). Sergey Vashketov and Victoria Vashketova, emigrated from Moscow, Russia and run 21 YouTube channels in 18 languages. The kids reside in Miami and occasionally in Dubai.",
-   "link": "https://en.wikipedia.org/wiki/Vlad_and_Niki"
+   "link": "https://en.wikipedia.org/wiki/Vlad_and_Niki",
+   "item": "Q104817019",
+   "also": {
+    "youtube": [
+     "UCvlE5gTbOvjiolFlEm-c_Ow"
+    ]
+   }
   },
   "WWE": {
    "title": "WWE",
@@ -4369,7 +11110,26 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/WWE_official_logo.svg/500px-WWE_official_logo.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:WWE_official_logo.svg",
    "by": "WWE/John Lefteratos",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q35339",
+   "also": {
+    "facebook": [
+     "WWE"
+    ],
+    "instagram": [
+     "wwe"
+    ],
+    "tiktok": [
+     "wwe"
+    ],
+    "x": [
+     "WWE",
+     "WWEUniverse"
+    ],
+    "youtube": [
+     "UCJ5v_MCY6GNUBTO8-D3XoAg"
+    ]
+   }
   },
   "Wham!": {
    "title": "Wham!",
@@ -4378,7 +11138,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Wham_in_1984_2.jpg/500px-Wham_in_1984_2.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Wham_in_1984_2.jpg",
    "by": "Chris Craymer / Epic Records",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q744087",
+   "also": {
+    "facebook": [
+     "Wham"
+    ],
+    "instagram": [
+     "theedge__ofheaven"
+    ],
+    "spotify": [
+     "5lpH0xAS4fVfLkACg9DAuM"
+    ],
+    "youtube": [
+     "UCT41vlFeZ_asAUCY7BOiJVQ"
+    ]
+   }
   },
   "Wilbur Soot": {
    "title": "Wilbur Soot",
@@ -4388,7 +11163,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Wilbur_Soot_(cropped)_2.png",
    "by": "iHeartRadioCA",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q105750263",
+   "also": {
+    "facebook": [
+     "soothouse",
+     "wilbursootofficial"
+    ],
+    "instagram": [
+     "wilbursoot"
+    ],
+    "spotify": [
+     "2XzXLjXRSeFtsic4ieyLJy"
+    ],
+    "twitch": [
+     "wilbursoot"
+    ],
+    "youtube": [
+     "UC1n_PfsVqxllCcnMPlxBIjw",
+     "UCU4dU07ZfRopBQroeYdpWIA"
+    ]
+   }
   },
   "Will Smith": {
    "title": "Will Smith",
@@ -4398,7 +11193,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg",
    "by": "TechCrunch",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q40096",
+   "also": {
+    "facebook": [
+     "WillSmith"
+    ],
+    "instagram": [
+     "willsmith"
+    ],
+    "spotify": [
+     "41qil2VaGbD194gaEcmmyx"
+    ],
+    "tiktok": [
+     "willsmith"
+    ],
+    "youtube": [
+     "UCHR5uCAuIDNbLfPLJcdScZw",
+     "UCKuHFYu3smtrl2AwwMOXOlg"
+    ]
+   }
   },
   "Wiz Khalifa": {
    "title": "Wiz Khalifa",
@@ -4408,7 +11222,29 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Wiz_Khalifa_2023.jpg",
    "by": "Rickmunroe01",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q117139",
+   "also": {
+    "facebook": [
+     "WizKhalifa"
+    ],
+    "instagram": [
+     "wizkhalifa"
+    ],
+    "spotify": [
+     "137W8MRPWKqSmrBGDBFSop"
+    ],
+    "tiktok": [
+     "wizkhalifa"
+    ],
+    "x": [
+     "wizkhalifa"
+    ],
+    "youtube": [
+     "UC3QmG1Jn9cE5fTMt14DLuZw",
+     "UCVp3nfGRxmMadNDuVbJSk8A"
+    ]
+   }
   },
   "XQc": {
    "title": "XQc",
@@ -4418,7 +11254,27 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:XQc_July_4_2023.jpg",
    "by": "Esfand",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q50716407",
+   "also": {
+    "facebook": [
+     "RealxQc",
+     "xqcow"
+    ],
+    "instagram": [
+     "xqcow1"
+    ],
+    "spotify": [
+     "0tlhmpqqHu5OnaN2oHGSNq",
+     "1bsUdcbzAc7l39suh6109D"
+    ],
+    "twitch": [
+     "xQc"
+    ],
+    "x": [
+     "xQc"
+    ]
+   }
   },
   "Xbox": {
    "title": "Xbox",
@@ -4427,7 +11283,22 @@ window.BIG_ABOUT = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/XBOX_logo_%282026%29.png",
    "file": "https://commons.wikimedia.org/wiki/File:XBOX_logo_(2026).png",
    "by": "Microsoft",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q15281614",
+   "also": {
+    "facebook": [
+     "xbox"
+    ],
+    "instagram": [
+     "xbox"
+    ],
+    "tiktok": [
+     "xbox"
+    ],
+    "youtube": [
+     "UCjBp_7RuDBUYbd1LegWEJ8g"
+    ]
+   }
   },
   "Xinhua News Agency": {
    "title": "Xinhua News Agency",
@@ -4437,12 +11308,41 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Main_Building_of_Xinhua_News_Agency.jpg",
    "by": "Charlie fong",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q204839",
+   "also": {
+    "instagram": [
+     "chinaxinhuanews"
+    ],
+    "x": [
+     "XHNews",
+     "XinhuaChinese"
+    ],
+    "youtube": [
+     "UCHBDXQDmqnaqIEPdEapEFVQ",
+     "UClQX249svALik-k4fiWoJgQ"
+    ]
+   }
   },
   "Yash Raj Films": {
    "title": "Yash Raj Films",
    "text": "Yash Raj Films is an Indian film production and distribution company founded by filmmaker Yash Chopra in 1970. Since 2012, it has been led by his son Aditya Chopra. The company primarily produces and distributes Hindi films and has played a significant role in shaping the Hindi film industry.",
-   "link": "https://en.wikipedia.org/wiki/Yash_Raj_Films"
+   "link": "https://en.wikipedia.org/wiki/Yash_Raj_Films",
+   "item": "Q1696916",
+   "also": {
+    "facebook": [
+     "yrf"
+    ],
+    "instagram": [
+     "yrf"
+    ],
+    "x": [
+     "yrf"
+    ],
+    "youtube": [
+     "UCbTLwN10NoCU4WDzLf1JMOA"
+    ]
+   }
   },
   "Yogi Adityanath": {
    "title": "Yogi Adityanath",
@@ -4452,7 +11352,22 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Yogi_Adityanath_2026.jpg",
    "by": "Prime Minister's Office",
    "license": "GODL-India",
-   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+   "licenseLink": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "item": "Q4683097",
+   "also": {
+    "facebook": [
+     "MYogiAdityanath"
+    ],
+    "instagram": [
+     "myogi_adityanath"
+    ],
+    "x": [
+     "myogiadityanath"
+    ],
+    "youtube": [
+     "UCLbKTE8DJz-Yay2WqtQg65Q"
+    ]
+   }
   },
   "YouTube": {
    "title": "YouTube",
@@ -4461,7 +11376,19 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png/500px-Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png",
    "file": "https://commons.wikimedia.org/wiki/File:Youtube_interface,_showing_search_results_of_Burger_Recipe.png",
    "by": "Lyles BBQ, Smile and Learn - English, The Flat Top King (previous screenshot: yu",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q866",
+   "also": {
+    "facebook": [
+     "youtube"
+    ],
+    "instagram": [
+     "youtube"
+    ],
+    "tiktok": [
+     "youtube"
+    ]
+   }
   },
   "Younes Zarou": {
    "title": "Younes Zarou",
@@ -4471,7 +11398,20 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Younes_Zarou_in_2022.jpg",
    "by": "Xbox México",
    "license": "CC BY 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/3.0",
+   "item": "Q100409384",
+   "also": {
+    "instagram": [
+     "youneszarou"
+    ],
+    "tiktok": [
+     "youneszar",
+     "youneszarou"
+    ],
+    "youtube": [
+     "UClR74BSOFXxMOKtuaaPu91Q"
+    ]
+   }
   },
   "Zach King": {
    "title": "Zach King",
@@ -4481,7 +11421,26 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Zach_King_Photo.jpg",
    "by": "Muhammad Ali Khalid",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q15734051",
+   "also": {
+    "facebook": [
+     "ZachKingVine"
+    ],
+    "instagram": [
+     "zachking"
+    ],
+    "tiktok": [
+     "zachking"
+    ],
+    "x": [
+     "zachking"
+    ],
+    "youtube": [
+     "UCq8DICunczvLuJJq414110A",
+     "UCz1QsQ8muaV49t_7SqR4CLw"
+    ]
+   }
   },
   "Zara (retailer)": {
    "title": "Zara (retailer)",
@@ -4491,17 +11450,58 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Zara_Storefront_(48155639387).jpg",
    "by": "Ajay Suresh from New York, NY, USA",
    "license": "CC BY 2.0",
-   "licenseLink": "https://creativecommons.org/licenses/by/2.0"
+   "licenseLink": "https://creativecommons.org/licenses/by/2.0",
+   "item": "Q147662",
+   "also": {
+    "facebook": [
+     "zara"
+    ],
+    "instagram": [
+     "zara"
+    ],
+    "tiktok": [
+     "zara"
+    ],
+    "x": [
+     "ZARA",
+     "ZARA_Care"
+    ],
+    "youtube": [
+     "UCa8RD6FJLllG4nBskvhOGZw"
+    ]
+   }
   },
   "Zara Larsson": {
    "title": "Zara Larsson",
-   "text": "Zara Maria Larsson (born 16 December 1997) is a Swedish singer and songwriter. She rose to prominence in Sweden in 2008 after winning the second season of Talang. Larsson signed with Ten Music Group in 2012 and released her debut EP, Introducing, in 2013. Its single \"Uncover\" topped the charts only in Sweden and Norway. Her debut studio album, 1 (2014), produced the Swedish top-ten singles \"Carry You Home\" and \"Rooftop\".",
+   "text": "Zara Maria Larsson (born 16 December 1997) is a Swedish singer and songwriter. She rose to prominence in Sweden in 2008 after winning the second season of Talang. Larsson signed with Ten Music Group in 2012 and released her debut EP, Introducing, in 2013. Its single \"Uncover\" topped the charts in Sweden and Norway. Her debut studio album, 1 (2014), produced the Swedish top-ten singles \"Carry You Home\" and \"Rooftop\".",
    "link": "https://en.wikipedia.org/wiki/Zara_Larsson",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Zara_Larsson_Midnight_Sun_European_Tour_%28cropped%29_%28cropped%29.jpg/500px-Zara_Larsson_Midnight_Sun_European_Tour_%28cropped%29_%28cropped%29.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Zara_Larsson_Midnight_Sun_European_Tour_(cropped)_(cropped).jpg",
    "by": "Hellomoto100",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q4177928",
+   "also": {
+    "facebook": [
+     "ZaraLarsson"
+    ],
+    "instagram": [
+     "zaralarsson"
+    ],
+    "spotify": [
+     "1Xylc3o4UrD53lo9CvFvVg"
+    ],
+    "tiktok": [
+     "zaralarsson"
+    ],
+    "x": [
+     "zaralarsson"
+    ],
+    "youtube": [
+     "UC6MfFxrAK-e4HcgJROvDJDg",
+     "UCjNRJBlxvvS0UXAT2Ack-QQ"
+    ]
+   }
   },
   "Zayn Malik": {
    "title": "Zayn Malik",
@@ -4511,12 +11511,49 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Zayn_Wiki_(cropped).jpg",
    "by": "First Access Entertainment",
    "license": "CC BY-SA 3.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/3.0",
+   "item": "Q3626950",
+   "also": {
+    "facebook": [
+     "zayn"
+    ],
+    "instagram": [
+     "zayn"
+    ],
+    "spotify": [
+     "5ZsFI1h6hIdQRw2ti0hz81"
+    ],
+    "tiktok": [
+     "zayn"
+    ],
+    "x": [
+     "zaynmalik"
+    ],
+    "youtube": [
+     "UC3PdiRW5dUA4V70ueeR1eHA",
+     "UCy5FUarBYUHFpPtYVuvzgcA"
+    ]
+   }
   },
   "Zee Music Company": {
    "title": "Zee Music Company",
    "text": "Zee Music Company (ZMC) is an Indian record label and music-publishing business owned by Zee Entertainment Enterprises (ZEEL). It was launched on 31 March 2014 to acquire, publish, license and distribute film and non-film music.",
-   "link": "https://en.wikipedia.org/wiki/Zee_Music_Company"
+   "link": "https://en.wikipedia.org/wiki/Zee_Music_Company",
+   "item": "Q30635399",
+   "also": {
+    "facebook": [
+     "zeemusiccompany"
+    ],
+    "instagram": [
+     "zeemusiccompany"
+    ],
+    "x": [
+     "ZeeMusicCompany"
+    ],
+    "youtube": [
+     "UCFFbwnve3yF62-tVXkTyHqg"
+    ]
+   }
   },
   "Zee TV": {
    "title": "Zee TV",
@@ -4525,7 +11562,22 @@ window.BIG_ABOUT = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Zee_TV_2025.svg/500px-Zee_TV_2025.svg.png",
    "file": "https://commons.wikimedia.org/wiki/File:Zee_TV_2025.svg",
    "by": "Zee Entertainment Enterprises",
-   "license": "Public domain"
+   "license": "Public domain",
+   "item": "Q2044826",
+   "also": {
+    "facebook": [
+     "ZeeTvIndia"
+    ],
+    "instagram": [
+     "zeetv"
+    ],
+    "x": [
+     "ZeeTV"
+    ],
+    "youtube": [
+     "UCppHT7SZKKvar4Oc9J4oljQ"
+    ]
+   }
   },
   "Zendaya": {
    "title": "Zendaya",
@@ -4535,7 +11587,25 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
    "by": "PhilipRomano",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q189489",
+   "also": {
+    "facebook": [
+     "Zendaya"
+    ],
+    "instagram": [
+     "zendaya"
+    ],
+    "spotify": [
+     "6sCbFbEjbYepqswM1vWjjs"
+    ],
+    "x": [
+     "Zendaya"
+    ],
+    "youtube": [
+     "UCKjrT7t9h6GsSkzhFe0ccDA"
+    ]
+   }
   },
   "Zlatan Ibrahimović": {
    "title": "Zlatan Ibrahimović",
@@ -4545,7 +11615,23 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg",
    "by": "Colleen Sturtevant",
    "license": "CC BY-SA 4.0",
-   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0"
+   "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0",
+   "item": "Q46896",
+   "also": {
+    "facebook": [
+     "ZlatanIbrahimovic"
+    ],
+    "instagram": [
+     "zlatan"
+    ],
+    "tiktok": [
+     "zlatanibrahimovic"
+    ],
+    "x": [
+     "Ibra_official"
+    ]
+   }
   }
- }
+ },
+ "shows": {}
 };
