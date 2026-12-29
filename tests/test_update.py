@@ -39,7 +39,18 @@ class Service:
         for part, what in self.broken.items():
             if part in url and isinstance(what, int):
                 return what, None
-        if "googleapis" in url:
+        if "googleapis" in url and "/search?" in url:
+            assert headers == {"X-Goog-Api-Key": "yt-key"}
+            channel = url.split("channelId=")[1].split("&")[0]
+            reply = {"items": [{"id": {"videoId": f"{channel[-4:]}v{n}"}} for n in range(3)]}
+        elif "googleapis" in url and "/videos?" in url:
+            ids = url.split("id=")[1].split("&")[0].split("%2C")
+            assert len(ids) <= 50
+            # The second video has the most views. The third has even more, but belongs to another channel.
+            reply = {"items": [{"id": v, "snippet": {"title": "Video " + v, "channelId": next(a["id"] for a in PEOPLE["youtube"] if a["id"].endswith(v[:4])) if v[-1] != "2" else "other",
+                                                     "thumbnails": {"medium": {"url": "https://i.ytimg.com/vi/" + v + "/mqdefault.jpg"}}},
+                                "statistics": {"viewCount": str(1000 * (int(v[-1]) + 1))}} for v in ids]}
+        elif "googleapis" in url:
             assert headers == {"X-Goog-Api-Key": "yt-key"}
             reply = {"items": [{"id": a["id"], "snippet": {"title": a["name"]}, "statistics": {"subscriberCount": str(1000 + i), "viewCount": str(900000 + i), "hiddenSubscriberCount": False}} for i, a in enumerate(PEOPLE["youtube"]) if a["id"] in url]}
             assert len(reply["items"]) <= 50
@@ -60,12 +71,71 @@ class Service:
         return 200, reply
 
 
-def run(data=None, service=None, now=NOW, everything=False, keys=KEYS, history=None):
+def run(data=None, service=None, now=NOW, everything=False, keys=KEYS, history=None, tops=None):
     service = service or Service()
-    return big.update(data or {}, PEOPLE, keys, now, everything, service, lambda s: None, history), service
+    return big.update(data or {}, PEOPLE, keys, now, everything, service, lambda s: None, history, tops), service
+
+
+def song(name, plays, code="4uLU6hMCjMI75M1A2tKUQC"):
+    return {"track": {"name": name, "playcount": plays, "id": code, "albumOfTrack": {"coverArt": {"sources": [{"url": "https://i.scdn.co/image/" + name}]}}}}
 
 
 class Tests(unittest.TestCase):
+    def test_most_viewed_videos(self):
+        tops = {}
+        data, service = run(tops=tops)
+        searches = [c for c in service.calls if "/search?" in c]
+        self.assertEqual(len(searches), big.SEARCHES)
+        self.assertTrue(all("order=viewCount" in c and "type=video" in c for c in searches))
+        first = data["youtube"]["list"][0]["id"]
+        video = first[-4:] + "v1"
+        self.assertEqual(tops["youtube"][first], {"title": "Video " + video, "count": 2000, "url": "https://www.youtube.com/watch?v=" + video,
+                                                  "pic": "https://i.ytimg.com/vi/" + video + "/mqdefault.jpg", "at": "2026-12-27T05:17+00:00"})
+        # The next days do the rest, and after that nothing until a week has passed.
+        for day in (1, 2):
+            data, service = run(data, now=NOW + timedelta(days=day), tops=tops)
+        self.assertEqual((len(tops["youtube"]), len([c for c in service.calls if "/search?" in c])), (100, 10))
+        data, service = run(data, now=NOW + timedelta(days=3), tops=tops)
+        self.assertEqual(len([c for c in service.calls if "/search?" in c]), 0)
+        data, service = run(data, now=NOW + timedelta(days=7), tops=tops)
+        self.assertEqual(len([c for c in service.calls if "/search?" in c]), big.SEARCHES)
+
+    def test_most_viewed_trouble_never_hurts_the_list(self):
+        for part in ("/search?", "/videos?"):
+            tops = {"youtube": {}}
+            data, service = run(service=Service({part: 403}), tops=tops)
+            self.assertEqual((len(data["youtube"]["list"]), data["youtube"]["failed"], tops["youtube"]), (100, False, {}))
+            self.assertLessEqual(len([c for c in service.calls if "/search?" in c]), 1 if part == "/search?" else big.SEARCHES)
+
+    def test_old_tops_go(self):
+        tops = {}
+        data, _ = run(tops=tops)
+        gone = {"title": "x", "count": 5, "url": "https://www.youtube.com/watch?v=x", "at": "2026-12-27T05:17+00:00"}
+        tops["youtube"]["not-in-the-list"] = dict(gone)
+        run(data, Service({"/search?": 403}), now=NOW + timedelta(days=27), tops=tops)
+        self.assertEqual(len(tops["youtube"]), big.SEARCHES)
+        run(data, Service({"/search?": 403}), now=NOW + timedelta(days=29), tops=tops)
+        self.assertEqual(tops["youtube"], {})
+
+    def test_most_played_song(self):
+        many = {"data": {"discography": {"topTracks": [song("Small", 5), song("Big <b>", "900"), song("No number", "9.9M"), song("Bad code", 9999, "../x"), {"track": None}, 7]}}}
+        self.assertEqual(big.top_song(many), {"title": "Big <b>", "count": 900, "url": "https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC", "pic": "https://i.scdn.co/image/Big <b>"})
+        for nothing in ({}, {"data": {"discography": {"topTracks": "none"}}}, {"data": {"discography": {"topTracks": []}}}):
+            self.assertIsNone(big.top_song(nothing))
+        tops = {}
+        data, _ = run(service=Service({"spotify/artist": lambda reply: reply["data"].update(discography={"topTracks": [song("Hit", 12345)]})}), tops=tops)
+        self.assertEqual(len(tops["spotify"]), 100)
+        self.assertEqual(tops["spotify"][data["spotify"]["list"][0]["id"]]["title"], "Hit")
+        self.assertTrue(all("top" not in a for a in data["spotify"]["list"]))
+
+    def test_tops_file(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "top.js"
+            self.assertEqual(big.read_tops(path), {})
+            tops = {"youtube": {"a": {"title": "</script> é", "count": 5}}}
+            big.save_tops(tops, path)
+            self.assertNotIn("</script>", path.read_text(encoding="utf-8"))
+            self.assertEqual(big.read_tops(path), tops)
     def test_all_good(self):
         data, service = run()
         for p in big.ORDER:

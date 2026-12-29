@@ -52,6 +52,20 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
   2026, starring Alan and Alex Stokes).
 - We tried other ways first: asking for "cast member" gave hundreds of old films, and the film databases do not know most YouTubers.
 
+## Most viewed video and most played song (29 December 2026)
+- YouTube: `search.list` with the channel ID, `order=viewCount`, `type=video`. Since June 2026 searches have their own allowance of
+  100 a day (1 each), apart from the 10,000 units. We look at the first 5 videos, ask `videos.list` for their real view counts, and
+  take the highest one that says itself that it belongs to the channel. YouTube does not promise that the search is complete, so
+  the page says where the answer comes from. Kept 28 days at most (YouTube allows 30), refreshed weekly.
+- Spotify: SociaVault's `spotify/artist` answer has `data.discography.topTracks` with a `playcount` per song. We take the highest.
+  It is Spotify's own list of the artist's popular songs (about ten), so a very old hit could be missing. No extra credits.
+- Not built yet, waiting for Dad's yes (about 100 credits a week each): TikTok (`tiktok/videos` with `sort_by=popular`), X
+  (`twitter/user-tweets`, about 100 popular posts with view counts, only newer posts have views), Twitch (`twitch/user/videos` with
+  `sort_by=VIEWS`; old live streams are deleted, so clips through Twitch's own free API would be more honest, but need a new key).
+- Not possible: Instagram and Facebook only give the latest 10 or so posts per credit, with no "most viewed" order.
+- All of this was read in the services' manuals on 29 December 2026. The keys only live at GitHub, so the first real answers
+  come from the robot.
+
 ## Say a number (28 December 2026)
 - Tool: vosk-browser 0.0.8 (Apache 2.0) with `vosk-model-small-en-us-0.15` from alphacephei.com. Together about 47 MB. The sound stays on the phone.
 - `get-files.sh` downloads them when the website is made, and refuses a file that is not exactly the one we checked.

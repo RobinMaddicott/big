@@ -18,6 +18,11 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   Disney+ and Apple TV. It never matches on a name: everything hangs on the same checked page. Accounts and most shows come from
   Wikidata (free). A show Wikidata misses is added by hand as `"shows"` in `accounts.json`, only after reading the service's own page.
   Isaac asked for this on 29 December 2026.
+- **Most viewed video / most played song** (inside Learn more, with its thumbnail). YouTube: the official API's search, free, but only
+  100 searches a day, so the robot does 45 channels a run and each channel again after a week. Spotify: the song with the most plays
+  in the artist's popular list, which comes with the weekly answer we already pay for. Isaac also wants TikTok, X and Twitch
+  (29 December 2026): that costs about 300 credits a week more, so **Dad must say yes first**. Instagram and Facebook cannot give
+  an honest "most viewed ever", so they stay out.
 - **Say a number** uses Vosk, a listener that works on the device itself: free, no key, the sound goes nowhere. 47 MB, downloaded once
   and only after asking. Do not go back to the browser's own speech recognition: it went deaf in Isaac's iPhone app (WebKit bug
   321436). The microphone stays on for two minutes on purpose. When listening fails, a number box appears.
@@ -33,7 +38,8 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | --- | --- |
 | `index.html` | The whole page: look and code |
 | `accounts.json` | The accounts we compare on each platform |
-| `update.py` | Gets the numbers and writes `data.json` and `data.js` |
+| `update.py` | Gets the numbers and writes `data.json` and `data.js`, and the most viewed videos and most played songs in `top.js` |
+| `top.js` | The most viewed video per YouTube channel and most played song per Spotify artist. Loaded when somebody presses Learn more |
 | `about.py` | Gets the Learn more descriptions and pictures from Wikipedia, and the other accounts and shows for "Also on" from Wikidata (all free), and writes `about.js`, once a week or when somebody new is on a list |
 | `about.js` | The descriptions. Loaded when somebody presses Learn more |
 | `data.json`, `data.js` | The lists. `data.js` is the same data, for opening the page by double-click |
@@ -53,4 +59,4 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - Start extras: none
 - Close extras: none
 - GitHub: `RobinMaddicott/big` (public). One branch per task, PR, Isaac tests and merges. Only
-  the daily robot saves `data.json`, `data.js`, `about.js` and `history.js` straight to `main`.
+  the daily robot saves `data.json`, `data.js`, `about.js`, `history.js` and `top.js` straight to `main`.
