@@ -1,6 +1,6 @@
 window.BIG_DATA = {
  "youtube": {
-  "updated": "2026-12-28T15:31:43+00:00",
+  "updated": "2026-12-29T13:32:04+00:00",
   "list": [
    {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -137,19 +137,19 @@ window.BIG_DATA = {
    {
     "id": "UCY1kMZp36IQSyNx_9h4mpCg",
     "name": "Mark Rober",
-    "count": 89700000,
+    "count": 89800000,
     "pic": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
    },
    {
     "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
     "name": "Fede Vigevani",
-    "count": 87000000,
+    "count": 87100000,
     "pic": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
    },
    {
     "id": "UCLkAepWjdylmXSltofFvsYQ",
     "name": "BANGTANTV",
-    "count": 86900000,
+    "count": 87000000,
     "pic": "https://yt3.ggpht.com/J3Cj1Pc8AIDgTnVrOEv8lnYTTu3uYFpj6al0boNBHjLS0SRyiKy75XkC_O3ocsBN4_sg9Q_cEA=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -227,7 +227,7 @@ window.BIG_DATA = {
    {
     "id": "UC4wEPe5mrHGAUjjTfXH_C-Q",
     "name": "Anaya Kandhal",
-    "count": 77500000,
+    "count": 77600000,
     "pic": "https://yt3.ggpht.com/Wf_SW1J54YH3ZahhvU7CtF9V_IooNAVzQTkHtgxpHkfJSssWFEs_WR6qXGwieEbvLyUjdNtY=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -329,20 +329,20 @@ window.BIG_DATA = {
    {
     "id": "UC_A7K2dXFsTMAciGmnNxy-Q",
     "name": "Saregama Music",
-    "count": 65900000,
+    "count": 66000000,
     "pic": "https://yt3.ggpht.com/kzVDg0rujy7laR7qjVTsa7GaiJd6WkQrSlJxDNrhzakH7681kmv7tnoF7VaDmixuYs59QuED8A=s240-c-k-c0x00ffffff-no-rj"
+   },
+   {
+    "id": "UCWsDFcIhY2DBi3GB5uykGXA",
+    "name": "IShowSpeed",
+    "count": 64500000,
+    "pic": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
    },
    {
     "id": "UC4-79UOlP48-QNGgCko5p2g",
     "name": "MrBeast 2",
     "count": 64400000,
     "pic": "https://yt3.ggpht.com/Jd7IA_TOGrW-oXKgX-m5CBJB0tqMemQ-zhZZYmCJxF4w06dcNREG89dHbR_GGLra1TzSJqoKjFM=s240-c-k-c0x00ffffff-no-rj"
-   },
-   {
-    "id": "UCWsDFcIhY2DBi3GB5uykGXA",
-    "name": "IShowSpeed",
-    "count": 64300000,
-    "pic": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
    },
    {
     "id": "UCIPPMRA040LQr5QPyJEbmXA",
@@ -401,7 +401,7 @@ window.BIG_DATA = {
    {
     "id": "UCjaxmdb_gTWbz9XF5rzvgGg",
     "name": "Natan por Aí",
-    "count": 60400000,
+    "count": 60500000,
     "pic": "https://yt3.ggpht.com/IZzK9T0YHjOBEwmdWlCoLW3uB5Eqx1ZYFUzpeqHUSoL-iIKfA5JsLQOG6V3lqFULewa9MO8D=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -537,16 +537,16 @@ window.BIG_DATA = {
     "pic": "https://yt3.ggpht.com/ytc/AIdro_lWrQQZF3PDlmxwKs--h7h6yx4OgrTsD0eTL5IpnFRiOFM=s240-c-k-c0x00ffffff-no-rj"
    },
    {
+    "id": "UCSiDGb0MnHFGjs4E2WKvShw",
+    "name": "MR. INDIAN HACKER",
+    "count": 54500000,
+    "pic": "https://yt3.ggpht.com/LEbgOamka985TcXWUMeAVOzx3c0AZCyYjiiK-kb8uONftdu9yP3NPBL0Hr1-MuftF-fNKoQP=s240-c-k-c0x00ffffff-no-rj"
+   },
+   {
     "id": "UCyI6QRxXArFsfWlMdvoG2hw",
     "name": "Karla Bustillos",
     "count": 54400000,
     "pic": "https://yt3.ggpht.com/bzwZa2MXC9ZEyfYPSsLvg-LOUTQ2Q8E0QnTs512qmy6adr7Vm8thj8Ri05OEB6Hz_Nmso05CidM=s240-c-k-c0x00ffffff-no-rj"
-   },
-   {
-    "id": "UCSiDGb0MnHFGjs4E2WKvShw",
-    "name": "MR. INDIAN HACKER",
-    "count": 54400000,
-    "pic": "https://yt3.ggpht.com/LEbgOamka985TcXWUMeAVOzx3c0AZCyYjiiK-kb8uONftdu9yP3NPBL0Hr1-MuftF-fNKoQP=s240-c-k-c0x00ffffff-no-rj"
    },
    {
     "id": "UCX8pnu3DYUnx8qy8V_c6oHg",
@@ -563,7 +563,7 @@ window.BIG_DATA = {
    {
     "id": "UCuz_0MPcY5O0vsIfFPKFpGg",
     "name": "Lucan Pevidor",
-    "count": 53900000,
+    "count": 54100000,
     "pic": "https://yt3.ggpht.com/dr0_2_JblFcTUiV7YyGrnYRbv6FippzoLj6ok1V47beNQkflxiDEpLf4ycIreksjxaxEf9AZ=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -604,7 +604,7 @@ window.BIG_DATA = {
    }
   ],
   "failed": false,
-  "tried": "2026-12-28T15:31:43+00:00"
+  "tried": "2026-12-29T13:32:04+00:00"
  },
  "spotify": {
   "updated": "2026-12-27T18:23:27+00:00",
