@@ -7,6 +7,8 @@ function check(name, ok) { if (ok) passed++; else { failed++; console.log('FAILE
 
 const html = read('index.html'), people = JSON.parse(read('accounts.json')), data = JSON.parse(read('data.json'));
 try { new Function(html.match(/<script>([\s\S]*)<\/script>/)[1]); check('the page code can be read', true); } catch (e) { check('the page code can be read: ' + e.message, false); }
+const helpers = (html.match(/^  function \w+/gm) || []).map(f => f.trim().slice(9));
+check('no two helpers of the page have the same name: ' + helpers.filter((f, i) => helpers.indexOf(f) !== i).join(', '), helpers.length > 20 && new Set(helpers).size === helpers.length);
 const box = {}; new Function('window', read('data.js'))(box);
 check('data.js is the same as data.json', JSON.stringify(box.BIG_DATA) === JSON.stringify(data));
 Object.keys(people).forEach(p => {
@@ -52,7 +54,7 @@ check('the page and the tests use the same links', html.includes(String(topLink)
 Object.keys(top).filter(p => p !== 'tried').forEach(p => Object.entries(top[p]).forEach(([id, t]) => check('most viewed of ' + id, people[p].some(a => a.id === id) && t.title && Number.isInteger(t.count) && t.count > 0
   && topLink.test(t.url) && (t.pic === undefined || web(t.pic)) && Date.parse(t.at) && Date.now() - Date.parse(t.at) < 30 * 864e5)));
 {
-  const best = new Function('BEST', 'short', 'day', html.match(/  function best\([\s\S]*?\n  }\n/)[0] + 'return best;')({ youtube: ['Most viewed video', 'views', 'YouTube'], spotify: ['Most played song', 'plays', 'Spotify'], tiktok: ['Most viewed video', 'views', 'TikTok'],
+  const best = new Function('BEST', 'short', 'day', html.match(/  function mostViewed\([\s\S]*?\n  }\n/)[0] + 'return mostViewed;')({ youtube: ['Most viewed video', 'views', 'YouTube'], spotify: ['Most played song', 'plays', 'Spotify'], tiktok: ['Most viewed video', 'views', 'TikTok'],
     x: ['Most viewed post', 'views', 'X'], twitch: ['Most viewed video', 'views', 'Twitch'] }, n => n + '!', t => 'DAY');
   const good = { title: 'A video', count: 1200, url: 'https://www.youtube.com/watch?v=abc-_1', pic: 'https://i.ytimg.com/x.jpg', at: '2026-12-29T05:17+00:00' };
   const one = (t, p) => best({ [p || 'youtube']: { a: t } }, { id: p || 'youtube' }, { id: 'a' });
