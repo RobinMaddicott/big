@@ -1,4 +1,5 @@
-"""Updates data.json (and data.js, the same data for opening index.html by double-click), and history.js for Analytics.
+"""Updates data.json (and data.js, the same data for opening index.html by double-click), history.js for Analytics,
+and top.js: the most viewed video of each YouTube channel and the most played song of each Spotify artist.
 
 YouTube comes from the official YouTube Data API, every day.
 The other platforms come from SociaVault, which costs credits, so they are updated once a week.
@@ -27,6 +28,11 @@ TRY_AGAIN = timedelta(days=2, hours=12)  # after a failed weekly update
 YOUTUBE_KEEP = timedelta(days=30)       # YouTube's rules: do not keep its numbers longer than this
 # history.js: how long we remember old numbers. YouTube allows 30 days at most, and Analytics needs only a week.
 REMEMBER = {"youtube": timedelta(days=9)}
+# top.js. YouTube allows 100 searches a day, apart from its other questions. We use fewer, so a second run on one day still fits.
+SEARCHES = 45                           # channels we ask about in one run. The whole list is done in three days
+LOOK_AT = 5                             # videos we compare for one channel: the search is not always in perfect order
+TOP_KEEP = timedelta(days=28)           # an older answer is removed (YouTube's rules say 30 days)
+YOUTUBE_API = "https://www.googleapis.com/youtube/v3/"
 REMEMBER_OTHERS = timedelta(days=35)
 APART = timedelta(hours=12)             # an extra update on the same day is not remembered
 MAX_GONE = 5                            # this many accounts may be deleted before we distrust the list
@@ -121,6 +127,72 @@ def ask_youtube(accounts, key, get, wait):
     return found
 
 
+def top_song(reply):
+    """The most played song in Spotify's own list of an artist's popular songs, or None."""
+    best = None
+    for item in dig(reply, "data.discography.topTracks") or []:
+        track = item.get("track") if isinstance(item, dict) else None
+        if not isinstance(track, dict):
+            continue
+        plays, title, code = number(track.get("playcount")), track.get("name"), track.get("id")
+        if plays and isinstance(title, str) and title.strip() and isinstance(code, str) and code.isalnum() and (not best or plays > best["count"]):
+            cover = dig(track, "albumOfTrack.coverArt.sources")
+            first = cover[0].get("url") if isinstance(cover, list) and cover and isinstance(cover[0], dict) else None
+            best = {"title": title.strip()[:120], "count": plays, "url": "https://open.spotify.com/track/" + code, **picture(first)}
+    return best
+
+
+def ask_google(what, query, key, get, wait):
+    for turn in range(3):
+        status, reply = get(YOUTUBE_API + what + "?" + urllib.parse.urlencode(query), {"X-Goog-Api-Key": key})
+        if status == 200 or status in (400, 401, 403, 404):
+            break
+        wait(5 * (turn + 1))
+    if status != 200 or not isinstance(reply, dict):
+        raise Problem(f"YouTube answered {status}")
+    return reply
+
+
+def youtube_tops(tops, channels, key, now, get=fetch, wait=time.sleep):
+    """Finds the most viewed video of the channels whose answer is missing or a week old. Returns how many it found."""
+    mine = tops.setdefault("youtube", {})
+    age = {c["id"]: when(dig(mine, c["id"] + ".at")) for c in channels}
+    todo = sorted((c["id"] for c in channels if not age[c["id"]] or now - age[c["id"]] >= WEEK), key=lambda i: (age[i] is not None, str(age[i])))[:SEARCHES]
+    videos = {}
+    try:
+        for channel in todo:
+            reply = ask_google("search", {"part": "snippet", "channelId": channel, "type": "video", "order": "viewCount", "maxResults": LOOK_AT}, key, get, wait)
+            videos[channel] = [v for v in (dig(i, "id.videoId") for i in reply.get("items", [])) if isinstance(v, str)]
+    except Problem as problem:  # probably today's 100 searches are used up. What we already found still counts.
+        print(f"::warning::most viewed videos: stopped after {len(videos)} of {len(todo)} channels. Reason: {problem}")
+    ids = [v for found in videos.values() for v in found]
+    facts = {}
+    for start in range(0, len(ids), 50):
+        reply = ask_google("videos", {"part": "snippet,statistics", "id": ",".join(ids[start:start + 50]), "maxResults": 50}, key, get, wait)
+        facts.update({i.get("id"): i for i in reply.get("items", []) if isinstance(i, dict)})
+    done = 0
+    for channel, found in videos.items():
+        best = None
+        for video in found:
+            item = facts.get(video) or {}
+            views, title = number(dig(item, "statistics.viewCount")), dig(item, "snippet.title")
+            # The video must say itself that it belongs to this channel.
+            if views and isinstance(title, str) and title.strip() and dig(item, "snippet.channelId") == channel and (not best or views > best["count"]):
+                best = {"title": title.strip()[:120], "count": views, "url": "https://www.youtube.com/watch?v=" + urllib.parse.quote(video, safe=""),
+                        **picture(dig(item, "snippet.thumbnails.medium.url"))}
+        if best:
+            mine[channel] = {**best, "at": now.isoformat(timespec="minutes")}
+            done += 1
+    return done
+
+
+def forget_tops(tops, data, now):
+    """Removes answers that are too old, and of accounts that left the list."""
+    for platform in list(tops):
+        listed = {a["id"] for a in dig(data, platform + ".list") or []}
+        tops[platform] = {i: t for i, t in tops[platform].items() if i in listed and when(t.get("at")) and now - when(t["at"]) < TOP_KEEP}
+
+
 def ask_sociavault(platform, account, key, get=fetch, wait=time.sleep):
     path, param, form, count_at, name_at, proof_at = SOCIAVAULT[platform]
     url = f"https://api.sociavault.com/v1/scrape/{path}?" + urllib.parse.urlencode({param: form.format(id=account["id"])})
@@ -147,8 +219,9 @@ def ask_sociavault(platform, account, key, get=fetch, wait=time.sleep):
     if count is None:
         raise Problem(f"there was no number for {account['id']}")
     name = dig(reply, name_at) if name_at else None
+    song = top_song(reply) if platform == "spotify" else None  # comes with the answer we already pay for
     return {"id": account["id"], "name": name.strip() if isinstance(name, str) and name.strip() else account["name"], "count": count,
-            **picture(dig(reply, PICTURE.get(platform, "none")))}
+            **picture(dig(reply, PICTURE.get(platform, "none"))), **({"top": song} if song else {})}
 
 
 def sociavault(platform, accounts, key, get=fetch, wait=time.sleep):
@@ -215,9 +288,10 @@ def forget(history, now):
                 del past[account]
 
 
-def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sleep, history=None):
-    """Returns the new data, and adds the new numbers to history. Never changes a good list because of a failure."""
+def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sleep, history=None, tops=None):
+    """Returns the new data, and adds the new numbers to history and tops. Never changes a good list because of a failure."""
     history = {} if history is None else history
+    look_for_tops, tops = tops is not None, {} if tops is None else tops
     result = {}
     for platform in ORDER:
         entry = dict(data.get(platform) or {})
@@ -241,6 +315,9 @@ def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sle
                 remember(history, platform, found, now)
                 for a in found:
                     a.pop("views", None)  # only for history.js
+                    song = a.pop("top", None)  # only for top.js
+                    if song:
+                        tops.setdefault(platform, {})[a["id"]] = {**song, "at": now.isoformat(timespec="minutes")}
                 found.sort(key=lambda a: (-a["count"], a["name"]))
                 entry.update(list=found[:TOP], updated=entry["tried"], failed=False)
                 print(f"{platform}: updated, {len(entry['list'])} accounts")
@@ -255,6 +332,12 @@ def update(data, accounts, keys, now, everything=False, get=fetch, wait=time.sle
             entry.update(list=[], updated=None)
             print("youtube: the list was older than 30 days and is removed, as YouTube's rules ask")
     forget(history, now)
+    if look_for_tops and keys["youtube"] and result["youtube"]["list"] and not result["youtube"]["failed"]:
+        try:  # an extra: when it fails, the lists are still good
+            print(f"most viewed videos: {youtube_tops(tops, result['youtube']['list'], keys['youtube'], now, get, wait)} channels updated")
+        except Exception as error:
+            print(f"::warning::most viewed videos: not updated ({error if isinstance(error, Problem) else type(error).__name__})")
+    forget_tops(tops, result, now)
     return result
 
 
@@ -274,15 +357,24 @@ def save_history(history, path):
     path.write_text("window.BIG_HISTORY = {\n" + ",\n".join(lines).replace("<", "\\u003c") + "\n};\n", encoding="utf-8")
 
 
+def read_tops(path):
+    return json.loads(path.read_text(encoding="utf-8").split("=", 1)[1].strip().rstrip(";")) if path.exists() else {}
+
+
+def save_tops(tops, path):
+    path.write_text("window.BIG_TOP = " + json.dumps(tops, ensure_ascii=False, indent=1).replace("<", "\\u003c") + ";\n", encoding="utf-8", newline="\n")
+
+
 def main():
     accounts = json.loads((HERE / "accounts.json").read_text(encoding="utf-8"))
     path = HERE / "data.json"
     # If data.json or history.js cannot be read we stop here, so good numbers are never overwritten by nothing.
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     keys = {"youtube": os.environ.get("YOUTUBE_API_KEY", "").strip(), "sociavault": os.environ.get("SOCIAVAULT_API_KEY", "").strip()}
-    history = read_history(HERE / "history.js")
-    save(update(data, accounts, keys, datetime.now(timezone.utc), "--all" in sys.argv, history=history))
+    history, tops = read_history(HERE / "history.js"), read_tops(HERE / "top.js")
+    save(update(data, accounts, keys, datetime.now(timezone.utc), "--all" in sys.argv, history=history, tops=tops))
     save_history(history, HERE / "history.js")
+    save_tops(tops, HERE / "top.js")
 
 
 if __name__ == "__main__":

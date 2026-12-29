@@ -45,6 +45,19 @@ Object.keys(people).forEach(p => {
   check('also on: Wikidata fills in where we have nobody', lines('tiktok', lists.tiktok[1]).join() === 'YouTube|number 1, 9000000 subscribers|https://y/UCa,YouTube|Ann Plays, number 2, 5000000 subscribers|https://y/UCb,X|@AnnX|https://x/AnnX,Netflix|Ann Show|https://n/1,|and 2 more shows|');
   check('also on: nothing without a checked page, even with the same name', lines('tiktok', lists.tiktok[0]).length === 0 && JSON.stringify(lines('youtube', lists.youtube[2])) === '["Netflix|Alone|"]');
 }
+const topBox = {}; new Function('window', read('top.js'))(topBox); const top = topBox.BIG_TOP;
+check('top.js only has YouTube videos and Spotify songs', Object.keys(top).every(p => p === 'youtube' || p === 'spotify'));
+Object.keys(top).forEach(p => Object.entries(top[p]).forEach(([id, t]) => check('most viewed of ' + id, people[p].some(a => a.id === id) && t.title && Number.isInteger(t.count) && t.count > 0
+  && (p === 'youtube' ? /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+$/ : /^https:\/\/open\.spotify\.com\/track\/\w+$/).test(t.url) && (t.pic === undefined || web(t.pic)) && Date.parse(t.at) && Date.now() - Date.parse(t.at) < 30 * 864e5)));
+{
+  const best = new Function('BEST', 'short', 'day', html.match(/  function best\([\s\S]*?\n  }\n/)[0] + 'return best;')({ youtube: ['Most viewed video', 'views', 'YouTube'], spotify: ['Most played song', 'plays', 'Spotify'] }, n => n + '!', t => 'DAY');
+  const good = { title: 'A video', count: 1200, url: 'https://www.youtube.com/watch?v=abc-_1', pic: 'https://i.ytimg.com/x.jpg', at: '2026-12-29T05:17+00:00' };
+  const one = (t, p) => best({ [p || 'youtube']: { a: t } }, { id: p || 'youtube' }, { id: 'a' });
+  check('most viewed: what is shown', JSON.stringify(one(good)) === JSON.stringify({ head: 'Most viewed video', title: 'A video', views: '1200! views', exact: '1,200 views', url: good.url, pic: good.pic, from: 'Most viewed video: YouTube, on DAY.' }));
+  check('most played song', one({ ...good, url: 'https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC' }, 'spotify').views === '1200! plays');
+  check('most viewed: nothing strange gets on the page', [{ ...good, url: 'javascript:alert(1)' }, { ...good, url: 'https://evil.example/watch?v=abc' }, { ...good, count: '1200' }, { ...good, count: 0 }, { ...good, title: '' }, undefined].every(t => one(t) === null)
+    && one(good, 'tiktok') === null && one({ ...good, pic: 'http://x/y.jpg' }).pic === '' && best({}, { id: 'youtube' }, { id: 'a' }) === null);
+}
 const old = {}; new Function('window', read('history.js'))(old); const past = old.BIG_HISTORY;
 Object.keys(past).forEach(p => {
   const all = Object.entries(past[p]);
@@ -83,8 +96,8 @@ const manifest = JSON.parse(read('manifest.webmanifest'));
 manifest.icons.concat({ src: 'icons/apple-touch-icon.png', sizes: '180x180' }).forEach(i => {
   const png = fs.readFileSync(path.join(root, i.src)); check(i.src + ' is ' + i.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20) === i.sizes);
 });
-const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', 'history.js', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
-files.forEach(f => { const t = read(f); check('no key in ' + f, !/AIza[\w-]{20}|sk_live_\w/.test(t)); if (!/^(data.json|history.js)$/.test(f)) check('no emojis in ' + f, !/\p{Extended_Pictographic}/u.test(t)); });
+const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', 'history.js', 'top.js', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
+files.forEach(f => { const t = read(f); check('no key in ' + f, !/AIza[\w-]{20}|sk_live_\w/.test(t)); if (!/^(data.json|history.js|top.js)$/.test(f)) check('no emojis in ' + f, !/\p{Extended_Pictographic}/u.test(t)); });
 check('the list itself cannot get the white outline', !/<main[^>]*tabindex/.test(html));
 check('page never uses innerHTML', !/innerHTML/.test(html));
 
