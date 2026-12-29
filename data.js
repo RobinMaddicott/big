@@ -1,6 +1,6 @@
 window.BIG_DATA = {
  "youtube": {
-  "updated": "2026-12-29T13:32:04+00:00",
+  "updated": "2026-12-29T15:39:54+00:00",
   "list": [
    {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -143,7 +143,7 @@ window.BIG_DATA = {
    {
     "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
     "name": "Fede Vigevani",
-    "count": 87100000,
+    "count": 87200000,
     "pic": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -341,7 +341,7 @@ window.BIG_DATA = {
    {
     "id": "UC4-79UOlP48-QNGgCko5p2g",
     "name": "MrBeast 2",
-    "count": 64400000,
+    "count": 64500000,
     "pic": "https://yt3.ggpht.com/Jd7IA_TOGrW-oXKgX-m5CBJB0tqMemQ-zhZZYmCJxF4w06dcNREG89dHbR_GGLra1TzSJqoKjFM=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -604,7 +604,7 @@ window.BIG_DATA = {
    }
   ],
   "failed": false,
-  "tried": "2026-12-29T13:32:04+00:00"
+  "tried": "2026-12-29T15:39:54+00:00"
  },
  "spotify": {
   "updated": "2026-12-27T18:23:27+00:00",
