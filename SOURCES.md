@@ -83,6 +83,9 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
   public. YouTube shows at most 20,000 videos of a channel, so a bigger channel gets no first video. Every 25 days we look if the video is still there.
 - X, TikTok and Facebook: `core.created_at`, `user.createTime` and `creationDate` in the answers we already pay for (read in the manual, not seen for real yet).
 - X and Twitch before that: the start date (P580) that Wikidata has at the exact account name, only when it is one exact day. 88 on X and 45 on Twitch.
+- How it started, for the person behind a checked page: Wikidata's "work period (start)" (P2031) and "inception" (P571), and the start dates of their YouTube, X, Twitch and
+  TikTok accounts. Two different answers for a career start means none is shown. A joined date can be of an account they had before. Not used: Instagram and Facebook
+  dates in Wikidata, which were often of a new name. Counted on 30 December 2026: 590 of the 700 places on the lists have something. The rest mostly have no page.
 - Spotify does not tell when an artist joined. First single: read by hand on the English Wikipedia page of the song or the artist, mostly where it says "debut single".
   For some the first release was an EP, a mixtape or an album. When only the year was sure, only the year is shown. Artists we were not sure about have none.
   Trying it automatically went wrong: MusicBrainz gave Eminem a leaked tape and missed "One Time" for Justin Bieber, and Wikidata dates covers by the old song.

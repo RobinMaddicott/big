@@ -659,5 +659,1883 @@ window.BIG_FIRST = {
    "pic": "https://coverartarchive.org/release-group/9f94f760-86b3-4a55-a110-34601d4bebe6/front-250"
   }
  },
- "asked": "2026-12-30T16:49+00:00"
+ "asked": "2026-12-30T17:20+00:00",
+ "people": {
+  "Amouranth": {
+   "x": "2012-11-12",
+   "twitch": "2016-05-29",
+   "active": "2016"
+  },
+  "Gaules": {
+   "twitch": "2017-11-09"
+  },
+  "Adin Ross": {
+   "tiktok": "2019-08-29",
+   "twitch": "2014-03-20",
+   "x": "2016-07-31",
+   "active": "2019"
+  },
+  "Fleetwood Mac": {
+   "youtube": "2013-06-14",
+   "x": "2012-12-14",
+   "founded": "1967-07",
+   "active": "1967"
+  },
+  "GeorgeNotFound": {
+   "twitch": "2019-11-27",
+   "active": "2013"
+  },
+  "Khaby Lame": {
+   "x": "2021-04-07",
+   "youtube": "2016-04-04",
+   "active": "2020-03"
+  },
+  "Dwayne Johnson": {
+   "youtube": "2005-11-24",
+   "x": "2011-02-11",
+   "active": "1990"
+  },
+  "Tubbo": {
+   "x": "2018-05-15",
+   "twitch": "2018-05-15",
+   "youtube": "2018-05-14"
+  },
+  "Casimiro (streamer)": {
+   "x": "2010-12-18",
+   "twitch": "2018-09-03",
+   "youtube": "2020-04-19"
+  },
+  "Goldmines Telefilms": {
+   "x": "2013-02-13",
+   "youtube": "2012-01-21",
+   "founded": "2000"
+  },
+  "Alanzoka": {
+   "twitch": "2012-12-05"
+  },
+  "IlloJuan": {
+   "youtube": "2008-10-06",
+   "twitch": "2015-05-02",
+   "active": "2015"
+  },
+  "Philza": {
+   "twitch": "2009-01-11",
+   "x": "2010-03-30",
+   "youtube": "2006-09-14"
+  },
+  "Nobru": {
+   "youtube": "2016-02-23",
+   "twitch": "2020-03-31",
+   "x": "2020-07-07"
+  },
+  "Liverpool F.C.": {
+   "x": "2009-01-27",
+   "youtube": "2005-10-23",
+   "founded": "1892-06-03"
+  },
+  "TenZ": {
+   "twitch": "2014-08-30",
+   "x": "2014-10-31",
+   "youtube": "2014-07-16"
+  },
+  "Kai Cenat": {
+   "x": "2017-02-11",
+   "youtube": "2012-12-26",
+   "twitch": "2021-01-27",
+   "active": "2018"
+  },
+  "IShowSpeed": {
+   "youtube": "2016-03-21",
+   "x": "2018-09-13",
+   "twitch": "2018-05-10",
+   "active": "2016"
+  },
+  "SypherPK": {
+   "youtube": "2011-01-23",
+   "x": "2011-10-08",
+   "twitch": "2012-07-14"
+  },
+  "Ari Gameplays": {
+   "twitch": "2014-08-31",
+   "active": "2014"
+  },
+  "Cristiano Ronaldo": {
+   "x": "2010-06-14",
+   "youtube": "2024-07-08",
+   "active": "2002"
+  },
+  "BBC News": {
+   "x": "2007-04-22",
+   "youtube": "2006-04-08",
+   "founded": "1922-11-14"
+  },
+  "Wiz Khalifa": {
+   "youtube": "2008-05-09",
+   "x": "2009-02-07",
+   "active": "2005"
+  },
+  "KallMeKris": {
+   "twitch": "2020-07-07",
+   "x": "2023-11-11",
+   "youtube": "2015-01-14",
+   "active": "2017"
+  },
+  "Bayashi": {
+   "x": "2021-02-16",
+   "youtube": "2021-01-26"
+  },
+  "PewDiePie": {
+   "twitch": "2011-02-24",
+   "x": "2013-02-21",
+   "youtube": "2010-04-29",
+   "active": "2006-12-19"
+  },
+  "Black Eyed Peas": {
+   "x": "2007-07-12",
+   "founded": "1995",
+   "active": "1995"
+  },
+  "Anitta (singer)": {
+   "youtube": "2011-11-02",
+   "x": "2010-05-09",
+   "active": "2010"
+  },
+  "Mohamed Salah": {
+   "x": "2014-03-09",
+   "active": "2010-05-03"
+  },
+  "BTS": {
+   "x": "2011-07-14",
+   "youtube": "2012-12-17",
+   "active": "2013",
+   "founded": "2013-06-13"
+  },
+  "Travis Scott": {
+   "youtube": "2013-02-28",
+   "x": "2010-04-19",
+   "active": "2008"
+  },
+  "Nat King Cole": {
+   "youtube": "2013-06-14",
+   "active": "1934"
+  },
+  "Kendall Jenner": {
+   "x": "2010-06-19",
+   "youtube": "2015-06-26",
+   "active": "2007"
+  },
+  "Raffi Ahmad": {
+   "x": "2011-10-31",
+   "youtube": "2015-12-27",
+   "active": "2001"
+  },
+  "Juventus FC": {
+   "youtube": "2005-11-15",
+   "twitch": "2020-07-10",
+   "founded": "1897-11-01"
+  },
+  "Neymar": {
+   "x": "2010-06-22",
+   "youtube": "2010-08-23",
+   "active": "2009"
+  },
+  "OneRepublic": {
+   "youtube": "2006-09-20",
+   "x": "2009-02-17",
+   "active": "2002",
+   "founded": "2009"
+  },
+  "Bruno Mars": {
+   "youtube": "2006-09-19",
+   "x": "2009-12-29",
+   "active": "1990"
+  },
+  "Zara (retailer)": {
+   "x": "2011-08-01",
+   "youtube": "2005-09-21",
+   "founded": "1975"
+  },
+  "Neha Kakkar": {
+   "youtube": "2012-10-22",
+   "x": "2012-02-25",
+   "active": "2006"
+  },
+  "Shraddha Kapoor": {
+   "x": "2011-06-14",
+   "active": "2010"
+  },
+  "Sam Smith": {
+   "x": "2012-01-07",
+   "active": "2007"
+  },
+  "Ariana Grande": {
+   "youtube": "2007-01-22",
+   "active": "2008"
+  },
+  "Agent00": {
+   "twitch": "2015-05-04"
+  },
+  "Issei (internet personality)": {
+   "youtube": "2014-07-23"
+  },
+  "Sombr": {
+   "youtube": "2022-06-14",
+   "active": "2021"
+  },
+  "Topper Guild": {
+   "youtube": "2014-07-09",
+   "active": "2014"
+  },
+  "Olivia Dean": {
+   "youtube": "2012-04-05",
+   "active": "2017"
+  },
+  "Stable Ronaldo": {
+   "twitch": "2018-08-08"
+  },
+  "Mikecrack": {
+   "youtube": "2015-07-13"
+  },
+  "Riot Games": {
+   "youtube": "2015-09-18",
+   "x": "2009-02-10",
+   "twitch": "2012-09-08",
+   "founded": "2006"
+  },
+  "Younes Zarou": {
+   "youtube": "2021-05-06"
+  },
+  "Britney Spears": {
+   "youtube": "2005-10-30",
+   "x": "2008-09-22",
+   "active": "1992"
+  },
+  "Coringa (streamer)": {
+   "youtube": "2019-01-30"
+  },
+  "Fuerza Regida": {
+   "youtube": "2020-03-05",
+   "x": "2017-12-29",
+   "founded": "2015",
+   "active": "2015"
+  },
+  "Alan Chikin Chow": {
+   "youtube": "2020-02-03",
+   "x": "2021-01-23",
+   "active": "2009"
+  },
+  "Marvel Entertainment": {
+   "x": "2008-08-01",
+   "founded": "1998-06"
+  },
+  "John Lennon": {
+   "x": "2012-03-28",
+   "youtube": "2005-12-03",
+   "active": "1956"
+  },
+  "Samy Rivers": {
+   "twitch": "2021-10-16"
+  },
+  "Nick Eh 30": {
+   "youtube": "2014-12-20"
+  },
+  "Alicia Keys": {
+   "x": "2009-04-25",
+   "active": "1985"
+  },
+  "National Football League": {
+   "x": "2009-01-24",
+   "youtube": "2014-12-14",
+   "founded": "1920"
+  },
+  "Brooke Monk": {
+   "youtube": "2019-07-29"
+  },
+  "Alejo Igoa": {
+   "youtube": "2014-01-17",
+   "x": "2013-06-19"
+  },
+  "Duke Dennis": {
+   "twitch": "2016-03-03",
+   "x": "2014-05-27"
+  },
+  "Jynxzi": {
+   "x": "2019-08-23",
+   "twitch": "2019-01-22"
+  },
+  "Paul Pogba": {
+   "x": "2014-05-12",
+   "active": "2011"
+  },
+  "Kendrick Lamar": {
+   "youtube": "2011-02-09",
+   "x": "2009-03-09",
+   "active": "2003"
+  },
+  "Reuters": {
+   "x": "2007-03-20",
+   "youtube": "2007-03-01",
+   "founded": "1851-10"
+  },
+  "PlayStation": {
+   "x": "2007-11-27",
+   "youtube": "2005-12-16",
+   "twitch": "2012-04-24"
+  },
+  "ESL (company)": {
+   "youtube": "2008-03-27",
+   "founded": "2000"
+  },
+  "Adam Sandler": {
+   "x": "2011-06-13",
+   "active": "1987"
+  },
+  "Rahul Gandhi": {
+   "x": "2015-04-25"
+  },
+  "Sony SAB": {
+   "youtube": "2007-08-04",
+   "x": "2009-12-02",
+   "founded": "1999-04-23"
+  },
+  "Bella Poarch": {
+   "x": "2020-04-24",
+   "twitch": "2020-04-24",
+   "youtube": "2020-03-26",
+   "active": "2020"
+  },
+  "Q Park": {
+   "x": "2011-05-07",
+   "youtube": "2007-05-12"
+  },
+  "Cellbit": {
+   "youtube": "2012-10-30",
+   "twitch": "2012-02-28"
+  },
+  "Asmongold": {
+   "x": "2010-05-23",
+   "twitch": "2011-11-20",
+   "active": "2008"
+  },
+  "TommyInnit": {
+   "twitch": "2016-02-18",
+   "active": "2013"
+  },
+  "El Reino Infantil": {
+   "x": "2011-07-05",
+   "founded": "2011-06-02"
+  },
+  "Vlad and Niki": {
+   "youtube": "2018-04-23",
+   "active": "2018"
+  },
+  "Ludwig Ahgren": {
+   "x": "2011-07-17",
+   "twitch": "2013-03-03"
+  },
+  "Sykkuno": {
+   "youtube": "2011-09-20",
+   "twitch": "2011-11-15",
+   "x": "2011-12-06"
+  },
+  "Fabrizio Romano": {
+   "twitch": "2021-05-05",
+   "x": "2011-07-06",
+   "youtube": "2021-05-05"
+  },
+  "Karl Jacobs": {
+   "youtube": "2020-09-11",
+   "twitch": "2016-05-16",
+   "active": "2017"
+  },
+  "Quackity": {
+   "youtube": "2013-06-04",
+   "twitch": "2013-09-03",
+   "active": "2010"
+  },
+  "Elxokas": {
+   "youtube": "2007-08-09",
+   "x": "2011-09-13",
+   "twitch": "2012-07-06"
+  },
+  "Wilbur Soot": {
+   "youtube": "2017-04-16",
+   "twitch": "2017-12-09",
+   "x": "2013-11-04",
+   "active": "2018",
+   "founded": "2017"
+  },
+  "Narendra Modi": {
+   "x": "2009-01-10",
+   "youtube": "2007-10-26"
+  },
+  "Nickmercs": {
+   "twitch": "2010-09-13",
+   "youtube": "2011-12-05",
+   "x": "2009-12-23"
+  },
+  "BigHit Music": {
+   "x": "2010-07-20",
+   "founded": "2021-07-01"
+  },
+  "Bugha (gamer)": {
+   "x": "2016-02-07",
+   "twitch": "2015-02-13",
+   "youtube": "2015-06-20",
+   "active": "2018"
+  },
+  "Donald Trump": {
+   "twitch": "2024-07-19",
+   "x": "2009-03-18",
+   "tiktok": "2024-05-24",
+   "youtube": "2015-03-17"
+  },
+  "Brenda Lee": {
+   "youtube": "2023-05-22",
+   "active": "1951"
+  },
+  "Khloé Kardashian": {
+   "x": "2009-04-18",
+   "youtube": "2015-06-26",
+   "active": "2007"
+  },
+  "Jacqueline Fernandez": {
+   "youtube": "2019-07-23",
+   "x": "2009-10-04",
+   "active": "2009"
+  },
+  "Adele": {
+   "youtube": "2008-04-04",
+   "x": "2010-08-30",
+   "active": "2006"
+  },
+  "Akshay Kumar": {
+   "x": "2009-04-15",
+   "active": "1991"
+  },
+  "NASA": {
+   "x": "2007-12-19",
+   "youtube": "2008-06-03",
+   "twitch": "2017-03-30",
+   "founded": "1958-07-29"
+  },
+  "Grand Theft Auto VI": {
+   "youtube": "2024-08-22"
+  },
+  "Mark Rober": {
+   "youtube": "2011-10-20",
+   "x": "2012-02-12"
+  },
+  "JoJo Siwa": {
+   "youtube": "2015-02-01",
+   "x": "2012-11-19",
+   "active": "2013"
+  },
+  "Jason Derulo": {
+   "youtube": "2008-07-21",
+   "x": "2009-04-01",
+   "active": "2006"
+  },
+  "Blackpink": {
+   "x": "2017-06-23",
+   "youtube": "2016-06-29",
+   "active": "2016",
+   "founded": "2016"
+  },
+  "Ria Ricis": {
+   "youtube": "2016-01-15",
+   "x": "2010-02-25"
+  },
+  "Halsey (singer)": {
+   "youtube": "2014-03-30",
+   "tiktok": "2018-12-14",
+   "x": "2009-06-08",
+   "active": "2012"
+  },
+  "Zendaya": {
+   "youtube": "2010-11-28",
+   "x": "2010-06-10",
+   "active": "2009"
+  },
+  "FIFA World Cup": {
+   "youtube": "2006-09-06",
+   "founded": "1930"
+  },
+  "Mia Khalifa": {
+   "twitch": "2017-03-22",
+   "youtube": "2015-01-06",
+   "x": "2014-09-29",
+   "active": "2014"
+  },
+  "Gordon Ramsay": {
+   "youtube": "2006-04-29",
+   "tiktok": "2019-10-18",
+   "x": "2010-02-01"
+  },
+  "Xbox": {
+   "x": "2009-03-16",
+   "youtube": "2005-11-01"
+  },
+  "Michael Bublé": {
+   "x": "2009-03-31",
+   "youtube": "2007-02-15",
+   "active": "1996"
+  },
+  "National Basketball Association": {
+   "x": "2009-02-02",
+   "twitch": "2017-04-10",
+   "youtube": "2005-11-21"
+  },
+  "Chris Brown": {
+   "x": "2010-03-03",
+   "youtube": "2006-12-20",
+   "active": "2002"
+  },
+  "Lil Wayne": {
+   "x": "2010-02-22",
+   "active": "1991"
+  },
+  "Faker (gamer)": {
+   "twitch": "2007-07-17",
+   "youtube": "2017-02-09",
+   "x": "2019-01-17",
+   "active": "2013"
+  },
+  "Zach King": {
+   "x": "2009-04-11",
+   "youtube": "2009-01-15",
+   "active": "2008"
+  },
+  "Fast & Furious": {
+   "youtube": "2008-08-25",
+   "x": "2010-12-06"
+  },
+  "FC Bayern Munich": {
+   "youtube": "2006-03-29",
+   "founded": "1900-02-27"
+  },
+  "Queen (band)": {
+   "x": "2009-12-23",
+   "youtube": "2008-07-07",
+   "founded": "1970",
+   "active": "1970"
+  },
+  "Priyanka Chopra": {
+   "youtube": "2014-11-19",
+   "x": "2009-01-06",
+   "active": "2002"
+  },
+  "Deepika Padukone": {
+   "x": "2010-01-04",
+   "active": "2006"
+  },
+  "Kanye West": {
+   "tiktok": "2024-01-25",
+   "x": "2010-07-22",
+   "youtube": "2006-01-10",
+   "active": "1993"
+  },
+  "Dude Perfect": {
+   "youtube": "2009-03-17",
+   "x": "2009-04-28"
+  },
+  "Pink (singer)": {
+   "youtube": "2006-12-20",
+   "x": "2009-04-04",
+   "active": "1995"
+  },
+  "Huawei": {
+   "x": "2009-12-20",
+   "youtube": "2010-07-15",
+   "founded": "1987"
+  },
+  "Hybe": {
+   "youtube": "2008-06-04",
+   "x": "2021-03-30",
+   "founded": "2005-02-04"
+  },
+  "SZA": {
+   "x": "2011-02-24",
+   "youtube": "2017-05-30",
+   "active": "2011"
+  },
+  "History Channel": {
+   "youtube": "2006-08-27",
+   "x": "2009-03-03",
+   "founded": "1995-01-01"
+  },
+  "Nicki Minaj": {
+   "x": "2009-04-27",
+   "active": "2002"
+  },
+  "Barstool Sports": {
+   "x": "2009-03-03",
+   "youtube": "2013-05-17"
+  },
+  "Robert Downey Jr.": {
+   "x": "2009-06-17",
+   "active": "1970"
+  },
+  "Usher (musician)": {
+   "x": "2009-05-18",
+   "active": "1993"
+  },
+  "Germán Garmendia": {
+   "x": "2009-02-28",
+   "youtube": "2013-05-19",
+   "twitch": "2018-04-19",
+   "active": "2006"
+  },
+  "KondZilla": {
+   "x": "2009-06-30"
+  },
+  "Yash Raj Films": {
+   "x": "2009-07-29",
+   "youtube": "2006-06-07",
+   "founded": "1970"
+  },
+  "Arctic Monkeys": {
+   "youtube": "2006-02-04",
+   "x": "2009-06-22",
+   "active": "2002",
+   "founded": "2002"
+  },
+  "Tom Clancy's Rainbow Six Siege": {
+   "twitch": "2014-06-27",
+   "x": "2011-10-27",
+   "youtube": "2014-09-02"
+  },
+  "Shawn Mendes": {
+   "youtube": "2011-01-19",
+   "x": "2011-09-24",
+   "active": "2013"
+  },
+  "Madonna": {
+   "x": "2012-03-03",
+   "active": "1979"
+  },
+  "Maluma": {
+   "x": "2010-06-08",
+   "active": "2010"
+  },
+  "Kylie Jenner": {
+   "youtube": "2015-06-27",
+   "x": "2011-01-11",
+   "active": "2007"
+  },
+  "Vin Diesel": {
+   "x": "2015-03-04",
+   "active": "1990"
+  },
+  "The Economist": {
+   "youtube": "2009-03-23",
+   "x": "2007-05-12",
+   "founded": "1843"
+  },
+  "Geo Entertainment": {
+   "youtube": "2008-01-02",
+   "founded": "2002"
+  },
+  "Sia": {
+   "x": "2009-03-09",
+   "active": "1993"
+  },
+  "Maroon 5": {
+   "x": "2009-03-17",
+   "youtube": "2006-03-09",
+   "active": "1994",
+   "founded": "1994"
+  },
+  "Gal Gadot": {
+   "x": "2009-04-24",
+   "youtube": "2021-03-24",
+   "active": "2004"
+  },
+  "Fox News": {
+   "x": "2007-03-17",
+   "youtube": "2006-09-19",
+   "founded": "1996-10-07"
+  },
+  "Kim Kardashian": {
+   "x": "2009-03-19",
+   "youtube": "2015-06-26",
+   "active": "2007"
+  },
+  "Ultimate Fighting Championship": {
+   "youtube": "2006-03-04",
+   "twitch": "2019-06-17",
+   "founded": "1993"
+  },
+  "Manchester United F.C.": {
+   "youtube": "2017-12-19",
+   "x": "2012-04-20",
+   "founded": "1878"
+  },
+  "Tottenham Hotspur F.C.": {
+   "x": "2010-03-09",
+   "twitch": "2020-09-08",
+   "youtube": "2011-09-30",
+   "founded": "1882-09-05"
+  },
+  "UEFA Champions League": {
+   "x": "2012-07-05",
+   "founded": "1955"
+  },
+  "Pitbull (rapper)": {
+   "x": "2009-04-16",
+   "youtube": "2006-07-05",
+   "active": "1998"
+  },
+  "Camila Cabello": {
+   "x": "2012-08-06",
+   "youtube": "2015-08-11",
+   "active": "2012"
+  },
+  "Eagles (band)": {
+   "youtube": "2013-09-09",
+   "founded": "1971",
+   "active": "1971"
+  },
+  "Karim Benzema": {
+   "x": "2013-10-16",
+   "youtube": "2019-10-28"
+  },
+  "SpaceX": {
+   "youtube": "2008-07-30",
+   "x": "2009-04-23",
+   "founded": "2002-03-14"
+  },
+  "Charlie Puth": {
+   "x": "2008-08-22",
+   "youtube": "2009-09-09",
+   "active": "2009"
+  },
+  "Lady Gaga": {
+   "youtube": "2008-05-15",
+   "active": "2005"
+  },
+  "Rocket League": {
+   "youtube": "2014-10-08",
+   "x": "2014-08-14",
+   "twitch": "2014-02-26"
+  },
+  "Sean Paul": {
+   "x": "2009-10-21",
+   "active": "1994"
+  },
+  "Tom Holland": {
+   "x": "2012-07-01",
+   "active": "2008"
+  },
+  "Zee TV": {
+   "youtube": "2005-12-11",
+   "founded": "1992"
+  },
+  "Xinhua News Agency": {
+   "youtube": "2012-05-17",
+   "x": "2012-02-09",
+   "founded": "1931"
+  },
+  "Shreya Ghoshal": {
+   "x": "2009-07-10",
+   "youtube": "2011-10-26",
+   "active": "1998"
+  },
+  "Samsung": {
+   "youtube": "2006-03-11",
+   "founded": "1938"
+  },
+  "El Rubius": {
+   "x": "2011-10-25",
+   "youtube": "2006-04-03",
+   "twitch": "2013-01-12",
+   "active": "2006-04-03"
+  },
+  "China Central Television": {
+   "youtube": "2014-01-03",
+   "x": "2009-07-14",
+   "founded": "1958-09-02"
+  },
+  "BBC News (international TV channel)": {
+   "x": "2007-02-01",
+   "founded": "1991-03-11"
+  },
+  "Instagram": {
+   "youtube": "2019-08-19",
+   "x": "2010-08-19",
+   "founded": "2010-10-06"
+  },
+  "Squeezie": {
+   "twitch": "2013-11-24",
+   "youtube": "2011-01-09",
+   "x": "2011-12-08",
+   "active": "2011"
+  },
+  "AuronPlay": {
+   "twitch": "2019-09-03",
+   "youtube": "2006-02-28",
+   "x": "2013-06-11",
+   "active": "2006-02-28"
+  },
+  "The Weeknd": {
+   "youtube": "2011-02-25",
+   "x": "2011-02-21",
+   "active": "2009"
+  },
+  "Andy Williams": {
+   "youtube": "2019-09-06",
+   "active": "1938"
+  },
+  "Dean Martin": {
+   "youtube": "2010-02-03",
+   "x": "2009-10-01",
+   "active": "1932"
+  },
+  "Post Malone": {
+   "x": "2012-10-29",
+   "twitch": "2017-10-15",
+   "youtube": "2012-09-20",
+   "active": "2013"
+  },
+  "Kylian Mbappé": {
+   "youtube": "2015-01-09",
+   "x": "2013-09-03",
+   "active": "2015"
+  },
+  "ESPN": {
+   "x": "2007-03-27",
+   "youtube": "2005-10-31"
+  },
+  "Dua Lipa": {
+   "x": "2010-06-10",
+   "youtube": "2011-02-05",
+   "active": "2014"
+  },
+  "Karol G": {
+   "x": "2009-09-29",
+   "active": "2006"
+  },
+  "Disha Patani": {
+   "x": "2012-02-28",
+   "youtube": "2019-09-04",
+   "active": "2015"
+  },
+  "Meta Platforms": {
+   "youtube": "2020-04-14",
+   "x": "2007-03-27",
+   "founded": "2004-07-29"
+  },
+  "Marcelo (footballer, born 1988)": {
+   "youtube": "2017-03-21",
+   "x": "2012-11-07",
+   "active": "2005-11-13"
+  },
+  "Fernanfloo": {
+   "youtube": "2011-05-02",
+   "x": "2011-06-18",
+   "active": "2011"
+  },
+  "Summit1g": {
+   "twitch": "2011-12-01",
+   "youtube": "2013-01-18",
+   "x": "2013-08-28"
+  },
+  "ONE Championship": {
+   "youtube": "2011-06-03",
+   "x": "2011-04-28",
+   "founded": "2011-07-14"
+  },
+  "Imagine Dragons": {
+   "x": "2009-09-21",
+   "founded": "2008",
+   "active": "2008"
+  },
+  "Emma Watson": {
+   "x": "2010-07-14",
+   "active": "1999"
+  },
+  "Will Smith": {
+   "youtube": "2009-05-12",
+   "active": "1985"
+  },
+  "Jennifer Lopez": {
+   "youtube": "2005-11-18",
+   "x": "2009-10-27",
+   "active": "1986"
+  },
+  "Frank Sinatra": {
+   "x": "2014-07-16",
+   "youtube": "2006-11-14",
+   "active": "1935"
+  },
+  "Bob Marley": {
+   "x": "2009-05-27",
+   "youtube": "2005-11-08",
+   "active": "1962"
+  },
+  "Mariah Carey": {
+   "x": "2009-01-20",
+   "youtube": "2006-01-30",
+   "active": "1988"
+  },
+  "Elon Musk": {
+   "x": "2009-06-02",
+   "active": "1995"
+  },
+  "La Liga": {
+   "youtube": "2006-07-14",
+   "founded": "1929"
+  },
+  "Akon": {
+   "x": "2009-03-19",
+   "active": "1996"
+  },
+  "Drake (musician)": {
+   "youtube": "2009-06-05",
+   "x": "2009-03-28",
+   "active": "2001"
+  },
+  "Victoria's Secret": {
+   "x": "2008-09-08",
+   "youtube": "2006-05-18",
+   "founded": "1977-06-12"
+  },
+  "Jimmy Fallon": {
+   "x": "2008-07-18",
+   "active": "2005"
+  },
+  "Aaj Tak": {
+   "youtube": "2009-08-27",
+   "x": "2009-05-26",
+   "founded": "1999"
+  },
+  "Justin Bieber": {
+   "youtube": "2007-01-15",
+   "x": "2009-03-28",
+   "active": "2007"
+  },
+  "Shakira": {
+   "youtube": "2005-10-16",
+   "active": "1990"
+  },
+  "Future (rapper)": {
+   "youtube": "2011-11-14",
+   "active": "2003"
+  },
+  "Stephen Curry": {
+   "x": "2009-05-26",
+   "active": "2009"
+  },
+  "Niana Guerrero": {
+   "x": "2012-05-24",
+   "youtube": "2013-04-11"
+  },
+  "WWE": {
+   "x": "2007-07-16",
+   "youtube": "2007-05-11",
+   "founded": "1952"
+  },
+  "Facebook": {
+   "x": "2019-09-18",
+   "youtube": "2009-05-06",
+   "founded": "2004-02-04"
+  },
+  "Colors TV": {
+   "x": "2008-12-19",
+   "youtube": "2008-06-13",
+   "founded": "2008"
+  },
+  "Beyoncé": {
+   "youtube": "2005-11-07",
+   "x": "2009-04-14",
+   "active": "1990"
+  },
+  "LeBron James": {
+   "x": "2009-03-06",
+   "active": "2003"
+  },
+  "Mark Zuckerberg": {
+   "x": "2009-02-12",
+   "active": "2004"
+  },
+  "Louis Tomlinson": {
+   "youtube": "2017-07-13",
+   "x": "2009-10-22",
+   "active": "2010"
+  },
+  "Zayn Malik": {
+   "youtube": "2016-01-22",
+   "x": "2010-08-09",
+   "active": "2010"
+  },
+  "Harry Styles": {
+   "youtube": "2017-03-08",
+   "x": "2010-08-22",
+   "active": "2010"
+  },
+  "StarPlus": {
+   "x": "2009-12-01",
+   "founded": "1992"
+  },
+  "Sony Entertainment Television": {
+   "x": "2010-05-19",
+   "youtube": "2006-09-20",
+   "founded": "1995"
+  },
+  "Pritam Chakraborty": {
+   "youtube": "2015-08-17",
+   "x": "2014-10-08"
+  },
+  "Rihanna": {
+   "x": "2009-10-02",
+   "active": "2003"
+  },
+  "Jackie Chan": {
+   "x": "2010-01-14",
+   "active": "1962"
+  },
+  "Lana Del Rey": {
+   "youtube": "2011-05-05",
+   "active": "2005"
+  },
+  "Demi Lovato": {
+   "x": "2009-02-17",
+   "active": "2002"
+  },
+  "Baby Ariel": {
+   "youtube": "2015-06-22",
+   "x": "2013-10-17",
+   "active": "2015"
+  },
+  "Zara Larsson": {
+   "x": "2012-11-23",
+   "youtube": "2012-11-20",
+   "active": "2008"
+  },
+  "Miley Cyrus": {
+   "youtube": "2009-05-12",
+   "active": "2001"
+  },
+  "Katy Perry": {
+   "x": "2009-02-20",
+   "active": "2001"
+  },
+  "Justin Timberlake": {
+   "x": "2009-03-25",
+   "youtube": "2006-05-14",
+   "active": "1992"
+  },
+  "Radiohead": {
+   "x": "2010-01-25",
+   "youtube": "2005-10-08",
+   "active": "1985",
+   "founded": "1985"
+  },
+  "Bad Bunny": {
+   "youtube": "2014-06-08",
+   "x": "2018-11-05",
+   "active": "2013"
+  },
+  "John Cena": {
+   "x": "2010-05-08",
+   "active": "1999"
+  },
+  "Coldplay": {
+   "youtube": "2007-03-19",
+   "x": "2009-01-11",
+   "founded": "1999",
+   "active": "1997"
+  },
+  "Stray Kids": {
+   "youtube": "2017-05-12",
+   "x": "2017-05-02",
+   "founded": "2017",
+   "active": "2017"
+  },
+  "Anushka Sharma": {
+   "x": "2009-07-08",
+   "active": "2008"
+  },
+  "Yogi Adityanath": {
+   "youtube": "2017-07-17",
+   "x": "2015-09-03"
+  },
+  "Zlatan Ibrahimović": {
+   "x": "2012-01-12",
+   "active": "1999-09-19"
+  },
+  "Alia Bhatt": {
+   "youtube": "2019-03-07",
+   "x": "2010-08-26",
+   "active": "2012"
+  },
+  "Amazon Prime Video": {
+   "x": "2008-11-06",
+   "youtube": "2011-08-18",
+   "founded": "2006-09-07"
+  },
+  "Ed Sheeran": {
+   "x": "2009-10-26",
+   "youtube": "2006-08-08",
+   "active": "2004"
+  },
+  "Amit Shah": {
+   "x": "2013-05-21",
+   "youtube": "2013-05-22"
+  },
+  "Tesla, Inc.": {
+   "youtube": "2006-12-08",
+   "founded": "2003-07-01"
+  },
+  "Arijit Singh": {
+   "x": "2013-05-13",
+   "youtube": "2019-07-04",
+   "active": "2007"
+  },
+  "Paris Saint-Germain FC": {
+   "youtube": "2010-10-08",
+   "founded": "1970-08-12"
+  },
+  "Sergio Ramos": {
+   "x": "2010-06-02"
+  },
+  "Ellen DeGeneres": {
+   "x": "2008-08-14",
+   "active": "1978"
+  },
+  "CNN": {
+   "x": "2007-01-02",
+   "youtube": "2005-10-02",
+   "founded": "1980-06-01"
+  },
+  "Jisoo": {
+   "youtube": "2022-11-11",
+   "active": "2016"
+  },
+  "Jennie (singer)": {
+   "youtube": "2021-01-13",
+   "active": "2016"
+  },
+  "Erling Haaland": {
+   "youtube": "2025-09-09",
+   "x": "2013-10-28",
+   "active": "2015"
+  },
+  "Michael Jackson": {
+   "tiktok": "2026-02-18",
+   "x": "2009-07-06",
+   "youtube": "2005-06-22",
+   "active": "1964"
+  },
+  "Linkin Park": {
+   "youtube": "2006-11-28",
+   "x": "2009-01-22",
+   "active": "1996",
+   "founded": "1996"
+  },
+  "Paul McCartney": {
+   "x": "2009-09-16",
+   "youtube": "2006-04-15",
+   "active": "1957"
+  },
+  "Marshmello": {
+   "x": "2015-01-20",
+   "youtube": "2015-04-06",
+   "active": "2010"
+  },
+  "Masha and the Bear": {
+   "youtube": "2011-05-31",
+   "tiktok": "2020-04-21",
+   "x": "2013-05-07"
+  },
+  "Anuel AA": {
+   "youtube": "2015-07-06",
+   "x": "2016-02-27",
+   "active": "2010"
+  },
+  "Lisa (rapper)": {
+   "youtube": "2018-10-25",
+   "active": "2016"
+  },
+  "Taylor Swift": {
+   "x": "2008-12-06",
+   "youtube": "2006-09-20",
+   "active": "2003"
+  },
+  "Daddy Yankee": {
+   "x": "2009-04-29",
+   "active": "1994"
+  },
+  "Liam Payne": {
+   "x": "2010-06-22",
+   "youtube": "2016-08-15",
+   "active": "2008"
+  },
+  "Rosé (singer)": {
+   "youtube": "2019-12-17",
+   "active": "2016"
+  },
+  "ChuChu TV": {
+   "youtube": "2013-02-09"
+  },
+  "Elton John": {
+   "youtube": "2006-02-25",
+   "x": "2010-08-04",
+   "active": "1962"
+  },
+  "China Global Television Network": {
+   "youtube": "2013-01-24",
+   "x": "2013-01-23",
+   "founded": "2016-12-31"
+  },
+  "Coca-Cola": {
+   "youtube": "2006-01-01",
+   "x": "2009-03-26",
+   "founded": "1886-05-08"
+  },
+  "Ozuna": {
+   "youtube": "2016-03-24",
+   "x": "2016-02-03",
+   "active": "2012"
+  },
+  "ABS-CBN Corporation": {
+   "x": "2012-05-29",
+   "youtube": "2008-07-16"
+  },
+  "Khalid (singer)": {
+   "x": "2013-09-10",
+   "youtube": "2017-11-03",
+   "active": "2016"
+  },
+  "Vinícius Júnior": {
+   "youtube": "2019-05-23",
+   "x": "2017-10-23",
+   "active": "2017-05-13"
+  },
+  "Cardi B": {
+   "youtube": "2016-12-01",
+   "x": "2012-10-07",
+   "active": "2015"
+  },
+  "Board of Control for Cricket in India": {
+   "x": "2010-08-31",
+   "founded": "1928"
+  },
+  "Billie Eilish": {
+   "x": "2013-10-23",
+   "youtube": "2013-02-07",
+   "active": "2015"
+  },
+  "Elvis Presley": {
+   "x": "2008-06-10",
+   "active": "1954"
+  },
+  "Shroud (gamer)": {
+   "youtube": "2014-12-21",
+   "x": "2013-06-23",
+   "twitch": "2012-11-03"
+  },
+  "Zee Music Company": {
+   "x": "2014-03-09",
+   "youtube": "2014-03-12",
+   "founded": "2014-03"
+  },
+  "Ellie Goulding": {
+   "x": "2009-02-11",
+   "active": "2009"
+  },
+  "SportsCenter": {
+   "x": "2009-03-24"
+  },
+  "President of India": {
+   "youtube": "2012-07-27",
+   "x": "2017-07-13",
+   "founded": "1950-01-26"
+  },
+  "José Feliciano": {
+   "youtube": "2012-10-29",
+   "active": "1964"
+  },
+  "Twitter": {
+   "x": "2023-07-25",
+   "youtube": "2006-03-24"
+  },
+  "Spencer X": {
+   "youtube": "2012-01-15"
+  },
+  "Avani Gregg": {
+   "x": "2015-12-23"
+  },
+  "Stokes Twins": {
+   "youtube": "2008-04-11"
+  },
+  "FC Barcelona": {
+   "youtube": "2006-02-06",
+   "x": "2009-12-15",
+   "twitch": "2020-10-23",
+   "founded": "1899-11-29"
+  },
+  "Clix (gamer)": {
+   "youtube": "2017-11-11",
+   "x": "2018-10-01",
+   "twitch": "2018-06-22"
+  },
+  "Dhar Mann": {
+   "youtube": "2018-05-09"
+  },
+  "Bill Gates": {
+   "x": "2009-06-24",
+   "youtube": "2012-07-23",
+   "active": "1975"
+  },
+  "Chris Hemsworth": {
+   "x": "2015-03-05",
+   "active": "2002"
+  },
+  "People's Daily": {
+   "youtube": "2021-08-09",
+   "founded": "1948-06-15"
+  },
+  "The Dodo (website)": {
+   "youtube": "2014-03-21",
+   "x": "2013-07-18",
+   "founded": "2014-01"
+  },
+  "Pinkfong": {
+   "youtube": "2011-12-14",
+   "founded": "2010"
+  },
+  "Oprah Winfrey": {
+   "youtube": "2024-08-27",
+   "x": "2009-01-23",
+   "active": "1967"
+  },
+  "Pokimane": {
+   "x": "2013-12-13",
+   "twitch": "2013-06-07",
+   "active": "2013"
+  },
+  "Loren Gray": {
+   "youtube": "2012-05-06",
+   "x": "2013-03-14",
+   "active": "2015"
+  },
+  "Eminem": {
+   "x": "2009-03-05",
+   "youtube": "2007-02-09",
+   "active": "1988"
+  },
+  "Myth (gamer)": {
+   "youtube": "2013-11-03",
+   "twitch": "2015-12-27",
+   "x": "2013-10-29"
+  },
+  "Luccas Neto": {
+   "youtube": "2014-07-31"
+  },
+  "Tyler1": {
+   "x": "2016-01-30",
+   "twitch": "2013-11-13",
+   "youtube": "2014-05-18"
+  },
+  "Real Madrid CF": {
+   "x": "2008-05-22",
+   "youtube": "2006-04-05",
+   "twitch": "2020-03-20",
+   "founded": "1902-03-06"
+  },
+  "Valorant": {
+   "x": "2020-02-20",
+   "twitch": "2020-02-06"
+  },
+  "Candy Crush Saga": {
+   "x": "2012-05-28"
+  },
+  "Céline Dept": {
+   "youtube": "2023-05-03"
+  },
+  "Ivana Alawi": {
+   "youtube": "2018-06-01",
+   "active": "2020"
+  },
+  "The Simpsons": {
+   "x": "2012-08-13"
+  },
+  "Netflix": {
+   "x": "2008-10-03",
+   "twitch": "2016-06-09",
+   "founded": "2007"
+  },
+  "Kelly Clarkson": {
+   "youtube": "2005-09-06",
+   "x": "2009-03-11",
+   "active": "2002"
+  },
+  "Nike, Inc.": {
+   "youtube": "2006-03-08",
+   "founded": "1964-01-25"
+  },
+  "Mr. Bean": {
+   "youtube": "2006-01-04",
+   "x": "2010-06-22"
+  },
+  "S1mple": {
+   "x": "2014-09-17",
+   "youtube": "2016-02-05",
+   "twitch": "2014-04-15",
+   "active": "2013"
+  },
+  "TikTok": {
+   "youtube": "2015-09-28",
+   "founded": "2016-09-20"
+  },
+  "Sodapoppin": {
+   "youtube": "2012-04-11",
+   "twitch": "2011-11-22",
+   "x": "2013-01-13"
+  },
+  "Manchester City F.C.": {
+   "youtube": "2009-07-07",
+   "founded": "1894-04-16"
+  },
+  "XQc": {
+   "twitch": "2014-09-12",
+   "x": "2016-10-10"
+  },
+  "Fortnite Battle Royale": {
+   "youtube": "2014-01-17",
+   "x": "2011-12-01",
+   "twitch": "2014-01-17"
+  },
+  "Ninja (gamer)": {
+   "x": "2010-11-10",
+   "twitch": "2011-01-16"
+  },
+  "Doja Cat": {
+   "twitch": "2019-02-08",
+   "youtube": "2018-08-10",
+   "x": "2012-05-01",
+   "active": "2012"
+  },
+  "Red Bull": {
+   "twitch": "2013-06-06",
+   "youtube": "2006-09-23",
+   "founded": "1987"
+  },
+  "Alex Hirschi": {
+   "youtube": "2007-09-12"
+  },
+  "Don Toliver": {
+   "x": "2011-07-04",
+   "youtube": "2017-09-28",
+   "active": "2017"
+  },
+  "Kourtney Kardashian": {
+   "x": "2009-03-10",
+   "active": "2005"
+  },
+  "MrBeast": {
+   "youtube": "2012-02-20",
+   "twitch": "2014-05-13",
+   "x": "2014-04-20",
+   "tiktok": "2018-10-20",
+   "active": "2012"
+  },
+  "James Charles": {
+   "youtube": "2015-12-01",
+   "x": "2013-01-24",
+   "active": "2016"
+  },
+  "National Geographic": {
+   "x": "2008-11-18",
+   "founded": "1888"
+  },
+  "Snoop Dogg": {
+   "twitch": "2015-09-02",
+   "youtube": "2008-05-15",
+   "x": "2007-03-30",
+   "active": "1991"
+  },
+  "Virginia Fonseca": {
+   "youtube": "2016-04-26",
+   "x": "2016-05-25",
+   "active": "2016"
+  },
+  "Rauw Alejandro": {
+   "youtube": "2014-12-11",
+   "x": "2013-04-06",
+   "active": "2014"
+  },
+  "Lionel Messi": {
+   "x": "2014-12-12",
+   "youtube": "2006-01-02",
+   "active": "2004-10-16"
+  },
+  "Tfue": {
+   "x": "2018-05-23",
+   "twitch": "2014-04-02",
+   "youtube": "2014-05-23"
+  },
+  "Kids Diana Show": {
+   "youtube": "2015-05-12"
+  },
+  "Like Nastya": {
+   "youtube": "2016-12-06"
+  },
+  "Brent Rivera": {
+   "youtube": "2016-06-09",
+   "x": "2011-07-28",
+   "active": "2009"
+  },
+  "TimTheTatman": {
+   "twitch": "2012-10-08",
+   "x": "2012-12-07"
+  },
+  "Kevin Hart": {
+   "x": "2009-03-07",
+   "active": "2001"
+  },
+  "Jay-Z": {
+   "youtube": "2006-11-01",
+   "x": "2008-11-22",
+   "active": "1986"
+  },
+  "Joe Biden": {
+   "x": "2007-03-11",
+   "youtube": "2019-04-22"
+  },
+  "Hillary Clinton": {
+   "youtube": "2015-04-08",
+   "x": "2013-04-09"
+  },
+  "Olivia Rodrigo": {
+   "x": "2015-05-17",
+   "youtube": "2014-07-12",
+   "active": "2015"
+  },
+  "5-Minute Crafts": {
+   "youtube": "2016-11-15",
+   "x": "2018-02-06",
+   "founded": "2016-11-15"
+  },
+  "Vegetta777": {
+   "youtube": "2008-03-02",
+   "x": "2011-01-23",
+   "active": "2008"
+  },
+  "TheGrefg": {
+   "twitch": "2013-09-12",
+   "youtube": "2012-01-30",
+   "x": "2013-01-02",
+   "active": "2012"
+  },
+  "Kimberly Loaiza": {
+   "x": "2011-04-28",
+   "youtube": "2016-11-16"
+  },
+  "Cocomelon": {
+   "x": "2013-03-29",
+   "youtube": "2006-09-01",
+   "founded": "2006-09-02"
+  },
+  "Liza Anokhina": {
+   "youtube": "2017-05-29",
+   "active": "2016"
+  },
+  "Fiersa Besari": {
+   "x": "2013-05-12",
+   "youtube": "2011-10-17",
+   "active": "2012"
+  },
+  "CZN Burak": {
+   "x": "2012-01-31",
+   "youtube": "2016-10-10"
+  },
+  "Rotten Tomatoes Movieclips": {
+   "x": "2009-04-17",
+   "youtube": "2006-04-28",
+   "founded": "2009"
+  },
+  "Roblox": {
+   "x": "2008-10-14"
+  },
+  "ARY Digital": {
+   "x": "2012-07-15",
+   "founded": "2000-12"
+  },
+  "International Cricket Council": {
+   "x": "2010-08-12",
+   "youtube": "2012-08-03",
+   "founded": "1909-06-15"
+  },
+  "Prime Minister's Office (India)": {
+   "x": "2012-01-23",
+   "youtube": "2012-02-01"
+  },
+  "Sabrina Carpenter": {
+   "x": "2009-08-07",
+   "youtube": "2009-07-06",
+   "active": "2008"
+  },
+  "The Walt Disney Company": {
+   "youtube": "2012-02-11",
+   "founded": "1923-10-16"
+  },
+  "Wham!": {
+   "youtube": "2007-10-12",
+   "active": "1980",
+   "founded": "1981"
+  },
+  "Mongraal": {
+   "twitch": "2016-09-01",
+   "x": "2015-12-25",
+   "youtube": "2015-12-25"
+  },
+  "Shemaroo Entertainment": {
+   "x": "2009-12-21",
+   "youtube": "2007-09-01",
+   "founded": "1962"
+  },
+  "T-Series (company)": {
+   "x": "2011-04-22",
+   "youtube": "2006-03-13",
+   "founded": "1983-07-11"
+  },
+  "Barack Obama": {
+   "x": "2007-03-05",
+   "youtube": "2006-09-05"
+  },
+  "The Chainsmokers": {
+   "x": "2009-04-30",
+   "youtube": "2012-09-22",
+   "founded": "2012",
+   "active": "2012"
+  },
+  "Niall Horan": {
+   "youtube": "2016-07-26",
+   "x": "2010-01-15",
+   "active": "2010"
+  },
+  "The Neighbourhood": {
+   "youtube": "2011-08-11",
+   "x": "2011-08-10",
+   "founded": "2011",
+   "active": "2011"
+  },
+  "Urvashi Rautela": {
+   "youtube": "2013-08-09"
+  },
+  "Calvin Harris": {
+   "x": "2009-01-05",
+   "active": "2002"
+  },
+  "David Guetta": {
+   "twitch": "2020-04-05",
+   "x": "2009-03-12",
+   "active": "1984"
+  },
+  "Selena Gomez": {
+   "x": "2009-03-09",
+   "youtube": "2008-02-08",
+   "active": "2002"
+  },
+  "Ibai Llanos": {
+   "x": "2014-08-22",
+   "twitch": "2015-02-20",
+   "youtube": "2015-06-23",
+   "active": "2014"
+  },
+  "Charli D'Amelio": {
+   "x": "2012-12-01",
+   "youtube": "2015-11-22",
+   "active": "2019"
+  },
+  "Dixie D'Amelio": {
+   "youtube": "2014-02-05",
+   "x": "2017-01-01",
+   "active": "2018"
+  },
+  "Addison Rae": {
+   "youtube": "2016-08-28",
+   "active": "2019"
+  },
+  "China Daily": {
+   "x": "2009-11-05",
+   "youtube": "2016-12-06",
+   "founded": "1981-06"
+  },
+  "YouTube": {
+   "x": "2007-11-13",
+   "founded": "2005-02-14"
+  },
+  "Dream (YouTuber)": {
+   "twitch": "2019-07-30",
+   "x": "2021-06-28",
+   "active": "2014"
+  },
+  "Vlad A4": {
+   "youtube": "2014-11-29",
+   "active": "2014"
+  },
+  "Enhypen": {
+   "youtube": "2020-08-10",
+   "active": "2027",
+   "founded": "2020-11-30"
+  },
+  "Jess No Limit": {
+   "youtube": "2017-09-07"
+  },
+  "Premier League": {
+   "youtube": "2019-05-10",
+   "x": "2011-07-27",
+   "founded": "1992-02-20"
+  },
+  "Sony Music India": {
+   "x": "2010-07-07",
+   "youtube": "2009-09-02",
+   "founded": "1997"
+  },
+  "Sachin Tendulkar": {
+   "youtube": "2013-09-26",
+   "x": "2010-04-21",
+   "active": "1989"
+  },
+  "Tate McRae": {
+   "x": "2014-01-15",
+   "youtube": "2011-05-27",
+   "active": "2012"
+  },
+  "Shah Rukh Khan": {
+   "x": "2010-01-02",
+   "active": "1988"
+  },
+  "Salman Khan": {
+   "x": "2010-04-13",
+   "active": "1988"
+  },
+  "Katrina Kaif": {
+   "youtube": "2021-10-22",
+   "active": "2003"
+  },
+  "Amitabh Bachchan": {
+   "x": "2010-05-18",
+   "youtube": "2013-08-03",
+   "active": "1969"
+  },
+  "Google": {
+   "x": "2009-02-10",
+   "founded": "1998-09-04"
+  },
+  "Chelsea F.C.": {
+   "youtube": "2006-02-28",
+   "x": "2009-03-05",
+   "founded": "1905-03-10"
+  },
+  "Arsenal F.C.": {
+   "youtube": "2013-06-04",
+   "x": "2009-04-23",
+   "founded": "1886"
+  },
+  "Tame Impala": {
+   "youtube": "2010-02-23",
+   "x": "2008-09-24",
+   "founded": "2007",
+   "active": "2007"
+  },
+  "Michael Le": {
+   "youtube": "2014-05-17"
+  },
+  "Badabun": {
+   "youtube": "2014-10-14",
+   "founded": "2014"
+  },
+  "J Balvin": {
+   "youtube": "2011-02-18",
+   "x": "2009-06-04",
+   "active": "2004"
+  },
+  "The New York Times": {
+   "x": "2007-03-02",
+   "youtube": "2006-10-13",
+   "founded": "1851-09-18"
+  },
+  "Global Times": {
+   "x": "2009-06-22",
+   "youtube": "2012-01-16",
+   "founded": "1993"
+  },
+  "MoistCr1tikal": {
+   "twitch": "2016-08-14",
+   "youtube": "2007-05-07",
+   "active": "2007"
+  },
+  "Dakotaz": {
+   "youtube": "2013-01-23",
+   "twitch": "2013-01-13",
+   "x": "2013-01-24",
+   "active": "2012"
+  },
+  "DrLupo": {
+   "twitch": "2012-04-16",
+   "x": "2015-11-06"
+  },
+  "Coscu": {
+   "active": "2012"
+  },
+  "David Beckham": {
+   "active": "1992-09-23"
+  },
+  "Lamine Yamal": {
+   "active": "2023"
+  },
+  "V (singer)": {
+   "active": "2013"
+  },
+  "Jimin": {
+   "active": "2013"
+  },
+  "Millie Bobby Brown": {
+   "active": "2013"
+  },
+  "Hrithik Roshan": {
+   "active": "1980"
+  },
+  "Dangal (TV channel)": {
+   "founded": "2009"
+  },
+  "Jason Statham": {
+   "active": "1998"
+  },
+  "Gigi Hadid": {
+   "active": "1997"
+  },
+  "Georgina Rodríguez": {
+   "active": "2016"
+  },
+  "Kevin Durant": {
+   "active": "2007"
+  },
+  "Lucas and Marcus": {
+   "active": "2015"
+  },
+  "McDonald's": {
+   "founded": "1940-05-15"
+  },
+  "Hum TV": {
+   "founded": "2005"
+  },
+  "KFC": {
+   "founded": "1930"
+  },
+  "The Ronettes": {
+   "active": "1959",
+   "founded": "1959"
+  },
+  "Bobby Helms": {
+   "active": "1955"
+  },
+  "Atlético Madrid": {
+   "founded": "1903"
+  }
+ }
 };

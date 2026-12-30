@@ -89,12 +89,22 @@ Object.keys(people).forEach(p => check(p + ' start days in the list', data[p].li
   const song = { title: 'One', date: '2009', kind: 'Single', link: 'https://en.wikipedia.org/wiki/One', pic: 'https://coverartarchive.org/x' }, clip = { title: 'Hi', date: '2012-02-20', url: 'https://www.youtube.com/watch?v=a-_1' };
   const one = (t, p) => f.firstOne({ [p]: { a: t } }, { id: p }, { id: 'a', name: 'Ann & Bo' });
   check('first song', one(song, 'spotify').head === 'First single' && one(song, 'spotify').line === 'Single, 2009' && one(song, 'spotify').url === 'https://open.spotify.com/search/Ann%20%26%20Bo%20One' && one({ ...song, kind: 'EP' }, 'spotify').head === 'First release');
-  const year = new Function(html.match(/  function firstYear\(.*\n/)[0] + 'return firstYear;')();
-  check('the first year on X', decodeURIComponent(year('ann', '2009-06-02')) === 'https://x.com/search?f=live&q=from:ann since:2009-06-02 until:2010-06-02' && year('a', '2012-02-29').endsWith('2013-02-28'));
   check('first video', one(clip, 'youtube').head === 'First video' && one(clip, 'youtube').line === '20 February 2012' && one(clip, 'youtube').pic === '');
   check('first: nothing strange gets on the page', [one({ ...clip, url: 'javascript:x' }, 'youtube'), one({ ...song, link: 'javascript:x' }, 'spotify'), one({ at: 'x' }, 'youtube'), one({ ...clip, date: 'soon' }, 'youtube'), one(clip, 'x'), f.firstOne({}, { id: 'youtube' }, { id: 'a' })].every(x => x === null));
 }
 people.spotify.forEach(a => { if (a.first) check('first single by hand of ' + a.name, a.first.title && dateLike.test(a.first.date) && ['Single', 'EP', 'Album', 'Mixtape'].includes(a.first.kind) && a.first.wiki && (!a.first.cover || /^[0-9a-f-]{36}$/.test(a.first.cover))); });
+Object.entries(first.people).forEach(([t, l]) => check('how it started: ' + t, Object.entries(l).every(([k, d]) => ['active', 'founded', 'youtube', 'x', 'twitch', 'tiktok'].includes(k) && dateLike.test(d))));
+check('nearly everybody with a page has something', Object.values(about.accounts).flatMap(Object.values).filter(Boolean).filter(t => !first.people[t]).length < 60);
+{
+  const P = [{ id: 'youtube', name: 'YouTube' }, { id: 'spotify', name: 'Spotify' }, { id: 'instagram', name: 'Instagram' }, { id: 'x', name: 'X' }], lists = { youtube: [], spotify: [{ id: 's', name: 'Ann' }], instagram: [{ id: 'i', name: 'Ann' }, { id: 'j', name: 'Ann' }], x: [{ id: 'z', name: 'Ann', since: '2009-06-02' }] };
+  const beginning = new Function('P', 'entry', ['when', 'firstOne', 'beginning'].map(f => html.match(new RegExp('  function ' + f + '\\([\\s\\S]*?\\n  }\\n'))[0]).join('') + 'return beginning;')(P, q => ({ list: lists[q.id] }));
+  const all = { accounts: { spotify: { s: 'Ann' }, instagram: { i: 'Ann', j: null }, x: { z: 'Ann' } }, pages: { Ann: { also: { youtube: ['UCa'] } } } };
+  const f = { people: { Ann: { active: '2007', x: '2001-01-01', youtube: '2008-02-03' } }, since: {}, spotify: { s: { title: 'One', date: '2010', kind: 'Single', link: 'https://en.wikipedia.org/wiki/One' } }, youtube: { UCa: { title: 'Hi', date: '2008-05-05', url: 'https://www.youtube.com/watch?v=a' } } };
+  const got = beginning(all, f, P[2], lists.instagram[0]);
+  check('how it started: everything of one person, on every platform, oldest first', JSON.stringify(got.lines) === '[["2007","Career started"],["3 February 2008","Joined YouTube"],["2 June 2009","Joined X"]]' && got.cards.map(c => c.title).join() === 'Hi,One');
+  const none = beginning(all, f, P[2], lists.instagram[1]);
+  check('how it started: never by name, and fine without files', none.lines.length === 0 && none.cards.length === 0 && beginning(null, {}, P[3], lists.x[0]).lines.length === 1);
+}
 const old = {}; new Function('window', read('history.js'))(old); const past = old.BIG_HISTORY;
 Object.keys(past).forEach(p => {
   const all = Object.entries(past[p]);

@@ -85,6 +85,25 @@ class Tests(unittest.TestCase):
         self.assertEqual(found["a"], {"title": "One", "date": "2009", "kind": "Single", "link": "https://en.wikipedia.org/wiki/One_%28Ann_song%29", "pic": "https://coverartarchive.org/release-group/123/front-250"})
         self.assertEqual((sorted(found), "pic" in found["b"]), (["a", "b"], False))
 
+    def test_how_it_started(self):
+        def get(url):
+            query = urllib.parse.parse_qs(url.split("?", 1)[1])["query"][0]
+            wd = "http://www.wikidata.org/entity/"
+            if "P580" in query:
+                rows = [("Q1", "x", "Ann", "2010-01-02"), ("Q1", "x", "AnnOld", "2008-01-02"), ("Q1", "youtube", "UCz", "2007-03-04"), ("Q2", "x", "b1", "2010-01-01"), ("Q2", "x", "b2", "2011-01-01"), ("Q2", "x", "b3", "2012-01-01")]
+                rows = [{"item": {"value": wd + q}, "word": {"value": w}, "id": {"value": i}, "day": {"value": d + "T00:00:00Z"}} for q, w, i, d in rows]
+            else:
+                rows = [("Q1", "active", "2007-01-01", 9), ("Q2", "founded", "1975-04-04", 11), ("Q2", "active", "1990-01-01", 8), ("Q3", "active", "2001-01-01", 9), ("Q3", "active", "2002-01-01", 9)]
+                rows = [{"item": {"value": wd + q}, "word": {"value": w}, "day": {"value": d + "T00:00:00Z"}, "exact": {"value": str(e)}} for q, w, d, e in rows]
+            return 200, {"results": {"bindings": rows}}, 0
+        pages = {"pages": {"Ann": {"item": "Q1"}, "Ann (singer)": {"item": "Q1"}, "Bo": {"item": "Q2"}, "Cy": {"item": "Q3"}, "None": {}}}
+        ann = {"x": "2010-01-02", "youtube": "2007-03-04", "active": "2007"}  # the account on our own list wins from an older one
+        self.assertEqual(first.began(pages, {"x": ["ann"]}, get, quiet), {"Ann": ann, "Ann (singer)": ann, "Bo": {"founded": "1975-04-04"}})
+
+    def test_channels_of_people_outside_the_youtube_list(self):
+        pages = {"accounts": {"youtube": {A: "Ann"}}, "pages": {"Ann": {"also": {"youtube": [B]}}, "Bo": {"also": {"youtube": [B]}}, "Cy": {"also": {"youtube": ["UC1", "UC2"]}}, "Di": {"also": {"youtube": ["odd"]}}, "Ed": {}}}
+        self.assertEqual(first.other_channels(pages, [A]), [B])
+
     def test_start_dates(self):
         def get(url):
             rows = [("ann", "2010-12-01T00:00:00Z"), ("bob", "2011-01-01T00:00:00Z"), ("bob", "2012-01-01T00:00:00Z")]

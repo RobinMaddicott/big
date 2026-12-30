@@ -23,10 +23,12 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   everybody else in BIG with that tag, each person once. They belong to the checked page, never to a name. `tags.json` says which Wikidata genre,
   sport or job becomes which tag, and holds the tags chosen by hand after reading the Wikipedia page (these win). Free. No page means no tags.
   Isaac asked for this on 30 December 2026.
-- **Started and first video / single** (inside Learn more, Isaac asked on 30 December 2026). "On X since ..." comes from the platform's own answer (YouTube, and from
-  the weekly answers TikTok, X and Facebook) or from Wikidata (X and Twitch). First video: YouTube only, the oldest one still on the channel, read by `first.py` from
+- **How it started** (inside Learn more, Isaac asked on 30 December 2026). Everything we know about one person together, whichever platform you open them on, because the first
+  version was too empty. It goes by the checked page, never by name. Career started or founded: Wikidata. "Joined X" comes from the platform's own answer (YouTube, and from
+  the weekly answers TikTok, X and Facebook) or from Wikidata (YouTube, X, Twitch and TikTok). First video: the oldest one still on the YouTube channel, also for people outside our YouTube list, read by `first.py` from
   the official API (free, 2,000 pages a run at most). First single: Spotify, checked by hand on Wikipedia, `"first"` in `accounts.json`. Do not automate it: MusicBrainz
-  and Wikidata both gave wrong ones. No first posts on Instagram, X and TikTok: the service cannot give them cheaply. X gets a link to somebody's first year.
+  and Wikidata both gave wrong ones. No first posts on Instagram, X and TikTok: the service cannot give them cheaply. A link to somebody's first year on X was tried and
+  taken out: it only sent people away.
 - **Three buttons under the title** (Isaac asked for them on 30 December 2026). *Tags*: every tag with how many people have it. *Favourites*: the star in
   Learn more, saved in `localStorage` (`big-favourites`) on the device only. *Climbers*: who gained (5) and lost (3) the most in a week per platform, worked
   out from `history.js`. No YouTube there, because its rules are unclear. The button is hidden until there is a real week of numbers.
