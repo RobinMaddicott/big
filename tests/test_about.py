@@ -17,9 +17,9 @@ class Wiki:
     """A pretend Wikipedia. match: {account ID: [titles]}. pages: {title: extra facts}. status: answers this instead.
     also: {title: (item, {platform: [account IDs]})}. shows: rows as Wikidata gives them, or a status when that question fails."""
 
-    def __init__(self, match=None, pages=None, meta=None, status=200, pause=0, also=None, shows=None):
+    def __init__(self, match=None, pages=None, meta=None, status=200, pause=0, also=None, shows=None, facts=None):
         self.match, self.pages, self.status, self.pause, self.calls = match or {}, pages or {}, status, pause, []
-        self.also, self.shows = also or {}, shows or []
+        self.also, self.shows, self.facts = also or {}, shows or [], facts or {}
         self.meta = {"Artist": {"value": '<a href="x">Ann &amp; Bo</a>'}, "LicenseShortName": {"value": "CC BY 4.0"}, "LicenseUrl": {"value": "https://creativecommons.org/licenses/by/4.0"}} if meta is None else meta
 
     def __call__(self, url):
@@ -38,6 +38,10 @@ class Wiki:
             if isinstance(self.shows, int):
                 return self.shows, None, 0
             return 200, {"results": {"bindings": [{k: {"value": v} for k, v in row.items()} for row in self.shows if "wd:" + row["item"] + " " in ask["query"] + " "]}}, 0
+        if "wikidata" in url and "?fact" in ask["query"]:
+            if isinstance(self.facts, int):
+                return self.facts, None, 0
+            return 200, {"results": {"bindings": [{"item": {"value": "http://www.wikidata.org/entity/" + i}, "fact": {"value": "http://www.wikidata.org/entity/" + f}} for i, fs in self.facts.items() for f in fs]}}, 0
         if "wikidata" in url:
             rows = [{"id": {"value": i}, "title": {"value": t}} for i, ts in self.match.items() if f'"{i}"' in ask["query"] for t in ts]
             return 200, {"results": {"bindings": rows}}, 0
@@ -47,11 +51,11 @@ class Wiki:
         return 200, {"query": {"pages": [{"title": t, "extract": TEXT, "fullurl": "https://en.wikipedia.org/wiki/" + t, **self.pages[t]} if t in self.pages else {"title": t, "missing": True} for t in titles]}}, 0
 
 
-def run(wiki, old=None, people=("one", "two"), by_hand=None, shows=None):
+def run(wiki, old=None, people=("one", "two"), by_hand=None, shows=None, rules=None):
     data = {p: {"list": [{"id": i} for i in people] if p == "twitch" else []} for p in ORDER}
     accounts = {p: [{"id": i, "wiki": t} for i, t in (by_hand or {}).items()] if p == "twitch" else [] for p in ORDER}
     accounts["twitch"] += [{"id": i, "shows": s} for i, s in (shows or {}).items()]
-    return about.collect(old or {}, data, accounts, NOW, wiki, lambda s: None)
+    return about.collect(old or {}, data, accounts, NOW, wiki, lambda s: None, rules)
 
 
 PICTURE = {"pageimage": "One_face.jpg", "thumbnail": {"source": "https://upload.wikimedia.org/a/One.jpg?utm_source=x"}}
@@ -123,6 +127,19 @@ class Tests(unittest.TestCase):
         old = run(Wiki({"one": ["One"]}, {"One": {}}, also={"One": ("Q1", {})}, shows=rows))
         new = run(Wiki({"one": ["One"]}, {"One": {}}, also={"One": ("Q1", {})}, shows=500), old)
         self.assertEqual(new["pages"]["One"]["shows"], [{"title": "Big Games", "on": "Prime Video"}])
+
+    def test_tags(self):
+        rules = {"music": {"Rock": ["Q1", "Q2"], "Pop": ["Q3", "Q4"], "A": ["Q5"], "B": ["Q5"], "C": ["Q5"]}, "other": {"Football": ["Q7"], "Films": ["Q8"]}, "pages": {"Two": ["Kids"]}}
+        self.assertEqual(about.choose_tags({"Q3", "Q4", "Q1", "Q8"}, rules), ["Pop", "Rock"])  # most hits first, and no films for a singer
+        self.assertEqual(about.choose_tags({"Q8", "Q7", "Q99"}, rules), ["Football", "Films"])
+        self.assertEqual(about.choose_tags({"Q1", "Q3", "Q5"}, rules), ["Rock", "Pop", "A", "B"])
+        self.assertEqual(about.choose_tags(set(), rules), [])
+        also, match, pages = {"One": ("Q100", {}), "Two": ("Q200", {})}, {"one": ["One"], "two": ["Two"]}, {"One": {}, "Two": {}}
+        new = run(Wiki(match, pages, also=also, facts={"Q100": ["Q7"], "Q200": ["Q8"]}), rules=rules)
+        self.assertEqual((new["pages"]["One"]["tags"], new["pages"]["Two"]["tags"]), (["Football"], ["Kids"]))
+        again = run(Wiki(match, pages, also=also, facts=500), new, rules=rules)  # Wikidata does not answer: the old tags stay
+        self.assertEqual((again["pages"]["One"]["tags"], again["pages"]["Two"]["tags"]), (["Football"], ["Kids"]))
+        self.assertNotIn("tags", run(Wiki(match, pages, also=also))["pages"]["One"])
 
     def test_due(self):
         old = run(Wiki())

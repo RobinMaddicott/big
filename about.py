@@ -3,7 +3,8 @@
 Everything comes from Wikipedia. Wikidata knows which page belongs to which account, by the exact account ID,
 so we never guess from a name. An account can also have a page that we checked by hand ("wiki" in accounts.json).
 An account without a page gets no text: the app then says that there is no description yet.
-The same Wikidata item also tells us the other accounts of that person, and their shows on streaming services ("Also on").
+The same Wikidata item also tells us the other accounts of that person, and their shows on streaming services ("Also on"),
+and the music genres, sports and jobs that become tags. tags.json says which one becomes which tag, and has the tags we checked by hand.
 Free, no key needed. Runs once a week, or when somebody new is on a list.
 
 Run: python about.py            (when it is due)
@@ -38,6 +39,8 @@ SHOWS_MOST = 4                           # shows we name for one person; the res
 # The streaming services we name, by their Wikidata item. Checked by hand on 29 December 2026.
 SERVICES = {"Q907311": "Netflix", "Q4740856": "Prime Video", "Q54958752": "Disney+", "Q62446736": "Apple TV"}
 ROLES = ("P371", "P170", "P921")         # presenter, creator, main subject. Not "cast member": that is everybody who is in it for a moment
+TAG_FACTS = ("P136", "P641", "P106", "P31")  # genre, sport, job, what it is
+TAGS_MOST = 4                            # tags for one person
 SHORT_WORDS = re.compile(r"(?:\b[A-Z]|\b(?:Jr|Sr|Dr|Mr|Mrs|Ms|St|Inc|Ltd|Co|Corp|No|vs|feat|lit|pronounced))\.$")
 
 
@@ -153,6 +156,47 @@ def by_hand_shows(account):
         if isinstance(title, str) and title and on in SERVICES.values() and (link is None or re.match(r"https://[\w.-]+/", str(link))):
             good.append({"title": title, "on": on, **({"link": link} if link else {})})
     return good
+
+
+def find_facts(items, get, wait):
+    """{Wikidata item: the Wikidata codes of its genres, sports, jobs and kind}"""
+    found = {}
+    for start in range(0, len(items), 100):
+        ids = " ".join("wd:" + i for i in items[start:start + 100])
+        query = f"""SELECT ?item ?fact WHERE {{ VALUES ?item {{ {ids} }} VALUES ?about {{ {' '.join('wdt:' + p for p in TAG_FACTS)} }} ?item ?about ?fact }}"""
+        reply = ask(WIKIDATA + urllib.parse.urlencode({"query": query, "format": "json"}), get, wait)
+        for row in reply["results"]["bindings"]:
+            found.setdefault(row["item"]["value"].rsplit("/", 1)[-1], set()).add(row["fact"]["value"].rsplit("/", 1)[-1])
+    return found
+
+
+def choose_tags(facts, rules):
+    """The tags that fit best come first. For a musician only the genres count: Wikidata calls nearly every singer an actor too."""
+    for kind in ("music", "other"):
+        fits = [(-len(facts & set(codes)), place, tag) for place, (tag, codes) in enumerate(rules.get(kind, {}).items())]
+        tags = [tag for hits, _, tag in sorted(fits) if hits]
+        if tags:
+            return tags[:TAGS_MOST]
+    return []
+
+
+def add_tags(pages, old, rules, get, wait):
+    """Adds the tags to every page. Tags we checked by hand win."""
+    try:
+        facts = find_facts(sorted({p["item"] for p in pages.values() if "item" in p}), get, wait)
+    except Problem as problem:
+        print(f"::warning::tags: not updated, the old ones stay. Reason: {problem}")
+        facts = None
+    for asked, page in pages.items():
+        by_hand, before = rules.get("pages", {}).get(asked), old.get("pages", {}).get(asked, {})
+        if by_hand is not None:
+            tags = by_hand
+        elif facts is None:
+            tags = before.get("tags", []) if before.get("item") == page.get("item") else []
+        else:
+            tags = choose_tags(facts.get(page.get("item"), set()), rules)
+        if tags:
+            page["tags"] = tags
 
 
 def extras(pages, old, get, wait):
@@ -276,12 +320,12 @@ def credit(pages, get, wait):
 
 def due(old, data, now):
     updated = when(old.get("updated"))
-    if not updated or now - updated >= WEEK or "shows" not in old:
+    if not updated or now - updated >= WEEK or "shows" not in old or "tagged" not in old:
         return True
     return any(a["id"] not in old["accounts"].get(p, {}) for p in ORDER for a in dig(data, p + ".list") or [])
 
 
-def collect(old, data, accounts, now, get=fetch, wait=time.sleep):
+def collect(old, data, accounts, now, get=fetch, wait=time.sleep, rules=None):
     """Returns the new texts. Raises Problem when something is wrong, so the old ones can stay."""
     titles = {}
     with ThreadPoolExecutor(2) as pool:
@@ -294,6 +338,7 @@ def collect(old, data, accounts, now, get=fetch, wait=time.sleep):
     pages = read_pages(sorted({t for p in titles.values() for t in p.values() if t}), get, wait)
     result = {p: {i: t if t in pages else None for i, t in people.items()} for p, people in titles.items()}
     extras(pages, old, get, wait)
+    add_tags(pages, old, rules or {}, get, wait)
     # Shows we checked ourselves come first. They go with the page, so they show on every account of that person.
     hand = {}
     for platform in ORDER:
@@ -311,7 +356,7 @@ def collect(old, data, accounts, now, get=fetch, wait=time.sleep):
     lost = [pair for pair in had if not result[pair[0]][pair[1]]]
     if len(lost) > MAX_LOST * len(had):
         raise Problem(f"{len(lost)} of {len(had)} descriptions disappeared")
-    return {"updated": now.isoformat(timespec="seconds"), "accounts": result, "pages": pages, "shows": hand}
+    return {"updated": now.isoformat(timespec="seconds"), "accounts": result, "pages": pages, "shows": hand, "tagged": True}
 
 
 def load(path):
@@ -319,14 +364,14 @@ def load(path):
 
 
 def main():
-    accounts, data = (json.loads((HERE / f).read_text(encoding="utf-8")) for f in ("accounts.json", "data.json"))
+    accounts, data, rules = (json.loads((HERE / f).read_text(encoding="utf-8")) for f in ("accounts.json", "data.json", "tags.json"))
     path, now = HERE / "about.js", datetime.now(timezone.utc)
     old = load(path)
     if "--all" not in sys.argv and not due(old, data, now):
         print("descriptions: not due yet")
         return
     try:
-        new = collect(old, data, accounts, now)
+        new = collect(old, data, accounts, now, rules=rules)
     except Exception as problem:  # the old descriptions stay, and the lists still go online
         print(f"::warning::descriptions: not updated, the old ones stay. Reason: {problem or type(problem).__name__}")
         return

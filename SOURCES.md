@@ -52,6 +52,14 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
   2026, starring Alan and Alex Stokes).
 - We tried other ways first: asking for "cast member" gave hundreds of old films, and the film databases do not know most YouTubers.
 
+## Tags (30 December 2026)
+- Wikidata genres (P136), sports (P641), jobs (P106) and kinds (P31) of the same checked page. `tags.json` turns the exact codes into tags, so
+  "dance-pop" and "electropop" both become Pop. The tags with the most matches come first, four at most.
+- For a musician only the genres count, because Wikidata calls nearly every singer an actor too.
+- By hand (`"pages"` in `tags.json`): the pages where Wikidata was wrong or too thin. It called IShowSpeed a hip-hop act and
+  Joe Biden an American football player. We chose those tags from what the Wikipedia page says. These win from Wikidata.
+- When a page does not say what somebody makes, there is no tag. Accounts without a Wikipedia page have no tags either.
+
 ## Most viewed video and most played song (29 December 2026)
 - YouTube: `search.list` with the channel ID, `order=viewCount`, `type=video`. Since June 2026 searches have their own allowance of
   100 a day (1 each), apart from the 10,000 units. We look at the first 5 videos, ask `videos.list` for their real view counts, and

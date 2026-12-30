@@ -26,3 +26,5 @@
 - 28 December 2026: Learn more, Say a number with its own listener, and BIG refreshes itself.
 - 28 December 2026: Analytics, one sentence and one chart about the last week.
 - 29 December 2026: Also on (other accounts and streaming shows), and the most viewed video, post or song in Learn more.
+- Tags: about 100 accounts have no Wikipedia page, so no tags (36 on YouTube, 34 on TikTok, 32 on Twitch). They could get tags by hand, after
+  reading each account's own page.
