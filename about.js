@@ -738,7 +738,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC295-Dw_tDNtZXFeAPAW6Aw"
     ]
-   }
+   },
+   "tags": [
+    "DIY"
+   ]
   },
   "ABS-CBN Corporation": {
    "title": "ABS-CBN Corporation",
@@ -760,7 +763,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCstEtN0pgOmCf02EdXsGChw"
     ]
-   }
+   },
+   "tags": [
+    "TV",
+    "Films and series"
+   ]
   },
   "ARY Digital": {
    "title": "ARY Digital",
@@ -778,7 +785,10 @@ window.BIG_ABOUT = {
     "x": [
      "arydigitalasia"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "Aaj Tak": {
    "title": "Aaj Tak",
@@ -801,7 +811,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCt4t-jeY85JegMlZ-E5UWtA"
     ]
-   }
+   },
+   "tags": [
+    "News",
+    "TV"
+   ]
   },
   "Adam Sandler": {
    "title": "Adam Sandler",
@@ -826,7 +840,11 @@ window.BIG_ABOUT = {
     "x": [
      "AdamSandler"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Comedy"
+   ]
   },
   "Addison Rae": {
    "title": "Addison Rae",
@@ -851,7 +869,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCsjVdwXJydmlSLVT2zDuwpQ"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Dance"
+   ]
   },
   "Adele": {
    "title": "Adele",
@@ -880,7 +902,13 @@ window.BIG_ABOUT = {
      "UComP_epzeKzvBX156r6pm1Q",
      "UCsRM0YB_dabtEPGPTKo-gcw"
     ]
-   }
+   },
+   "tags": [
+    "Soul",
+    "R&B",
+    "Rock",
+    "Jazz"
+   ]
   },
   "Adin Ross": {
    "title": "Adin Ross",
@@ -905,7 +933,11 @@ window.BIG_ABOUT = {
     "x": [
      "adinross"
     ]
-   }
+   },
+   "tags": [
+    "Live streams",
+    "Gaming"
+   ]
   },
   "Agent00": {
    "title": "Agent00",
@@ -930,7 +962,11 @@ window.BIG_ABOUT = {
     "x": [
      "CallMeAgent00"
     ]
-   }
+   },
+   "tags": [
+    "Live streams",
+    "Gaming"
+   ]
   },
   "Akon": {
    "title": "Akon",
@@ -959,7 +995,13 @@ window.BIG_ABOUT = {
     "x": [
      "Akon"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Hip-hop",
+    "Reggae",
+    "R&B"
+   ]
   },
   "Akshay Kumar": {
    "title": "Akshay Kumar",
@@ -981,7 +1023,10 @@ window.BIG_ABOUT = {
     "x": [
      "akshaykumar"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Alan Chikin Chow": {
    "title": "Alan Chikin Chow",
@@ -1009,7 +1054,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC5gxP-2QqIh_09djvlm9Xcg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Comedy"
+   ]
   },
   "Alanzoka": {
    "title": "Alanzoka",
@@ -1025,7 +1074,11 @@ window.BIG_ABOUT = {
     "twitch": [
      "alanzoka"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Alejo Igoa": {
    "title": "Alejo Igoa",
@@ -1075,7 +1128,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCKSVUHI9rbbkXhvAXK-2uxA"
     ]
-   }
+   },
+   "tags": [
+    "Cars",
+    "Vlogs"
+   ]
   },
   "Alia Bhatt": {
    "title": "Alia Bhatt",
@@ -1106,7 +1163,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC8iJjhq3c1K1Mc-jpl51EKg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Alicia Keys": {
    "title": "Alicia Keys",
@@ -1134,7 +1194,11 @@ window.BIG_ABOUT = {
     "x": [
      "aliciakeys"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Pop"
+   ]
   },
   "Amazon Prime Video": {
    "title": "Amazon Prime Video",
@@ -1158,7 +1222,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCQJWtTnAHhEG5w4uN0udnUQ"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Amit Shah": {
    "title": "Amit Shah",
@@ -1183,7 +1250,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCnC4JCEAMQetXkR_DVy2onA"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "Amitabh Bachchan": {
    "title": "Amitabh Bachchan",
@@ -1211,7 +1281,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCcAd8S3Yaynbkm8hyvOrVag"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Amouranth": {
    "title": "Amouranth",
@@ -1237,7 +1310,10 @@ window.BIG_ABOUT = {
      "amouranth",
      "wildkait"
     ]
-   }
+   },
+   "tags": [
+    "Live streams"
+   ]
   },
   "Andy Williams": {
    "title": "Andy Williams",
@@ -1258,7 +1334,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCFhZg4_QmTTNs5ohg-8RENQ"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Country",
+    "Jazz"
+   ]
   },
   "Anitta (singer)": {
    "title": "Anitta (singer)",
@@ -1296,6 +1377,12 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80216621"
     }
+   ],
+   "tags": [
+    "Brazilian funk",
+    "Reggaeton",
+    "Latin",
+    "Pop"
    ]
   },
   "Anuel AA": {
@@ -1328,7 +1415,11 @@ window.BIG_ABOUT = {
      "UC05eluGxsI8_xf5uRC-J26Q",
      "UCRI7hheejBbWS6etTNwMT0g"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "Reggaeton"
+   ]
   },
   "Anushka Sharma": {
    "title": "Anushka Sharma",
@@ -1353,7 +1444,10 @@ window.BIG_ABOUT = {
     "x": [
      "AnushkaSharma"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Arctic Monkeys": {
    "title": "Arctic Monkeys",
@@ -1382,7 +1476,11 @@ window.BIG_ABOUT = {
      "UC-KTRBl9_6AX10-Y7IKwKdw",
      "UC8Yu1_yfN5qPh601Y4btsYw"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Indie"
+   ]
   },
   "Ari Gameplays": {
    "title": "Ari Gameplays",
@@ -1410,7 +1508,12 @@ window.BIG_ABOUT = {
     "x": [
      "arigameplays"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Vlogs",
+    "Live streams"
+   ]
   },
   "Ariana Grande": {
    "title": "Ariana Grande",
@@ -1432,7 +1535,12 @@ window.BIG_ABOUT = {
     "tiktok": [
      "arianagrande"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Electronic",
+    "Pop"
+   ]
   },
   "Arijit Singh": {
    "title": "Arijit Singh",
@@ -1463,7 +1571,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCtFOW7jJXChfFNoucRFqRmw"
     ]
-   }
+   },
+   "tags": [
+    "Indian music",
+    "Rock",
+    "Folk"
+   ]
   },
   "Arsenal F.C.": {
    "title": "Arsenal F.C.",
@@ -1487,7 +1600,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCpryVRk_VDudG8SHXgWcG0w"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Arvind Kejriwal": {
    "title": "Arvind Kejriwal",
@@ -1506,7 +1622,10 @@ window.BIG_ABOUT = {
     "instagram": [
      "arvindkejriwal"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "Asmongold": {
    "title": "Asmongold",
@@ -1533,7 +1652,12 @@ window.BIG_ABOUT = {
      "Asmongold",
      "ZackRawrr"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams",
+    "Politics"
+   ]
   },
   "Atlético Madrid": {
    "title": "Atlético Madrid",
@@ -1550,7 +1674,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "atleticodemadrid"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "AuronPlay": {
    "title": "AuronPlay",
@@ -1578,7 +1705,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCyQqzYXQBUWgBTn4pw_fFSQ"
     ]
-   }
+   },
+   "tags": [
+    "Comedy",
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Avani Gregg": {
    "title": "Avani Gregg",
@@ -1604,7 +1736,11 @@ window.BIG_ABOUT = {
     "x": [
      "lilpapivoni"
     ]
-   }
+   },
+   "tags": [
+    "Beauty",
+    "Films and series"
+   ]
   },
   "BBC News": {
    "title": "BBC News",
@@ -1625,7 +1761,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC16niRr50-MSBwiO3YDb3RA"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "BBC News (international TV channel)": {
    "title": "BBC News (international TV channel)",
@@ -1641,7 +1780,11 @@ window.BIG_ABOUT = {
      "BBCWorld",
      "bbcmundo"
     ]
-   }
+   },
+   "tags": [
+    "News",
+    "TV"
+   ]
   },
   "BTS": {
    "title": "BTS",
@@ -1669,7 +1812,11 @@ window.BIG_ABOUT = {
      "UCLkAepWjdylmXSltofFvsYQ",
      "UCiPNSjTu0sFVUUFfhPCdEsA"
     ]
-   }
+   },
+   "tags": [
+    "K-pop",
+    "Pop"
+   ]
   },
   "Baby Ariel": {
    "title": "Baby Ariel",
@@ -1700,7 +1847,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCrv1Jwqqo_Xc7iJiwTGi5mg"
     ]
-   }
+   },
+   "tags": [
+    "Lip sync",
+    "Pop"
+   ]
   },
   "Bad Bunny": {
    "title": "Bad Bunny",
@@ -1731,7 +1882,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCmBA_wu8xGg1OfOkfW13Q0Q"
     ]
-   }
+   },
+   "tags": [
+    "Reggaeton",
+    "Latin"
+   ]
   },
   "Badabun": {
    "title": "Badabun",
@@ -1755,7 +1910,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCYWOjHweP2V-8kGKmmAmQJQ"
     ]
-   }
+   },
+   "tags": [
+    "Comedy"
+   ]
   },
   "Barack Obama": {
    "title": "Barack Obama",
@@ -1790,6 +1948,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80144803"
     }
+   ],
+   "tags": [
+    "Politics"
    ]
   },
   "Barstool Sports": {
@@ -1813,7 +1974,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCifWD4FBa4eaKK7HLF0PlTA"
     ]
-   }
+   },
+   "tags": [
+    "Sports",
+    "Comedy"
+   ]
   },
   "Bayashi": {
    "title": "Bayashi",
@@ -1833,7 +1998,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCbCJmNKAL85O1VFeD6Wj60g"
     ]
-   }
+   },
+   "tags": [
+    "Cooking"
+   ]
   },
   "Bella Poarch": {
    "title": "Bella Poarch",
@@ -1867,13 +2035,23 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCCY_8y1FjtOegxKB4s2bWqw"
     ]
-   }
+   },
+   "tags": [
+    "Lip sync",
+    "Pop"
+   ]
   },
   "Benjyfishy": {
    "title": "Benjyfishy",
    "text": "Benjamin David Fish (born 2 April 2004), known professionally as Benjyfishy, is a British live streamer, YouTuber and professional gamer, formerly playing Fortnite Battle Royale and currently playing Valorant for Team Heretics. Born in the United Kingdom, Fish attended school in Middlesex, England, and was known to be shy around others. At 15, his mother took him out of school in support of his career path.",
    "link": "https://en.wikipedia.org/wiki/Benjyfishy",
-   "item": "Q124643027"
+   "item": "Q124643027",
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Beyoncé": {
    "title": "Beyoncé",
@@ -1905,7 +2083,12 @@ window.BIG_ABOUT = {
      "UC9zX2xZIJ4cnwRsgBpHGvMg",
      "UCuHzBCaKmtaLcRAOoazhCPA"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Country",
+    "Pop"
+   ]
   },
   "BigHit Music": {
    "title": "BigHit Music",
@@ -1923,7 +2106,11 @@ window.BIG_ABOUT = {
     "x": [
      "BIGHIT_MUSIC"
     ]
-   }
+   },
+   "tags": [
+    "Record label",
+    "K-pop"
+   ]
   },
   "Bill Gates": {
    "title": "Bill Gates",
@@ -1963,6 +2150,10 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80184771"
     }
+   ],
+   "tags": [
+    "Tech",
+    "Business"
    ]
   },
   "Billie Eilish": {
@@ -2001,6 +2192,10 @@ window.BIG_ABOUT = {
      "on": "Apple TV",
      "link": "https://en.wikipedia.org/wiki/Billie_Eilish:_The_World%27s_a_Little_Blurry"
     }
+   ],
+   "tags": [
+    "Pop",
+    "Indie"
    ]
   },
   "Black Eyed Peas": {
@@ -2030,7 +2225,12 @@ window.BIG_ABOUT = {
     "x": [
      "bep"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "Latin",
+    "Pop"
+   ]
   },
   "Blackpink": {
    "title": "Blackpink",
@@ -2070,6 +2270,11 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/81106901"
     }
+   ],
+   "tags": [
+    "K-pop",
+    "Hip-hop",
+    "Pop"
    ]
   },
   "Board of Control for Cricket in India": {
@@ -2088,7 +2293,10 @@ window.BIG_ABOUT = {
     "x": [
      "bcci"
     ]
-   }
+   },
+   "tags": [
+    "Cricket"
+   ]
   },
   "Bob Marley": {
    "title": "Bob Marley",
@@ -2112,7 +2320,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCAlTDckOOQ2jREOvuCShGbw"
     ]
-   }
+   },
+   "tags": [
+    "Reggae"
+   ]
   },
   "Bobby Helms": {
    "title": "Bobby Helms",
@@ -2127,7 +2338,10 @@ window.BIG_ABOUT = {
     "spotify": [
      "38EmEgXkgK51MT2tPY0EoC"
     ]
-   }
+   },
+   "tags": [
+    "Country"
+   ]
   },
   "Brenda Lee": {
    "title": "Brenda Lee",
@@ -2158,7 +2372,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC95aQafuwqkWgZZ2y6_cBng"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Country",
+    "Pop"
+   ]
   },
   "Brent Rivera": {
    "title": "Brent Rivera",
@@ -2186,7 +2405,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCRTNrJE86bHQQYkYQ8ZX3VA"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Britney Spears": {
    "title": "Britney Spears",
@@ -2218,7 +2440,11 @@ window.BIG_ABOUT = {
      "UCIOdfgVAkc_8rxhRAz9WRDw",
      "UCgffc95YDBlkGrBAJUHUmXQ"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Electronic"
+   ]
   },
   "Brooke Monk": {
    "title": "Brooke Monk",
@@ -2235,7 +2461,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC73sF-7Ihcs1HpnXEEXZ2ew"
     ]
-   }
+   },
+   "tags": [
+    "Comedy"
+   ]
   },
   "Bruno Mars": {
    "title": "Bruno Mars",
@@ -2266,7 +2495,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCoUM-UJ7rirJYP8CQ0EIaHA"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "R&B",
+    "Rock",
+    "Reggae"
+   ]
   },
   "Bugha (gamer)": {
    "title": "Bugha (gamer)",
@@ -2290,7 +2525,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCgIoEgOk3wzhhORNC9AbzhQ"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "CNN": {
    "title": "CNN",
@@ -2314,7 +2555,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCupvZG-5ko_eiXAupbDfxWw"
     ]
-   }
+   },
+   "tags": [
+    "News",
+    "TV"
+   ]
   },
   "CZN Burak": {
    "title": "CZN Burak",
@@ -2342,7 +2587,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCUcfej7lPDoeqTlferD2mcw"
     ]
-   }
+   },
+   "tags": [
+    "Cooking"
+   ]
   },
   "Calvin Harris": {
    "title": "Calvin Harris",
@@ -2372,7 +2620,11 @@ window.BIG_ABOUT = {
     "x": [
      "CalvinHarris"
     ]
-   }
+   },
+   "tags": [
+    "Electronic",
+    "Pop"
+   ]
   },
   "Camila Cabello": {
    "title": "Camila Cabello",
@@ -2400,7 +2652,12 @@ window.BIG_ABOUT = {
     "x": [
      "Camila_Cabello"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Latin",
+    "R&B"
+   ]
   },
   "Candy Crush Saga": {
    "title": "Candy Crush Saga",
@@ -2418,7 +2675,10 @@ window.BIG_ABOUT = {
      "CandyCrushSaga",
      "candycrush"
     ]
-   }
+   },
+   "tags": [
+    "Gaming"
+   ]
   },
   "Cardi B": {
    "title": "Cardi B",
@@ -2456,6 +2716,10 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80216665"
     }
+   ],
+   "tags": [
+    "Hip-hop",
+    "Pop"
    ]
   },
   "Casimiro (streamer)": {
@@ -2482,7 +2746,11 @@ window.BIG_ABOUT = {
      "UC4aiJNDUviw_vMhdCq5Kq1Q",
      "UCKxn56z2qU-LJi3KRgMiaUg"
     ]
-   }
+   },
+   "tags": [
+    "Football",
+    "Live streams"
+   ]
   },
   "Cellbit": {
    "title": "Cellbit",
@@ -2510,7 +2778,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCnU2EtUW8Z4DxSqXxJ5cMQg"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Charli D'Amelio": {
    "title": "Charli D'Amelio",
@@ -2538,7 +2810,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCi3OE-aN09WOcN9d2stCvPg"
     ]
-   }
+   },
+   "tags": [
+    "Dance"
+   ]
   },
   "Charlie Puth": {
    "title": "Charlie Puth",
@@ -2569,7 +2844,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCwppdrjsBPAZg5_cUwQjfMQ"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Pop"
+   ]
   },
   "Chelsea F.C.": {
    "title": "Chelsea F.C.",
@@ -2593,7 +2872,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCU2PacFf99vhb3hNiYDmxww"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "China Central Television": {
    "title": "China Central Television",
@@ -2618,7 +2900,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCcLK3j-XWdGBnt5bR9NJHaQ"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "China Daily": {
    "title": "China Daily",
@@ -2641,7 +2926,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCahujLjSL34EPNxtwKRi_vg"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "China Global Television Network": {
    "title": "China Global Television Network",
@@ -2661,7 +2949,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCgrNz-aDmcr2uuto8_DL2jg"
     ]
-   }
+   },
+   "tags": [
+    "News",
+    "TV"
+   ]
   },
   "Chris Brown": {
    "title": "Chris Brown",
@@ -2699,6 +2991,11 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80196216"
     }
+   ],
+   "tags": [
+    "Hip-hop",
+    "R&B",
+    "Pop"
    ]
   },
   "Chris Hemsworth": {
@@ -2724,7 +3021,10 @@ window.BIG_ABOUT = {
     "x": [
      "chrishemsworth"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "ChuChu TV": {
    "title": "ChuChu TV",
@@ -2738,7 +3038,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCBnZ16ahKA2DZ_T5W0FPUXg"
     ]
-   }
+   },
+   "tags": [
+    "For kids",
+    "Animation"
+   ]
   },
   "Clix (gamer)": {
    "title": "Clix (gamer)",
@@ -2767,7 +3071,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCym0XKpmoSl594oT9yhEk0Q"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Coca-Cola": {
    "title": "Coca-Cola",
@@ -2793,7 +3103,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCosXctaTYxN4YPIvI5Fpcrw"
     ]
-   }
+   },
+   "tags": [
+    "Brands"
+   ]
   },
   "Cocomelon": {
    "title": "Cocomelon",
@@ -2816,7 +3129,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCbCmjCuTUZos6Inko4u57UQ"
     ]
-   }
+   },
+   "tags": [
+    "For kids",
+    "Animation"
+   ]
   },
   "Coldplay": {
    "title": "Coldplay",
@@ -2848,7 +3165,11 @@ window.BIG_ABOUT = {
      "UCDPM_n1atn2ijUwHd0NNRQw",
      "UCfJOsk44wjzby9H64jDd4Nw"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Pop"
+   ]
   },
   "Colors TV": {
    "title": "Colors TV",
@@ -2869,7 +3190,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC55IWqFLDH1Xp7iu1_xknRA"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "Coringa (streamer)": {
    "title": "Coringa (streamer)",
@@ -2897,7 +3221,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCnYjd7cPNluC7Hi9AZrBNMw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Coscu": {
    "title": "Coscu",
@@ -2908,7 +3237,11 @@ window.BIG_ABOUT = {
    "by": "TRESCO",
    "license": "CC BY 3.0",
    "licenseLink": "https://creativecommons.org/licenses/by/3.0",
-   "item": "Q105669629"
+   "item": "Q105669629",
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Criminal Case (video game)": {
    "title": "Criminal Case (video game)",
@@ -2919,7 +3252,10 @@ window.BIG_ABOUT = {
     "facebook": [
      "CriminalCaseGame"
     ]
-   }
+   },
+   "tags": [
+    "Gaming"
+   ]
   },
   "Cristiano Ronaldo": {
    "title": "Cristiano Ronaldo",
@@ -2944,7 +3280,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCtxD0x6AuNNqdXO9Wp5GHew"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Céline Dept": {
    "title": "Céline Dept",
@@ -2966,7 +3305,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC1a2ZCw7tugRZYRMnecNj3A"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Daddy Yankee": {
    "title": "Daddy Yankee",
@@ -2995,7 +3337,11 @@ window.BIG_ABOUT = {
     "x": [
      "daddy_yankee"
     ]
-   }
+   },
+   "tags": [
+    "Reggaeton",
+    "Latin"
+   ]
   },
   "Dakotaz": {
    "title": "Dakotaz",
@@ -3018,13 +3364,21 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC6ktW65B9xSqrGZVLDn2uEA"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams"
+   ]
   },
   "Dangal (TV channel)": {
    "title": "Dangal (TV channel)",
    "text": "Dangal TV is an Indian general entertainment television channel owned by Enterr10 Television Network. It was launched in 2009 as a Bhojpuri-language movie channel but was later converted into a Hindi entertainment channel. Its programming consists of scripted television shows.",
    "link": "https://en.wikipedia.org/wiki/Dangal_(TV_channel)",
-   "item": "Q17997068"
+   "item": "Q17997068",
+   "tags": [
+    "TV"
+   ]
   },
   "David Beckham": {
    "title": "David Beckham",
@@ -3053,6 +3407,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/81223488"
     }
+   ],
+   "tags": [
+    "Football"
    ]
   },
   "David Guetta": {
@@ -3086,7 +3443,10 @@ window.BIG_ABOUT = {
      "davidguetta",
      "fmifofficial"
     ]
-   }
+   },
+   "tags": [
+    "Electronic"
+   ]
   },
   "Dean Martin": {
    "title": "Dean Martin",
@@ -3114,7 +3474,12 @@ window.BIG_ABOUT = {
      "UCWbQ2D5aaB4tpqIE4TzTAAA",
      "UC_mPFw8OyrxpIlo9TH325Wg"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Jazz",
+    "Country"
+   ]
   },
   "Deepika Padukone": {
    "title": "Deepika Padukone",
@@ -3142,7 +3507,10 @@ window.BIG_ABOUT = {
     "x": [
      "deepikapadukone"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Demi Lovato": {
    "title": "Demi Lovato",
@@ -3170,7 +3538,12 @@ window.BIG_ABOUT = {
     "x": [
      "ddlovato"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Rock",
+    "Films and series"
+   ]
   },
   "Dhar Mann": {
    "title": "Dhar Mann",
@@ -3186,7 +3559,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC_hK9fOxyy_TM8FJGXIyG8Q"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Disha Patani": {
    "title": "Disha Patani",
@@ -3217,7 +3593,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCv8j8BrOjCMcT8fwVHYRPgg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Dixie D'Amelio": {
    "title": "Dixie D'Amelio",
@@ -3248,7 +3627,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCLOEGprmycLLbyzBj2jozLg"
     ]
-   }
+   },
+   "tags": [
+    "Pop"
+   ]
   },
   "Doja Cat": {
    "title": "Doja Cat",
@@ -3282,7 +3664,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCzpl23pGTHVYqvKsgY0A-_w"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "R&B",
+    "Indie",
+    "Electronic"
+   ]
   },
   "Domelipa": {
    "title": "Domelipa",
@@ -3307,7 +3695,11 @@ window.BIG_ABOUT = {
     "tiktok": [
      "domelipa"
     ]
-   }
+   },
+   "tags": [
+    "Comedy",
+    "Dance"
+   ]
   },
   "Don Toliver": {
    "title": "Don Toliver",
@@ -3338,7 +3730,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCgT01FILdWB9BsXBXKjpQ7A"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "R&B"
+   ]
   },
   "Donald Trump": {
    "title": "Donald Trump",
@@ -3377,6 +3773,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80206395"
     }
+   ],
+   "tags": [
+    "Politics"
    ]
   },
   "DrLupo": {
@@ -3396,7 +3795,12 @@ window.BIG_ABOUT = {
     "x": [
      "DrLupo"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams"
+   ]
   },
   "Drake (musician)": {
    "title": "Drake (musician)",
@@ -3424,7 +3828,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCByOQJjav0CUDwxCk-jVNRQ"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "R&B",
+    "Pop"
+   ]
   },
   "Dream (YouTuber)": {
    "title": "Dream (YouTuber)",
@@ -3443,7 +3852,11 @@ window.BIG_ABOUT = {
     "tiktok": [
      "dreamwastakenwastaken"
     ]
-   }
+   },
+   "tags": [
+    "Minecraft",
+    "Gaming"
+   ]
   },
   "Dua Lipa": {
    "title": "Dua Lipa",
@@ -3475,7 +3888,13 @@ window.BIG_ABOUT = {
      "UC-J-KZfRV8c13fOCkhXdLiQ",
      "UCzVb0SIXp9q9PeKCcFjsBtA"
     ]
-   }
+   },
+   "tags": [
+    "Indie",
+    "Electronic",
+    "Pop",
+    "Funk and disco"
+   ]
   },
   "Dude Perfect": {
    "title": "Dude Perfect",
@@ -3503,7 +3922,11 @@ window.BIG_ABOUT = {
      "UCRijo3ddMTht_IHyNSNXpNQ",
      "UCmo9ZEJ3ipgaZdkiRRYtLAg"
     ]
-   }
+   },
+   "tags": [
+    "Sports",
+    "Comedy"
+   ]
   },
   "Duke Dennis": {
    "title": "Duke Dennis",
@@ -3528,7 +3951,11 @@ window.BIG_ABOUT = {
     "x": [
      "ImDukeDennis"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Dwayne Johnson": {
    "title": "Dwayne Johnson",
@@ -3557,7 +3984,11 @@ window.BIG_ABOUT = {
      "UCBdw4dLCLLHmTgAOnW4V0hQ",
      "UCUsyzSctz8ZkE6RBHs8Vwxg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Wrestling"
+   ]
   },
   "EA Sports FC": {
    "title": "EA Sports FC",
@@ -3567,7 +3998,11 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:EA_Sports_FC_logo.svg",
    "by": "Electronic Arts",
    "license": "Public domain",
-   "item": "Q120657541"
+   "item": "Q120657541",
+   "tags": [
+    "Gaming",
+    "Football"
+   ]
   },
   "ESL (company)": {
    "title": "ESL (company)",
@@ -3584,7 +4019,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC0G2qz-hoaCswQNgoWU_LTw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Esports"
+   ]
   },
   "ESPN": {
    "title": "ESPN",
@@ -3604,7 +4043,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCiWLfSweyRNmLpgEHekhoAg"
     ]
-   }
+   },
+   "tags": [
+    "Sports",
+    "TV"
+   ]
   },
   "Eagles (band)": {
    "title": "Eagles (band)",
@@ -3633,7 +4076,11 @@ window.BIG_ABOUT = {
      "UC49r4GNHHpc-eQ9hmD2Rg6A",
      "UCPTypnDNlOZVnD7MY30_YBw"
     ]
-   }
+   },
+   "tags": [
+    "Country",
+    "Rock"
+   ]
   },
   "Ed Sheeran": {
    "title": "Ed Sheeran",
@@ -3664,7 +4111,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC0C-w0YjGpqDXGB8IHb662A"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "Soul",
+    "Rock",
+    "Electronic"
+   ]
   },
   "El Reino Infantil": {
    "title": "El Reino Infantil",
@@ -3678,7 +4131,10 @@ window.BIG_ABOUT = {
     "x": [
      "Reino_Infantil"
     ]
-   }
+   },
+   "tags": [
+    "For kids"
+   ]
   },
   "El Rubius": {
    "title": "El Rubius",
@@ -3710,7 +4166,12 @@ window.BIG_ABOUT = {
      "UCXazgXDIYyWH-yXLAkcrFxw",
      "UCcjIvuxmWlS5IEQ0JdPV4Ng"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Vlogs",
+    "Live streams"
+   ]
   },
   "Ellen DeGeneres": {
    "title": "Ellen DeGeneres",
@@ -3733,7 +4194,11 @@ window.BIG_ABOUT = {
      "TheEllenShow",
      "ellendegeneres"
     ]
-   }
+   },
+   "tags": [
+    "TV",
+    "Comedy"
+   ]
   },
   "Ellie Goulding": {
    "title": "Ellie Goulding",
@@ -3761,7 +4226,13 @@ window.BIG_ABOUT = {
     "x": [
      "elliegoulding"
     ]
-   }
+   },
+   "tags": [
+    "Indie",
+    "Pop",
+    "Rock",
+    "Electronic"
+   ]
   },
   "Elon Musk": {
    "title": "Elon Musk",
@@ -3782,7 +4253,12 @@ window.BIG_ABOUT = {
      "cyb3rgam3r420",
      "elonmusk"
     ]
-   }
+   },
+   "tags": [
+    "Tech",
+    "Space",
+    "Business"
+   ]
   },
   "Elton John": {
    "title": "Elton John",
@@ -3814,7 +4290,11 @@ window.BIG_ABOUT = {
      "UCcd0tBtip8YzdTCUw3OVv_Q",
      "UCn9i4cdLe14CbsOycTbKMoA"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "R&B"
+   ]
   },
   "Elvis Presley": {
    "title": "Elvis Presley",
@@ -3838,7 +4318,13 @@ window.BIG_ABOUT = {
     "x": [
      "ElvisPresley"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Country",
+    "R&B",
+    "Blues"
+   ]
   },
   "Elxokas": {
    "title": "Elxokas",
@@ -3858,7 +4344,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC9c4rND1mNP-XrWQjbFxp8g"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Eminem": {
    "title": "Eminem",
@@ -3890,7 +4380,10 @@ window.BIG_ABOUT = {
      "UC20vb-R_px4CguHzzBPhoyQ",
      "UCfM3zsQsOnfWNUppiycmBuw"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop"
+   ]
   },
   "Emma Watson": {
    "title": "Emma Watson",
@@ -3915,7 +4408,10 @@ window.BIG_ABOUT = {
     "x": [
      "EmmaWatson"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Enhypen": {
    "title": "Enhypen",
@@ -3943,7 +4439,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCArLZtok93cO5R9RI4_Y5Jw"
     ]
-   }
+   },
+   "tags": [
+    "K-pop"
+   ]
   },
   "Erling Haaland": {
    "title": "Erling Haaland",
@@ -3973,7 +4472,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCOlyWftmF4SxONwrS1KUsxA"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "FC Barcelona": {
    "title": "FC Barcelona",
@@ -4009,6 +4511,9 @@ window.BIG_ABOUT = {
      "title": "FC Barcelona, A New Era",
      "on": "Prime Video"
     }
+   ],
+   "tags": [
+    "Football"
    ]
   },
   "FC Bayern Munich": {
@@ -4033,7 +4538,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCZkcxFIsqW5htimoUQKA0iA"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "FIFA World Cup": {
    "title": "FIFA World Cup",
@@ -4053,7 +4561,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCpcTrCXblq78GZrTUTLWeBw"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Fabrizio Romano": {
    "title": "Fabrizio Romano",
@@ -4078,7 +4589,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCX1em-uaFMS02Rrk_Bowyng"
     ]
-   }
+   },
+   "tags": [
+    "Football",
+    "News"
+   ]
   },
   "Facebook": {
    "title": "Facebook",
@@ -4098,7 +4613,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCcr9tciZbuvJrEVAgIXCp8Q"
     ]
-   }
+   },
+   "tags": [
+    "Social media"
+   ]
   },
   "Faker (gamer)": {
    "title": "Faker (gamer)",
@@ -4126,7 +4644,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCpJw2H9KKqwCCGQKRh1Bf2w"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Esports"
+   ]
   },
   "Fast & Furious": {
    "title": "Fast & Furious",
@@ -4146,7 +4668,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCJCx8aQrdx_ueXPmxTD2odQ"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Cars"
+   ]
   },
   "Fede Vigevani": {
    "title": "Fede Vigevani",
@@ -4162,7 +4688,10 @@ window.BIG_ABOUT = {
     "instagram": [
      "fedevigevani"
     ]
-   }
+   },
+   "tags": [
+    "Pranks"
+   ]
   },
   "Fernanfloo": {
    "title": "Fernanfloo",
@@ -4187,7 +4716,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCV4xOVpbcV8SdueDCOxLXtQ"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Comedy"
+   ]
   },
   "Fiersa Besari": {
    "title": "Fiersa Besari",
@@ -4209,7 +4742,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCw9dUbhQi971MzsLAL8Cwlw"
     ]
-   }
+   },
+   "tags": [
+    "Indie"
+   ]
   },
   "Fleetwood Mac": {
    "title": "Fleetwood Mac",
@@ -4234,7 +4770,12 @@ window.BIG_ABOUT = {
      "UCAb60rVrvVQVfSgrX1UWb0g",
      "UCCzULu3prrEaPvM2ZtkJlYQ"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Blues",
+    "Pop"
+   ]
   },
   "Fortnite Battle Royale": {
    "title": "Fortnite Battle Royale",
@@ -4257,7 +4798,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UClG8odDC8TS6Zpqk9CGVQiQ"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite"
+   ]
   },
   "Fox News": {
    "title": "Fox News",
@@ -4278,7 +4823,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCXIJgqnII2ZOINSWNOGFThA"
     ]
-   }
+   },
+   "tags": [
+    "News",
+    "TV",
+    "Politics"
+   ]
   },
   "Frank Sinatra": {
    "title": "Frank Sinatra",
@@ -4311,6 +4861,11 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80176323"
     }
+   ],
+   "tags": [
+    "Jazz",
+    "Pop",
+    "Blues"
    ]
   },
   "Fuerza Regida": {
@@ -4342,7 +4897,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCFLI6KAjrKRtydD7KqiYvAw"
     ]
-   }
+   },
+   "tags": [
+    "Regional Mexican"
+   ]
   },
   "Future (rapper)": {
    "title": "Future (rapper)",
@@ -4368,7 +4926,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCSDvKdIQOwTfcyOimSi9oYA"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "R&B"
+   ]
   },
   "Gal Gadot": {
    "title": "Gal Gadot",
@@ -4396,7 +4958,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCL8oxjGMFo6UvTSjGe2sNOA"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Fashion"
+   ]
   },
   "Gaules": {
    "title": "Gaules",
@@ -4410,7 +4976,12 @@ window.BIG_ABOUT = {
     "twitch": [
      "Gaules"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Geo Entertainment": {
    "title": "Geo Entertainment",
@@ -4430,7 +5001,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCe9JSDmyqNgA_l2BzGHq1Ug"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "GeorgeNotFound": {
    "title": "GeorgeNotFound",
@@ -4454,7 +5028,12 @@ window.BIG_ABOUT = {
     "twitch": [
      "georgenotfound"
     ]
-   }
+   },
+   "tags": [
+    "Minecraft",
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Georgina Rodríguez": {
    "title": "Georgina Rodríguez",
@@ -4480,6 +5059,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/81423622"
     }
+   ],
+   "tags": [
+    "Fashion"
    ]
   },
   "Germán Garmendia": {
@@ -4512,7 +5094,10 @@ window.BIG_ABOUT = {
      "UCYiGq8XF7YQD00x7wAd62Zg",
      "UCZJ7m7EnCNodqnu5SAtg8eQ"
     ]
-   }
+   },
+   "tags": [
+    "Comedy"
+   ]
   },
   "Gigi Hadid": {
    "title": "Gigi Hadid",
@@ -4534,7 +5119,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "gigihadid"
     ]
-   }
+   },
+   "tags": [
+    "Fashion"
+   ]
   },
   "Global Times": {
    "title": "Global Times",
@@ -4551,7 +5139,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCO9SfFMUHEeMXt1EKIcN1oA"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "Goldmines Telefilms": {
    "title": "Goldmines Telefilms",
@@ -4571,7 +5162,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCyoXW-Dse7fURq30EWl_CUA"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Google": {
    "title": "Google",
@@ -4594,7 +5188,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "google"
     ]
-   }
+   },
+   "tags": [
+    "Tech"
+   ]
   },
   "Gordon Ramsay": {
    "title": "Gordon Ramsay",
@@ -4622,7 +5219,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCIEv3lZ_tNXHzL3ox-_uUGQ"
     ]
-   }
+   },
+   "tags": [
+    "Cooking",
+    "TV"
+   ]
   },
   "Got Talent": {
    "title": "Got Talent",
@@ -4632,7 +5233,11 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:Got_Talent_logo.PNG",
    "by": "Got Talent",
    "license": "Public domain",
-   "item": "Q8327345"
+   "item": "Q8327345",
+   "tags": [
+    "TV",
+    "Talent shows"
+   ]
   },
   "Grand Theft Auto VI": {
    "title": "Grand Theft Auto VI",
@@ -4646,7 +5251,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCVv06WgQHmobWrtnna5nkhw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming"
+   ]
   },
   "Halsey (singer)": {
    "title": "Halsey (singer)",
@@ -4679,7 +5287,13 @@ window.BIG_ABOUT = {
      "UC3BBS0-pODIeS8QGX_qtrCg",
      "UCOCgB3xd-B-1qAm-hR9OLrA"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "R&B",
+    "Rock",
+    "Indie"
+   ]
   },
   "Harry Potter": {
    "title": "Harry Potter",
@@ -4694,7 +5308,10 @@ window.BIG_ABOUT = {
     "instagram": [
      "harrypotterfilm"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Harry Styles": {
    "title": "Harry Styles",
@@ -4724,7 +5341,12 @@ window.BIG_ABOUT = {
      "UCZFWPqqPkFlNwIxcpsLOwew",
      "UCbOCbp5gXL8jigIBZLqMPrw"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Folk",
+    "Pop"
+   ]
   },
   "Hillary Clinton": {
    "title": "Hillary Clinton",
@@ -4748,7 +5370,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCLRYsOHrkk5qcIhtq033bLQ"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "History Channel": {
    "title": "History Channel",
@@ -4772,7 +5397,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC9MAhZQQd9egwWCxrwSIsJQ"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "Hrithik Roshan": {
    "title": "Hrithik Roshan",
@@ -4794,7 +5422,10 @@ window.BIG_ABOUT = {
     "x": [
      "iHrithik"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Huawei": {
    "title": "Huawei",
@@ -4821,13 +5452,20 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCtjV1_XU6gvPYyreaFScxBQ"
     ]
-   }
+   },
+   "tags": [
+    "Tech",
+    "Brands"
+   ]
   },
   "Hum TV": {
    "title": "Hum TV",
    "text": "Hum TV HD is a 24-hour Urdu general entertainment TV channel based in Karachi, Pakistan. It was founded by Sultana Siddiqui and Duraid Qureshi in 2005.",
    "link": "https://en.wikipedia.org/wiki/Hum_TV",
-   "item": "Q640903"
+   "item": "Q640903",
+   "tags": [
+    "TV"
+   ]
   },
   "Hybe": {
    "title": "Hybe",
@@ -4847,7 +5485,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC3IZKseVpdzPSBaWxBxundA"
     ]
-   }
+   },
+   "tags": [
+    "Record label",
+    "K-pop"
+   ]
   },
   "IShowSpeed": {
    "title": "IShowSpeed",
@@ -4878,7 +5520,10 @@ window.BIG_ABOUT = {
     "x": [
      "ishowspeedsui"
     ]
-   }
+   },
+   "tags": [
+    "Live streams"
+   ]
   },
   "Ibai Llanos": {
    "title": "Ibai Llanos",
@@ -4909,7 +5554,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCaY_-ksFSQtTGk0y1HA_3YQ"
     ]
-   }
+   },
+   "tags": [
+    "Live streams",
+    "Esports"
+   ]
   },
   "IlloJuan": {
    "title": "IlloJuan",
@@ -4935,7 +5584,11 @@ window.BIG_ABOUT = {
      "UCKvoBRFqMNqvuSvFBiNadgw",
      "UCYLtdpKKvlzXe4ifcBU3cjw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Imagine Dragons": {
    "title": "Imagine Dragons",
@@ -4963,7 +5616,11 @@ window.BIG_ABOUT = {
     "x": [
      "Imaginedragons"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Pop"
+   ]
   },
   "Instagram": {
    "title": "Instagram",
@@ -4985,7 +5642,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCHQU99yKRd_BQVSci2MZ08w"
     ]
-   }
+   },
+   "tags": [
+    "Social media"
+   ]
   },
   "International Cricket Council": {
    "title": "International Cricket Council",
@@ -5013,7 +5673,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCt2JXOLNxqry7B_4rRZME3Q"
     ]
-   }
+   },
+   "tags": [
+    "Cricket"
+   ]
   },
   "Issei (internet personality)": {
    "title": "Issei (internet personality)",
@@ -5027,7 +5690,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC6QZ_ss3i_8qLV_RczPZBkw"
     ]
-   }
+   },
+   "tags": [
+    "Comedy",
+    "Challenges",
+    "Vlogs"
+   ]
   },
   "Ivana Alawi": {
    "title": "Ivana Alawi",
@@ -5052,7 +5720,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCypeLkg3Ne5-LIyiB41b1GQ"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "J Balvin": {
    "title": "J Balvin",
@@ -5083,7 +5754,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCt-k6JwNWHMXDBGm9IYHdsg"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "Reggaeton"
+   ]
   },
   "Jackie Chan": {
    "title": "Jackie Chan",
@@ -5109,7 +5784,11 @@ window.BIG_ABOUT = {
     "x": [
      "EyeOfJackieChan"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Comedy"
+   ]
   },
   "Jacqueline Fernandez": {
    "title": "Jacqueline Fernandez",
@@ -5138,7 +5817,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCB2IrnvMrqlz0ngNtmtBfKg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "James Charles": {
    "title": "James Charles",
@@ -5169,7 +5851,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCucot-Zp428OwkyRm2I7v2Q"
     ]
-   }
+   },
+   "tags": [
+    "Beauty"
+   ]
   },
   "Jason Derulo": {
    "title": "Jason Derulo",
@@ -5201,7 +5886,12 @@ window.BIG_ABOUT = {
      "UCA7oqkXUZIlT8QXhxaIR4RA",
      "UCe3yZzUwpmy2eKKmF9svX0Q"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Hip-hop",
+    "Pop"
+   ]
   },
   "Jason Statham": {
    "title": "Jason Statham",
@@ -5220,7 +5910,10 @@ window.BIG_ABOUT = {
     "instagram": [
      "jasonstatham"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Jay-Z": {
    "title": "Jay-Z",
@@ -5249,7 +5942,10 @@ window.BIG_ABOUT = {
      "UCN-sc1xJr-QQNj_uNIM9wTA",
      "UC_Bf08Y-3m6CMAvTms3EkKg"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop"
+   ]
   },
   "Jennie (singer)": {
    "title": "Jennie (singer)",
@@ -5278,7 +5974,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCNYi_zGmR519r5gYdOKLTjQ"
     ]
-   }
+   },
+   "tags": [
+    "K-pop",
+    "Hip-hop",
+    "Pop"
+   ]
   },
   "Jennifer Lopez": {
    "title": "Jennifer Lopez",
@@ -5317,6 +6018,12 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/70085949"
     }
+   ],
+   "tags": [
+    "Pop",
+    "Latin",
+    "R&B",
+    "Films and series"
    ]
   },
   "Jess No Limit": {
@@ -5334,7 +6041,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCvh1at6xpV1ytYOAzxmqUsA"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Esports"
+   ]
   },
   "Jimin": {
    "title": "Jimin",
@@ -5353,7 +6064,10 @@ window.BIG_ABOUT = {
     "spotify": [
      "1oSPZhvZMIrWW5I41kPkkY"
     ]
-   }
+   },
+   "tags": [
+    "K-pop"
+   ]
   },
   "Jimmy Fallon": {
    "title": "Jimmy Fallon",
@@ -5378,7 +6092,11 @@ window.BIG_ABOUT = {
     "x": [
      "jimmyfallon"
     ]
-   }
+   },
+   "tags": [
+    "TV",
+    "Comedy"
+   ]
   },
   "Jisoo": {
    "title": "Jisoo",
@@ -5403,7 +6121,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCRE-097LGtx_Zo7LrHvkycA"
     ]
-   }
+   },
+   "tags": [
+    "K-pop",
+    "Films and series"
+   ]
   },
   "JoJo Siwa": {
    "title": "JoJo Siwa",
@@ -5434,7 +6156,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCeV2O_6QmFaaKBZHY3bJgsA"
     ]
-   }
+   },
+   "tags": [
+    "Dance",
+    "Pop"
+   ]
   },
   "Joe Biden": {
    "title": "Joe Biden",
@@ -5455,7 +6181,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCWNpXitY8eJ-ku6M-v25MKw"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "John Cena": {
    "title": "John Cena",
@@ -5480,7 +6209,11 @@ window.BIG_ABOUT = {
     "x": [
      "JohnCena"
     ]
-   }
+   },
+   "tags": [
+    "Wrestling",
+    "Films and series"
+   ]
   },
   "John Lennon": {
    "title": "John Lennon",
@@ -5510,7 +6243,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCYU4eunPInnHTNWfGvOgkbg"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Pop"
+   ]
   },
   "José Feliciano": {
    "title": "José Feliciano",
@@ -5532,7 +6269,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCr8cOYxkxaG_NOjQMd6D_CQ"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "Rock"
+   ]
   },
   "Justin Bieber": {
    "title": "Justin Bieber",
@@ -5559,7 +6300,12 @@ window.BIG_ABOUT = {
     "x": [
      "justinbieber"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Electronic",
+    "Pop"
+   ]
   },
   "Justin Timberlake": {
    "title": "Justin Timberlake",
@@ -5591,7 +6337,11 @@ window.BIG_ABOUT = {
      "UC-y8ci7xfsu4L3zkSuHae0A",
      "UC6VwktUsQQDCkHG1h6YftAQ"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Pop"
+   ]
   },
   "Juventus FC": {
    "title": "Juventus FC",
@@ -5618,7 +6368,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCLzKhsxrExAC6yAdtZ-BOWw"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Jynxzi": {
    "title": "Jynxzi",
@@ -5640,7 +6393,11 @@ window.BIG_ABOUT = {
     "x": [
      "jynxzi"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "KFC": {
    "title": "KFC",
@@ -5651,7 +6408,10 @@ window.BIG_ABOUT = {
    "by": "Ktkvtsh",
    "license": "CC BY 4.0",
    "licenseLink": "https://creativecommons.org/licenses/by/4.0",
-   "item": "Q524757"
+   "item": "Q524757",
+   "tags": [
+    "Brands"
+   ]
   },
   "Kai Cenat": {
    "title": "Kai Cenat",
@@ -5683,7 +6443,11 @@ window.BIG_ABOUT = {
      "UCoEmptob-eEGKk18c2VplJg",
      "UCvCfpQXRXdJdL07pzTIA6Cw"
     ]
-   }
+   },
+   "tags": [
+    "Live streams",
+    "Comedy"
+   ]
   },
   "KallMeKris": {
    "title": "KallMeKris",
@@ -5711,7 +6475,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCiciOsypkXcqSFqSPd-NRVA"
     ]
-   }
+   },
+   "tags": [
+    "Comedy"
+   ]
   },
   "Kanye West": {
    "title": "Kanye West",
@@ -5748,6 +6515,12 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/81426972"
     }
+   ],
+   "tags": [
+    "Hip-hop",
+    "R&B",
+    "Electronic",
+    "Pop"
    ]
   },
   "Karim Benzema": {
@@ -5780,6 +6553,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80241876"
     }
+   ],
+   "tags": [
+    "Football"
    ]
   },
   "Karl Jacobs": {
@@ -5805,7 +6581,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCrYrcFGGs_nke1MggS8Jvqg"
     ]
-   }
+   },
+   "tags": [
+    "Minecraft",
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Karol G": {
    "title": "Karol G",
@@ -5834,7 +6615,11 @@ window.BIG_ABOUT = {
      "KarolGmusic",
      "karolg"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "Reggaeton"
+   ]
   },
   "Katrina Kaif": {
    "title": "Katrina Kaif",
@@ -5859,7 +6644,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCf85V7re9yyXpj4sBjDI-Vg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Katy Perry": {
    "title": "Katy Perry",
@@ -5887,7 +6675,13 @@ window.BIG_ABOUT = {
     "x": [
      "katyperry"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Rock",
+    "Electronic",
+    "Gospel"
+   ]
   },
   "Kelly Clarkson": {
    "title": "Kelly Clarkson",
@@ -5917,7 +6711,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCoRUmyNL8KEYftmxRA2n3SQ"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Rock",
+    "Pop"
+   ]
   },
   "Kendall Jenner": {
    "title": "Kendall Jenner",
@@ -5943,7 +6742,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCnQnYo2NI4ozagGFCcsj9DQ"
     ]
-   }
+   },
+   "tags": [
+    "Fashion",
+    "Reality TV"
+   ]
   },
   "Kendrick Lamar": {
    "title": "Kendrick Lamar",
@@ -5983,6 +6786,11 @@ window.BIG_ABOUT = {
      "on": "Prime Video",
      "link": "https://en.wikipedia.org/wiki/Kendrick_Lamar_Live:_The_Big_Steppers_Tour"
     }
+   ],
+   "tags": [
+    "Hip-hop",
+    "Jazz",
+    "Pop"
    ]
   },
   "Kevin Durant": {
@@ -6002,7 +6810,10 @@ window.BIG_ABOUT = {
     "instagram": [
      "easymoneysniper"
     ]
-   }
+   },
+   "tags": [
+    "Basketball"
+   ]
   },
   "Kevin Hart": {
    "title": "Kevin Hart",
@@ -6027,7 +6838,11 @@ window.BIG_ABOUT = {
     "x": [
      "KevinHart4real"
     ]
-   }
+   },
+   "tags": [
+    "Comedy",
+    "Films and series"
+   ]
   },
   "Khaby Lame": {
    "title": "Khaby Lame",
@@ -6052,7 +6867,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC86suRFnqiw8zN6LIYxddYQ"
     ]
-   }
+   },
+   "tags": [
+    "Comedy"
+   ]
   },
   "Khalid (singer)": {
    "title": "Khalid (singer)",
@@ -6083,7 +6901,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCkntT5Je5DDopF70YUsnuEQ"
     ]
-   }
+   },
+   "tags": [
+    "R&B"
+   ]
   },
   "Khloé Kardashian": {
    "title": "Khloé Kardashian",
@@ -6108,7 +6929,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCJy0RHFC64EC-kqWOfhCb_g"
     ]
-   }
+   },
+   "tags": [
+    "Reality TV",
+    "Business"
+   ]
   },
   "Kids Diana Show": {
    "title": "Kids Diana Show",
@@ -6128,7 +6953,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCk8GzjMOrta8yxDcKfylJYw"
     ]
-   }
+   },
+   "tags": [
+    "For kids"
+   ]
   },
   "Kim Kardashian": {
    "title": "Kim Kardashian",
@@ -6159,7 +6987,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCeNhHgTE36tTQkJsjPaPwnA"
     ]
-   }
+   },
+   "tags": [
+    "Reality TV",
+    "Business"
+   ]
   },
   "Kimberly Loaiza": {
    "title": "Kimberly Loaiza",
@@ -6187,7 +7019,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCQZfFRohQ7UX-0CdXl-6pwQ"
     ]
-   }
+   },
+   "tags": [
+    "Vlogs",
+    "Reggaeton",
+    "Latin"
+   ]
   },
   "KondZilla": {
    "title": "KondZilla",
@@ -6209,7 +7046,11 @@ window.BIG_ABOUT = {
     "x": [
      "kondzilla"
     ]
-   }
+   },
+   "tags": [
+    "Record label",
+    "Brazilian funk"
+   ]
   },
   "Kourtney Kardashian": {
    "title": "Kourtney Kardashian",
@@ -6234,7 +7075,11 @@ window.BIG_ABOUT = {
     "x": [
      "kourtneykardash"
     ]
-   }
+   },
+   "tags": [
+    "Reality TV",
+    "Business"
+   ]
   },
   "Kylian Mbappé": {
    "title": "Kylian Mbappé",
@@ -6259,7 +7104,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCTiJGWJiDJYlMQYUchNrHkA"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Kylie Jenner": {
    "title": "Kylie Jenner",
@@ -6287,7 +7135,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCWkYXtnAuu7VTLPwUcRSB6A"
     ]
-   }
+   },
+   "tags": [
+    "Reality TV",
+    "Business"
+   ]
   },
   "La Liga": {
    "title": "La Liga",
@@ -6311,7 +7163,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCTv-XvfzLX3i4IGWAm4sbmA"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "La rosa de Guadalupe": {
    "title": "La rosa de Guadalupe",
@@ -6325,7 +7180,11 @@ window.BIG_ABOUT = {
     "instagram": [
      "larosadeguadalupeof"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "TV"
+   ]
   },
   "Lady Gaga": {
    "title": "Lady Gaga",
@@ -6364,6 +7223,10 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80196586"
     }
+   ],
+   "tags": [
+    "Pop",
+    "Electronic"
    ]
   },
   "Lamine Yamal": {
@@ -6383,7 +7246,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "lamine.yamal"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Lana Del Rey": {
    "title": "Lana Del Rey",
@@ -6411,7 +7277,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCqk3CdGN_j8IR9z4uBbVPSg"
     ]
-   }
+   },
+   "tags": [
+    "Indie",
+    "Rock",
+    "Pop",
+    "R&B"
+   ]
   },
   "LeBron James": {
    "title": "LeBron James",
@@ -6433,7 +7305,10 @@ window.BIG_ABOUT = {
     "x": [
      "KingJames"
     ]
-   }
+   },
+   "tags": [
+    "Basketball"
+   ]
   },
   "Liam Payne": {
    "title": "Liam Payne",
@@ -6465,7 +7340,11 @@ window.BIG_ABOUT = {
      "UCZIrDb4j3_dJf3G9jROboZQ",
      "UCcG6pdVejvmvWSDRJfmeB8A"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Pop"
+   ]
   },
   "Like Nastya": {
    "title": "Like Nastya",
@@ -6484,7 +7363,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "likenastya"
     ]
-   }
+   },
+   "tags": [
+    "For kids"
+   ]
   },
   "Lil Wayne": {
    "title": "Lil Wayne",
@@ -6512,7 +7394,10 @@ window.BIG_ABOUT = {
     "x": [
      "LilTunechi"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop"
+   ]
   },
   "Linkin Park": {
    "title": "Linkin Park",
@@ -6544,7 +7429,13 @@ window.BIG_ABOUT = {
      "UCZU9T1ceaOgwfLRq7OKFU4Q",
      "UCxgN32UVVztKAQd2HkXzBtw"
     ]
-   }
+   },
+   "tags": [
+    "Metal",
+    "Rock",
+    "Hip-hop",
+    "Pop"
+   ]
   },
   "Lionel Messi": {
    "title": "Lionel Messi",
@@ -6569,7 +7460,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCmkNr8WQC7zAC5TnYDI0wQw"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Lisa (rapper)": {
    "title": "Lisa (rapper)",
@@ -6594,7 +7488,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC35HKvKYPkri4Grd5KXl3wQ"
     ]
-   }
+   },
+   "tags": [
+    "K-pop",
+    "Hip-hop",
+    "Pop"
+   ]
   },
   "Liverpool F.C.": {
    "title": "Liverpool F.C.",
@@ -6617,7 +7516,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC9LQwHZoucFT94I2h6JOcjw"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Liza Anokhina": {
    "title": "Liza Anokhina",
@@ -6646,7 +7548,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCAAX74k3LXOeu2mjlDV0n9A"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Loren Gray": {
    "title": "Loren Gray",
@@ -6677,7 +7582,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCRYe4G08okte96rmocFNU1g"
     ]
-   }
+   },
+   "tags": [
+    "Lip sync",
+    "Pop"
+   ]
   },
   "Louis Tomlinson": {
    "title": "Louis Tomlinson",
@@ -6706,7 +7615,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCBSxVE6JoMg0WXvpm47OS3g"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ]
   },
   "Lucas and Marcus": {
    "title": "Lucas and Marcus",
@@ -6720,7 +7634,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "dobretwins"
     ]
-   }
+   },
+   "tags": [
+    "Dance"
+   ]
   },
   "Luccas Neto": {
    "title": "Luccas Neto",
@@ -6745,7 +7662,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC_gV70G_Y51LTa3qhu8KiEA"
     ]
-   }
+   },
+   "tags": [
+    "Comedy"
+   ]
   },
   "Ludwig Ahgren": {
    "title": "Ludwig Ahgren",
@@ -6773,7 +7693,12 @@ window.BIG_ABOUT = {
     "x": [
      "LudwigAhgren"
     ]
-   }
+   },
+   "tags": [
+    "Live streams",
+    "Gaming",
+    "Esports"
+   ]
   },
   "Madonna": {
    "title": "Madonna",
@@ -6801,7 +7726,13 @@ window.BIG_ABOUT = {
     "x": [
      "Madonna"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Electronic",
+    "R&B",
+    "Rock"
+   ]
   },
   "Maluma": {
    "title": "Maluma",
@@ -6826,7 +7757,13 @@ window.BIG_ABOUT = {
     "x": [
      "maluma"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "Reggaeton",
+    "Hip-hop",
+    "Rock"
+   ]
   },
   "Manchester City F.C.": {
    "title": "Manchester City F.C.",
@@ -6846,7 +7783,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCkzCjdRMrW2vXLx8mvPVLdQ"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Manchester United F.C.": {
    "title": "Manchester United F.C.",
@@ -6870,7 +7810,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC6yW44UGJJBvYTlfC7CRg2Q"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Marcelo (footballer, born 1988)": {
    "title": "Marcelo (footballer, born 1988)",
@@ -6898,7 +7841,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC7Atj6-H_v-MaXc7CbC7lRw"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Mariah Carey": {
    "title": "Mariah Carey",
@@ -6940,6 +7886,11 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80160347"
     }
+   ],
+   "tags": [
+    "Pop",
+    "Hip-hop",
+    "R&B"
    ]
   },
   "Mark Rober": {
@@ -6968,7 +7919,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCY1kMZp36IQSyNx_9h4mpCg"
     ]
-   }
+   },
+   "tags": [
+    "Science",
+    "DIY"
+   ]
   },
   "Mark Zuckerberg": {
    "title": "Mark Zuckerberg",
@@ -6989,7 +7944,11 @@ window.BIG_ABOUT = {
     "x": [
      "finkd"
     ]
-   }
+   },
+   "tags": [
+    "Tech",
+    "Business"
+   ]
   },
   "Maroon 5": {
    "title": "Maroon 5",
@@ -7021,7 +7980,11 @@ window.BIG_ABOUT = {
      "UCBVjMGOIkavEAhyqpxJ73Dw",
      "UCN1hnUccO4FD5WfM7ithXaw"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Pop"
+   ]
   },
   "Marshmello": {
    "title": "Marshmello",
@@ -7052,7 +8015,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCEdvpU2pFRCVqU6yIPyTpMQ"
     ]
-   }
+   },
+   "tags": [
+    "Electronic"
+   ]
   },
   "Marvel Entertainment": {
    "title": "Marvel Entertainment",
@@ -7071,7 +8037,10 @@ window.BIG_ABOUT = {
     "x": [
      "Marvel"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Masha and the Bear": {
    "title": "Masha and the Bear",
@@ -7094,7 +8063,11 @@ window.BIG_ABOUT = {
     "x": [
      "MashaAndTheBear"
     ]
-   }
+   },
+   "tags": [
+    "For kids",
+    "Animation"
+   ]
   },
   "McDonald's": {
    "title": "McDonald's",
@@ -7104,7 +8077,10 @@ window.BIG_ABOUT = {
    "file": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Golden_Arches.svg",
    "by": "McDonald's",
    "license": "Public domain",
-   "item": "Q38076"
+   "item": "Q38076",
+   "tags": [
+    "Brands"
+   ]
   },
   "Meta Platforms": {
    "title": "Meta Platforms",
@@ -7130,7 +8106,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC04FyDIvYXNecpbG8gyOw4A"
     ]
-   }
+   },
+   "tags": [
+    "Social media",
+    "Tech"
+   ]
   },
   "Mia Khalifa": {
    "title": "Mia Khalifa",
@@ -7196,7 +8176,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCHqQruhGENdmWy_oeH1f8QA"
     ]
-   }
+   },
+   "tags": [
+    "Jazz",
+    "Pop"
+   ]
   },
   "Michael Jackson": {
    "title": "Michael Jackson",
@@ -7226,7 +8210,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC5OrDvL9DscpcAstz7JnQGA"
     ]
-   }
+   },
+   "tags": [
+    "Funk and disco",
+    "R&B",
+    "Soul",
+    "Rock"
+   ]
   },
   "Michael Le": {
    "title": "Michael Le",
@@ -7248,7 +8238,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCf9TwPpe3zfQzGOYD2qM68w"
     ]
-   }
+   },
+   "tags": [
+    "Dance"
+   ]
   },
   "Mikecrack": {
    "title": "Mikecrack",
@@ -7267,7 +8260,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCqJ5zFEED1hWs0KNQCQuYdQ"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Animation",
+    "Minecraft"
+   ]
   },
   "Miley Cyrus": {
    "title": "Miley Cyrus",
@@ -7300,7 +8298,13 @@ window.BIG_ABOUT = {
      "UCdI8evszfZvyAl2UVCypkTA",
      "UCn7dB9UMTBDjKtEKBy_XISw"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Country",
+    "Rock",
+    "Hip-hop"
+   ]
   },
   "Millie Bobby Brown": {
    "title": "Millie Bobby Brown",
@@ -7319,7 +8323,10 @@ window.BIG_ABOUT = {
     "instagram": [
      "milliebobbybrown"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Mohamed Salah": {
    "title": "Mohamed Salah",
@@ -7341,7 +8348,10 @@ window.BIG_ABOUT = {
     "x": [
      "MoSalah"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "MoistCr1tikal": {
    "title": "MoistCr1tikal",
@@ -7376,7 +8386,12 @@ window.BIG_ABOUT = {
      "UC4EQHfzIbkL_Skit_iKt1aA",
      "UCq6VFHwMzcMXbuKyG7SQYIg"
     ]
-   }
+   },
+   "tags": [
+    "Live streams",
+    "Gaming",
+    "Comedy"
+   ]
   },
   "Mongraal": {
    "title": "Mongraal",
@@ -7399,7 +8414,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCpWim4NdcGFkG8x8kPROCwA"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Mr. Bean": {
    "title": "Mr. Bean",
@@ -7423,7 +8444,11 @@ window.BIG_ABOUT = {
      "UCEwIUtFBhaI2L2PuKv0KL2g",
      "UCkAGrHCLFmlK3H2kd6isipg"
     ]
-   }
+   },
+   "tags": [
+    "Comedy",
+    "Films and series"
+   ]
   },
   "MrBeast": {
    "title": "MrBeast",
@@ -7458,6 +8483,10 @@ window.BIG_ABOUT = {
      "on": "Prime Video",
      "link": "https://en.wikipedia.org/wiki/Beast_Games"
     }
+   ],
+   "tags": [
+    "Challenges",
+    "Giveaways"
    ]
   },
   "Myth (gamer)": {
@@ -7486,7 +8515,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCvQczq3aHiHRBGEx-BKdrcg"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams"
+   ]
   },
   "NASA": {
    "title": "NASA",
@@ -7512,7 +8546,11 @@ window.BIG_ABOUT = {
      "UCLA_DiR1FfKNvjuUpBHmylQ",
      "UC_aP7p621ATY_yAa8jMqUVA"
     ]
-   }
+   },
+   "tags": [
+    "Space",
+    "Science"
+   ]
   },
   "Narendra Modi": {
    "title": "Narendra Modi",
@@ -7535,7 +8573,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC1NF71EwP41VdjAU1iXdLkw"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "Nat King Cole": {
    "title": "Nat King Cole",
@@ -7563,6 +8604,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/80164143"
     }
+   ],
+   "tags": [
+    "Jazz"
    ]
   },
   "National Basketball Association": {
@@ -7590,7 +8634,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCWJ2lWNubArHWmf3FIHbfcQ"
     ]
-   }
+   },
+   "tags": [
+    "Basketball"
+   ]
   },
   "National Football League": {
    "title": "National Football League",
@@ -7621,7 +8668,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCDVYQ4Zhbm3S2dlz7P1GBDg"
     ]
-   }
+   },
+   "tags": [
+    "American football"
+   ]
   },
   "National Geographic": {
    "title": "National Geographic",
@@ -7639,7 +8689,11 @@ window.BIG_ABOUT = {
     "instagram": [
      "natgeo"
     ]
-   }
+   },
+   "tags": [
+    "Nature",
+    "Science"
+   ]
   },
   "Neha Kakkar": {
    "title": "Neha Kakkar",
@@ -7670,7 +8724,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCicMnWThgzNjUmqpd-nUTXQ"
     ]
-   }
+   },
+   "tags": [
+    "Indian music"
+   ]
   },
   "Netflix": {
    "title": "Netflix",
@@ -7687,7 +8744,10 @@ window.BIG_ABOUT = {
     "twitch": [
      "Netflix"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Neymar": {
    "title": "Neymar",
@@ -7720,6 +8780,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/81005126"
     }
+   ],
+   "tags": [
+    "Football"
    ]
   },
   "Niall Horan": {
@@ -7752,7 +8815,12 @@ window.BIG_ABOUT = {
      "UCPrwhIldj47n8JcqZ4Y_WFQ",
      "UCQcTX6rX7JhUpHg_T3STtoQ"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Folk",
+    "Pop"
+   ]
   },
   "Niana Guerrero": {
    "title": "Niana Guerrero",
@@ -7775,7 +8843,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCLysbxhOO_JPOPgcsPCMb8w"
     ]
-   }
+   },
+   "tags": [
+    "Dance"
+   ]
   },
   "Nick Eh 30": {
    "title": "Nick Eh 30",
@@ -7789,7 +8860,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCt9nYeSz90lnOnaVFjxFJzw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Nicki Minaj": {
    "title": "Nicki Minaj",
@@ -7817,7 +8894,13 @@ window.BIG_ABOUT = {
     "x": [
      "NICKIMINAJ"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "R&B",
+    "Electronic",
+    "Pop"
+   ]
   },
   "Nickmercs": {
    "title": "Nickmercs",
@@ -7847,7 +8930,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCDvm7YoLE5r3ZZ6MWyD2vGQ"
     ]
-   }
+   },
+   "tags": [
+    "Esports",
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Nike, Inc.": {
    "title": "Nike, Inc.",
@@ -7872,7 +8960,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCUFgkRb0ZHc4Rpq15VRCICA"
     ]
-   }
+   },
+   "tags": [
+    "Brands",
+    "Fashion",
+    "Sports"
+   ]
   },
   "Ninja (gamer)": {
    "title": "Ninja (gamer)",
@@ -7900,7 +8993,13 @@ window.BIG_ABOUT = {
     "x": [
      "Ninja"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Nobru": {
    "title": "Nobru",
@@ -7925,7 +9024,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCqWmLengIKFXRjuL1YyXNSg"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams",
+    "Esports"
+   ]
   },
   "ONE Championship": {
    "title": "ONE Championship",
@@ -7952,7 +9056,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCiormkBf3jm6mfb7k0yPbKA"
     ]
-   }
+   },
+   "tags": [
+    "Fighting"
+   ]
   },
   "Olivia Dean": {
    "title": "Olivia Dean",
@@ -7981,7 +9088,10 @@ window.BIG_ABOUT = {
      "UCT3cEUoL1X0_BxN6q7LVH1w",
      "UCYKlku5Zg5FnAc3bgY7kQnA"
     ]
-   }
+   },
+   "tags": [
+    "Soul"
+   ]
   },
   "Olivia Rodrigo": {
    "title": "Olivia Rodrigo",
@@ -8012,7 +9122,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCy3zgWom-5AGypGX_FVTKpg"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Indie",
+    "Pop"
+   ]
   },
   "OneRepublic": {
    "title": "OneRepublic",
@@ -8044,7 +9159,10 @@ window.BIG_ABOUT = {
      "UCQ5kHOKpF3-1_UCKaqXARRg",
      "UCi4EDAgjULwwNBHOg1aaCig"
     ]
-   }
+   },
+   "tags": [
+    "Rock"
+   ]
   },
   "Oprah Winfrey": {
    "title": "Oprah Winfrey",
@@ -8078,6 +9196,9 @@ window.BIG_ABOUT = {
      "on": "Apple TV",
      "link": "https://en.wikipedia.org/wiki/Oprah%27s_Book_Club_(TV_series)"
     }
+   ],
+   "tags": [
+    "TV"
    ]
   },
   "Ozuna": {
@@ -8110,7 +9231,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCjIA3wwhi0QjSOXAZwOXbPA"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "Reggaeton",
+    "Reggae"
+   ]
   },
   "Paris Saint-Germain FC": {
    "title": "Paris Saint-Germain FC",
@@ -8134,7 +9260,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCt9a_qP9CqHCNwilf-iULag"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Paul McCartney": {
    "title": "Paul McCartney",
@@ -8165,7 +9294,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCvGnJy9RnXX0kGSnDPKCZzQ"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Classical"
+   ]
   },
   "Paul Pogba": {
    "title": "Paul Pogba",
@@ -8187,7 +9320,10 @@ window.BIG_ABOUT = {
     "x": [
      "paulpogba"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "People's Daily": {
    "title": "People's Daily",
@@ -8205,7 +9341,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCOBnN60A_Q6qqs09dU5UQug"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "PewDiePie": {
    "title": "PewDiePie",
@@ -8234,7 +9373,12 @@ window.BIG_ABOUT = {
      "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
      "UCQ4zIVlfhsmvds7WuKeL2Bw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Comedy",
+    "Vlogs"
+   ]
   },
   "Philza": {
    "title": "Philza",
@@ -8260,7 +9404,12 @@ window.BIG_ABOUT = {
      "UCsodRQuyfNrnM0Q8Qtjzaww",
      "UCvsdQrg8SkOvS2WiVXA5S4A"
     ]
-   }
+   },
+   "tags": [
+    "Minecraft",
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Pink (singer)": {
    "title": "Pink (singer)",
@@ -8298,6 +9447,11 @@ window.BIG_ABOUT = {
      "on": "Prime Video",
      "link": "https://en.wikipedia.org/wiki/Pink:_All_I_Know_So_Far"
     }
+   ],
+   "tags": [
+    "R&B",
+    "Rock",
+    "Pop"
    ]
   },
   "Pinkfong": {
@@ -8309,7 +9463,11 @@ window.BIG_ABOUT = {
     "spotify": [
      "7cTXfwpe9peK0UE1bZyIWZ"
     ]
-   }
+   },
+   "tags": [
+    "For kids",
+    "Animation"
+   ]
   },
   "Pitbull (rapper)": {
    "title": "Pitbull (rapper)",
@@ -8340,7 +9498,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCv8nzwVPQDRjkPCkEsOdEwA"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "Reggaeton",
+    "Latin",
+    "Reggae"
+   ]
   },
   "PlayStation": {
    "title": "PlayStation",
@@ -8363,7 +9527,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC-2Y8dQb0S6DtpxNgAKoJKA"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Brands"
+   ]
   },
   "Pokimane": {
    "title": "Pokimane",
@@ -8394,7 +9562,11 @@ window.BIG_ABOUT = {
     "x": [
      "pokimanelol"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Post Malone": {
    "title": "Post Malone",
@@ -8428,7 +9600,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCeLHszkByNZtPKcaVXOCOQQ"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "Rock",
+    "R&B",
+    "Country"
+   ]
   },
   "Premier League": {
    "title": "Premier League",
@@ -8451,7 +9629,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCG5qGWdu8nIRZqJ_GgDwQ-w"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "President of India": {
    "title": "President of India",
@@ -8475,7 +9656,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCqrJfqXKFIBs4llVPipWppg"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "Prime Minister's Office (India)": {
    "title": "Prime Minister's Office (India)",
@@ -8496,7 +9680,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCDS9hpqUEXsXUIcf0qDcBIA"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "Pritam Chakraborty": {
    "title": "Pritam Chakraborty",
@@ -8524,7 +9711,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCFrjzbol2Zy-FaKaCIKIDVA"
     ]
-   }
+   },
+   "tags": [
+    "Indian music"
+   ]
   },
   "Priyanka Chopra": {
    "title": "Priyanka Chopra",
@@ -8552,7 +9742,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCYHfntv8p9G4c5ihe2NQM2w"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Q Park": {
    "title": "Q Park",
@@ -8578,7 +9771,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCEq2mmBydypRUvTlTgm_ghA"
     ]
-   }
+   },
+   "tags": [
+    "Comedy",
+    "Challenges"
+   ]
   },
   "Quackity": {
    "title": "Quackity",
@@ -8608,7 +9805,12 @@ window.BIG_ABOUT = {
      "UCFbZ2e9IrPejOdp8wsKUxvA",
      "UC_8NknAFiyhOUaZqHR3lq3Q"
     ]
-   }
+   },
+   "tags": [
+    "Minecraft",
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Queen (band)": {
    "title": "Queen (band)",
@@ -8638,7 +9840,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCiMhD4jzUqG-IgPzUmmytRQ"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Metal"
+   ]
   },
   "Radiohead": {
    "title": "Radiohead",
@@ -8670,7 +9876,11 @@ window.BIG_ABOUT = {
      "UCq19-LqvG35A-30oyAiPiqA",
      "UCr_iyUANcn9OX_yy9piYoLw"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Pop"
+   ]
   },
   "Raffi Ahmad": {
    "title": "Raffi Ahmad",
@@ -8698,7 +9908,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCvA9_f5Lwk-poMynabtrZPg"
     ]
-   }
+   },
+   "tags": [
+    "TV",
+    "Films and series"
+   ]
   },
   "Rahul Gandhi": {
    "title": "Rahul Gandhi",
@@ -8720,7 +9934,10 @@ window.BIG_ABOUT = {
     "x": [
      "RahulGandhi"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "Rauw Alejandro": {
    "title": "Rauw Alejandro",
@@ -8751,7 +9968,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC_Av98lDjf5KvFib5elhpYg"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "R&B",
+    "Reggaeton"
+   ]
   },
   "Real Madrid CF": {
    "title": "Real Madrid CF",
@@ -8777,7 +9999,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCWV3obpZVGgJ3j9FVhEjF2Q"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Red Bull": {
    "title": "Red Bull",
@@ -8805,7 +10030,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCblfuW_4rakIf2h6aqANefA"
     ]
-   }
+   },
+   "tags": [
+    "Brands"
+   ]
   },
   "Reuters": {
    "title": "Reuters",
@@ -8826,7 +10054,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UChqUTb7kYRX8-EiaN3XFrSQ"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "Ria Ricis": {
    "title": "Ria Ricis",
@@ -8851,7 +10082,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC4tS4Q_Cno5JVcIUXxQOOpA"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "TV"
+   ]
   },
   "Rihanna": {
    "title": "Rihanna",
@@ -8879,7 +10114,13 @@ window.BIG_ABOUT = {
     "x": [
      "rihanna"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "R&B",
+    "Electronic",
+    "Reggae"
+   ]
   },
   "Riot Games": {
    "title": "Riot Games",
@@ -8910,7 +10151,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCNQmUMv2OIDAfgIa1-ih0hA"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Esports"
+   ]
   },
   "Robert Downey Jr.": {
    "title": "Robert Downey Jr.",
@@ -8932,7 +10177,10 @@ window.BIG_ABOUT = {
     "x": [
      "RobertDowneyJr"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Roblox": {
    "title": "Roblox",
@@ -8946,7 +10194,10 @@ window.BIG_ABOUT = {
     "x": [
      "Roblox"
     ]
-   }
+   },
+   "tags": [
+    "Gaming"
+   ]
   },
   "Rocket League": {
    "title": "Rocket League",
@@ -8973,7 +10224,10 @@ window.BIG_ABOUT = {
      "UC4k8bDyIedGSkb7Zo5eOHgQ",
      "UCBjQwd62OJgixzW49TKGERg"
     ]
-   }
+   },
+   "tags": [
+    "Gaming"
+   ]
   },
   "Ronaldinho": {
    "title": "Ronaldinho",
@@ -8995,7 +10249,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "ronaldinho"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Rosé (singer)": {
    "title": "Rosé (singer)",
@@ -9023,7 +10280,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCBo1hnzxV9rz3WVsv__Rn1g"
     ]
-   }
+   },
+   "tags": [
+    "K-pop",
+    "Pop"
+   ]
   },
   "Rotten Tomatoes Movieclips": {
    "title": "Rotten Tomatoes Movieclips",
@@ -9047,7 +10308,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC3gNmTGu-TTbFPpfSs5kNkg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "S1mple": {
    "title": "S1mple",
@@ -9075,7 +10339,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCWrZWoNJaF-pkkLWmg3Uzjg"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Esports"
+   ]
   },
   "SZA": {
    "title": "SZA",
@@ -9105,7 +10373,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCO5IQ70V7l-XpHW40HwaGsw"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Hip-hop",
+    "Soul",
+    "Pop"
+   ]
   },
   "Sabrina Carpenter": {
    "title": "Sabrina Carpenter",
@@ -9137,7 +10411,12 @@ window.BIG_ABOUT = {
      "UCPKWE1H6xhxwPlqUlKgHb_w",
      "UCz51ZodJbYUNfkdPHOjJKKw"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "R&B",
+    "Country"
+   ]
   },
   "Sachin Tendulkar": {
    "title": "Sachin Tendulkar",
@@ -9162,7 +10441,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCCmuOqG7RtGc_F_n7GimyVQ"
     ]
-   }
+   },
+   "tags": [
+    "Cricket"
+   ]
   },
   "Salman Khan": {
    "title": "Salman Khan",
@@ -9184,7 +10466,11 @@ window.BIG_ABOUT = {
     "x": [
      "BeingSalmanKhan"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "TV"
+   ]
   },
   "Sam Smith": {
    "title": "Sam Smith",
@@ -9213,7 +10499,12 @@ window.BIG_ABOUT = {
     "x": [
      "samsmith"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Soul",
+    "Pop"
+   ]
   },
   "Samsung": {
    "title": "Samsung",
@@ -9235,7 +10526,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCWwgaK7x0_FR1goeSRazfsQ"
     ]
-   }
+   },
+   "tags": [
+    "Tech",
+    "Brands"
+   ]
   },
   "Samy Rivers": {
    "title": "Samy Rivers",
@@ -9260,13 +10555,20 @@ window.BIG_ABOUT = {
     "x": [
      "samyriveratv"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Saregama": {
    "title": "Saregama",
    "text": "Saregama India Ltd formerly known as The Gramophone Company of India Ltd., is an Indian music record label and content company headquartered in Kolkata, West Bengal. It is the oldest music label in India, established in 1901 as the Indian branch of the British Gramophone Company. It later became a part of EMI (Electric and Musical Industries), and for several decades, used the His Master's Voice (HMV) trademark on its releases.",
    "link": "https://en.wikipedia.org/wiki/Saregama",
-   "item": "Q122575"
+   "item": "Q122575",
+   "tags": [
+    "Record label"
+   ]
   },
   "Sean Paul": {
    "title": "Sean Paul",
@@ -9294,7 +10596,11 @@ window.BIG_ABOUT = {
     "x": [
      "duttypaul"
     ]
-   }
+   },
+   "tags": [
+    "Reggae",
+    "Pop"
+   ]
   },
   "Selena Gomez": {
    "title": "Selena Gomez",
@@ -9325,7 +10631,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCPNxhDvTcytIdvwXWAm43cA"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "Films and series"
+   ]
   },
   "Sergio Ramos": {
    "title": "Sergio Ramos",
@@ -9362,6 +10672,9 @@ window.BIG_ABOUT = {
      "title": "The Real Sergio Ramos",
      "on": "Prime Video"
     }
+   ],
+   "tags": [
+    "Football"
    ]
   },
   "Shah Rukh Khan": {
@@ -9387,7 +10700,10 @@ window.BIG_ABOUT = {
     "x": [
      "iamsrk"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Shakira": {
    "title": "Shakira",
@@ -9419,7 +10735,13 @@ window.BIG_ABOUT = {
      "UCGnjeahCJW1AF34HBmQTJ-Q",
      "UCYLNGLIzMhRTi6ZOLjAPSmw"
     ]
-   }
+   },
+   "tags": [
+    "Latin",
+    "Rock",
+    "R&B",
+    "Electronic"
+   ]
   },
   "Shawn Mendes": {
    "title": "Shawn Mendes",
@@ -9451,7 +10773,12 @@ window.BIG_ABOUT = {
      "UC4-TgOSMJHn-LtY4zCzbQhw",
      "UCAvCL8hyXjSUHKEGuUPr1BA"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Folk",
+    "Pop"
+   ]
   },
   "Shemaroo Entertainment": {
    "title": "Shemaroo Entertainment",
@@ -9472,7 +10799,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCF1JIbMUs6uqoZEY1Haw0GQ"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Shraddha Kapoor": {
    "title": "Shraddha Kapoor",
@@ -9497,7 +10827,10 @@ window.BIG_ABOUT = {
     "x": [
      "ShraddhaKapoor"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Shreya Ghoshal": {
    "title": "Shreya Ghoshal",
@@ -9528,7 +10861,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCcL78rRNuUQ8t7Dx4CLmRqA"
     ]
-   }
+   },
+   "tags": [
+    "Indian music",
+    "Rock",
+    "Folk",
+    "Pop"
+   ]
   },
   "Shroud (gamer)": {
    "title": "Shroud (gamer)",
@@ -9557,7 +10896,12 @@ window.BIG_ABOUT = {
      "UCmteEZzq7A2qVtXPMeYhAHg",
      "UCoz3Kpu5lv-ALhR4h9bDvcw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Sia": {
    "title": "Sia",
@@ -9585,7 +10929,11 @@ window.BIG_ABOUT = {
     "x": [
      "Sia"
     ]
-   }
+   },
+   "tags": [
+    "Indie",
+    "Pop"
+   ]
   },
   "Snoop Dogg": {
    "title": "Snoop Dogg",
@@ -9620,7 +10968,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC-OO324clObi3H-U0bP77dw"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "Reggae",
+    "Funk and disco"
+   ]
   },
   "Sodapoppin": {
    "title": "Sodapoppin",
@@ -9650,7 +11003,11 @@ window.BIG_ABOUT = {
      "UCtu2BCnJoFGRBOuIh570QWw",
      "UCwGBF20IvS4CgkKToDtCJdw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Sombr": {
    "title": "Sombr",
@@ -9672,7 +11029,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCXlqFQmZZOb78teSnAqhuwA"
     ]
-   }
+   },
+   "tags": [
+    "Indie",
+    "Pop"
+   ]
   },
   "Sony Entertainment Television": {
    "title": "Sony Entertainment Television",
@@ -9696,7 +11057,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCpEhnqL0y41EpW2TvWAHD7Q"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "Sony Music India": {
    "title": "Sony Music India",
@@ -9721,7 +11085,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC56gTxNs4f9xZ7Pa2i5xNzg"
     ]
-   }
+   },
+   "tags": [
+    "Record label"
+   ]
   },
   "Sony SAB": {
    "title": "Sony SAB",
@@ -9742,7 +11109,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC6-F5tO8uklgE9Zy8IvbdFw"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "SpaceX": {
    "title": "SpaceX",
@@ -9764,7 +11134,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCtI0Hodo5o5dUb67FeUjDeA"
     ]
-   }
+   },
+   "tags": [
+    "Space",
+    "Tech"
+   ]
   },
   "Spencer X": {
    "title": "Spencer X",
@@ -9783,7 +11157,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCPMJpsTLBFqt4S6topLGv2w"
     ]
-   }
+   },
+   "tags": [
+    "Beatboxing"
+   ]
   },
   "SportsCenter": {
    "title": "SportsCenter",
@@ -9795,7 +11172,12 @@ window.BIG_ABOUT = {
      "SportsCenter",
      "SportsCenter_nt"
     ]
-   }
+   },
+   "tags": [
+    "Sports",
+    "TV",
+    "News"
+   ]
   },
   "Squeezie": {
    "title": "Squeezie",
@@ -9830,7 +11212,12 @@ window.BIG_ABOUT = {
      "UCWeg2Pkate69NFdBeuRFTAw",
      "UCY-_QmcW09PHAImgVnKxU2g"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Vlogs",
+    "Challenges"
+   ]
   },
   "Stable Ronaldo": {
    "title": "Stable Ronaldo",
@@ -9855,7 +11242,13 @@ window.BIG_ABOUT = {
     "x": [
      "StableRonaldo"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "StarPlus": {
    "title": "StarPlus",
@@ -9866,7 +11259,10 @@ window.BIG_ABOUT = {
     "x": [
      "StarPlus"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "Stephen Curry": {
    "title": "Stephen Curry",
@@ -9891,7 +11287,10 @@ window.BIG_ABOUT = {
     "x": [
      "StephenCurry30"
     ]
-   }
+   },
+   "tags": [
+    "Basketball"
+   ]
   },
   "Stokes Twins": {
    "title": "Stokes Twins",
@@ -9924,6 +11323,10 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/82791053"
     }
+   ],
+   "tags": [
+    "Pranks",
+    "Comedy"
    ]
   },
   "Stray Kids": {
@@ -9959,7 +11362,11 @@ window.BIG_ABOUT = {
      "UC9rMiEjNaCSsebs31MRDCRA",
      "UCXhj2pPWvONXmvgHX5wllCA"
     ]
-   }
+   },
+   "tags": [
+    "K-pop",
+    "Hip-hop"
+   ]
   },
   "Summit1g": {
    "title": "Summit1g",
@@ -9987,7 +11394,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC9XKrQI5N24RDzZA8fheEjg"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams",
+    "Esports"
+   ]
   },
   "Sykkuno": {
    "title": "Sykkuno",
@@ -10016,7 +11428,11 @@ window.BIG_ABOUT = {
      "UCRAEUAmW9kletIzOxhpLRFw",
      "UCdX7TkIarhKaV1YYNmIhm7Q"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams"
+   ]
   },
   "SypherPK": {
    "title": "SypherPK",
@@ -10042,7 +11458,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC_q5WZtFp36adwqhKpZzxwQ"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams"
+   ]
   },
   "T-Series (company)": {
    "title": "T-Series (company)",
@@ -10071,7 +11492,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCq-Fj5jknLsUf-MWSy4_brA"
     ]
-   }
+   },
+   "tags": [
+    "Record label",
+    "Films and series"
+   ]
   },
   "Tame Impala": {
    "title": "Tame Impala",
@@ -10100,7 +11525,12 @@ window.BIG_ABOUT = {
      "UCGz-eguN8tcic5kUG4s1ZgA",
      "UCdI8MAC5HoPJSJ4zrgDDI-Q"
     ]
-   }
+   },
+   "tags": [
+    "Rock",
+    "Indie",
+    "Pop"
+   ]
   },
   "Tate McRae": {
    "title": "Tate McRae",
@@ -10131,7 +11561,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCQh6LB206jF3JxpCDD-fp5Q"
     ]
-   }
+   },
+   "tags": [
+    "Pop"
+   ]
   },
   "Taylor Swift": {
    "title": "Taylor Swift",
@@ -10170,6 +11603,10 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/81028336"
     }
+   ],
+   "tags": [
+    "Country",
+    "Pop"
    ]
   },
   "TenZ": {
@@ -10195,7 +11632,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCckPYr9b_iVucz8ID1Q67sw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Esports"
+   ]
   },
   "Tesla, Inc.": {
    "title": "Tesla, Inc.",
@@ -10219,7 +11660,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC5WjFrtBdufl6CZojX3D8dQ"
     ]
-   }
+   },
+   "tags": [
+    "Cars",
+    "Tech"
+   ]
   },
   "Tfue": {
    "title": "Tfue",
@@ -10247,7 +11692,13 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC9lSZSYpDDE18hoFA7YlBpw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams",
+    "Esports"
+   ]
   },
   "The Chainsmokers": {
    "title": "The Chainsmokers",
@@ -10278,7 +11729,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCq3Ci-h945sbEYXpVlw7rJg"
     ]
-   }
+   },
+   "tags": [
+    "Electronic"
+   ]
   },
   "The Dodo (website)": {
    "title": "The Dodo (website)",
@@ -10301,7 +11755,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCINb0wqPz-A0dV9nARjJlOQ"
     ]
-   }
+   },
+   "tags": [
+    "Animals"
+   ]
   },
   "The Economist": {
    "title": "The Economist",
@@ -10325,7 +11782,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC0p5jTq6Xx_DosDFxVXnWaQ"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "The Neighbourhood": {
    "title": "The Neighbourhood",
@@ -10354,7 +11814,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCDAXusYwRJpiSP2CHnXnVnw"
     ]
-   }
+   },
+   "tags": [
+    "Rock"
+   ]
   },
   "The New York Times": {
    "title": "The New York Times",
@@ -10371,7 +11834,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCqnbDFdCpuN8CMEg0VuEBqA"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "The Ronettes": {
    "title": "The Ronettes",
@@ -10389,7 +11855,11 @@ window.BIG_ABOUT = {
     "spotify": [
      "7CyeXFnOrfC1N6z4naIpgo"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Pop"
+   ]
   },
   "The Simpsons": {
    "title": "The Simpsons",
@@ -10410,7 +11880,12 @@ window.BIG_ABOUT = {
     "x": [
      "TheSimpsons"
     ]
-   }
+   },
+   "tags": [
+    "Animation",
+    "Comedy",
+    "Films and series"
+   ]
   },
   "The Walt Disney Company": {
    "title": "The Walt Disney Company",
@@ -10449,6 +11924,9 @@ window.BIG_ABOUT = {
      "on": "Disney+",
      "link": "https://en.wikipedia.org/wiki/One_Day_at_Disney_(film)"
     }
+   ],
+   "tags": [
+    "Films and series"
    ]
   },
   "The Weeknd": {
@@ -10481,7 +11959,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC0WP5P-ufpRfjbNrmOWwLBQ"
     ]
-   }
+   },
+   "tags": [
+    "Pop",
+    "R&B"
+   ]
   },
   "TheGrefg": {
    "title": "TheGrefg",
@@ -10512,7 +11994,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCCEmjNPpJYhGDgaEqeeA4HA"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams"
+   ]
   },
   "TikTok": {
    "title": "TikTok",
@@ -10534,6 +12021,9 @@ window.BIG_ABOUT = {
      "on": "Netflix",
      "link": "https://www.netflix.com/title/81341222"
     }
+   ],
+   "tags": [
+    "Social media"
    ]
   },
   "TimTheTatman": {
@@ -10557,7 +12047,12 @@ window.BIG_ABOUT = {
     "x": [
      "timthetatman"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Fortnite",
+    "Live streams"
+   ]
   },
   "Tom Clancy's Rainbow Six Siege": {
    "title": "Tom Clancy's Rainbow Six Siege",
@@ -10575,7 +12070,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC0ah-ErQ_SR4c77irHZ6AMQ"
     ]
-   }
+   },
+   "tags": [
+    "Gaming"
+   ]
   },
   "Tom Holland": {
    "title": "Tom Holland",
@@ -10600,7 +12098,10 @@ window.BIG_ABOUT = {
     "x": [
      "TomHolland1996"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "TommyInnit": {
    "title": "TommyInnit",
@@ -10622,7 +12123,13 @@ window.BIG_ABOUT = {
     "twitch": [
      "tommyinnit"
     ]
-   }
+   },
+   "tags": [
+    "Minecraft",
+    "Gaming",
+    "Live streams",
+    "Comedy"
+   ]
   },
   "Topper Guild": {
    "title": "Topper Guild",
@@ -10633,7 +12140,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCPuEAY09CtdTzFNWuqVZgDw"
     ]
-   }
+   },
+   "tags": [
+    "Pranks",
+    "Challenges"
+   ]
   },
   "Tottenham Hotspur F.C.": {
    "title": "Tottenham Hotspur F.C.",
@@ -10659,7 +12170,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCEg25rdRZXg32iwai6N6l0w"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Travis Scott": {
    "title": "Travis Scott",
@@ -10687,7 +12201,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCtxdfwb9wfkoGocVUAJ-Bmg"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "Rock",
+    "R&B"
+   ]
   },
   "Tubbo": {
    "title": "Tubbo",
@@ -10721,7 +12240,12 @@ window.BIG_ABOUT = {
      "UCAz5JW1_oryewk0eR-eP7Bw",
      "UCciaY1iXR8udqTAxfRn-ffg"
     ]
-   }
+   },
+   "tags": [
+    "Minecraft",
+    "Gaming",
+    "Live streams"
+   ]
   },
   "Twitter": {
    "title": "X (social network)",
@@ -10745,7 +12269,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCpg-U3_G3ZVck6QO6uhW_OA"
     ]
-   }
+   },
+   "tags": [
+    "Social media"
+   ]
   },
   "Tyler1": {
    "title": "Tyler1",
@@ -10773,7 +12300,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCwV_0HmQkRrTcrReaMxPeDw"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Live streams",
+    "Esports"
+   ]
   },
   "UEFA Champions League": {
    "title": "UEFA Champions League",
@@ -10794,7 +12326,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "championsleague"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Ultimate Fighting Championship": {
    "title": "Ultimate Fighting Championship",
@@ -10821,7 +12356,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCvgfXK4nTYKudb0rFR6noLA"
     ]
-   }
+   },
+   "tags": [
+    "Fighting"
+   ]
   },
   "Urvashi Rautela": {
    "title": "Urvashi Rautela",
@@ -10849,7 +12387,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCreLQqwkwGhzk__hkCHUJIA"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Fashion"
+   ]
   },
   "Usher (musician)": {
    "title": "Usher (musician)",
@@ -10876,7 +12418,13 @@ window.BIG_ABOUT = {
     "x": [
      "Usher"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop",
+    "Pop",
+    "R&B",
+    "Soul"
+   ]
   },
   "V (singer)": {
    "title": "V (singer)",
@@ -10895,7 +12443,11 @@ window.BIG_ABOUT = {
     "spotify": [
      "3JsHnjpbhX4SnySpvpa9DK"
     ]
-   }
+   },
+   "tags": [
+    "K-pop",
+    "R&B"
+   ]
   },
   "Valorant": {
    "title": "Valorant",
@@ -10919,7 +12471,10 @@ window.BIG_ABOUT = {
     "x": [
      "PlayVALORANT"
     ]
-   }
+   },
+   "tags": [
+    "Gaming"
+   ]
   },
   "Vegetta777": {
    "title": "Vegetta777",
@@ -10939,7 +12494,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCam8T03EOFBsNdR0thrFHdQ"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Minecraft"
+   ]
   },
   "Victoria's Secret": {
    "title": "Victoria's Secret",
@@ -10968,7 +12527,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UChWXY0e-HUhoXZZ_2GlvojQ"
     ]
-   }
+   },
+   "tags": [
+    "Brands",
+    "Fashion"
+   ]
   },
   "Vin Diesel": {
    "title": "Vin Diesel",
@@ -10993,7 +12556,10 @@ window.BIG_ABOUT = {
     "x": [
      "vindiesel"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Vinícius Júnior": {
    "title": "Vinícius Júnior",
@@ -11021,7 +12587,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCMWk5KfRcscl-Gl-csepzfQ"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   },
   "Virat Kohli": {
    "title": "Virat Kohli",
@@ -11043,7 +12612,10 @@ window.BIG_ABOUT = {
     "x": [
      "imVkohli"
     ]
-   }
+   },
+   "tags": [
+    "Cricket"
+   ]
   },
   "Virginia Fonseca": {
    "title": "Virginia Fonseca",
@@ -11065,7 +12637,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCsaB2VrLZrtGbum6Eo0ClbA"
     ]
-   }
+   },
+   "tags": [
+    "TV",
+    "Business"
+   ]
   },
   "Vlad A4": {
    "title": "Vlad A4",
@@ -11090,7 +12666,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UC2tsySbe9TNrI-xh2lximHA"
     ]
-   }
+   },
+   "tags": [
+    "Vlogs"
+   ]
   },
   "Vlad and Niki": {
    "title": "Vlad and Niki",
@@ -11101,7 +12680,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCvlE5gTbOvjiolFlEm-c_Ow"
     ]
-   }
+   },
+   "tags": [
+    "For kids"
+   ]
   },
   "WWE": {
    "title": "WWE",
@@ -11129,7 +12711,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCJ5v_MCY6GNUBTO8-D3XoAg"
     ]
-   }
+   },
+   "tags": [
+    "Wrestling"
+   ]
   },
   "Wham!": {
    "title": "Wham!",
@@ -11153,7 +12738,12 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCT41vlFeZ_asAUCY7BOiJVQ"
     ]
-   }
+   },
+   "tags": [
+    "Soul",
+    "Rock",
+    "Pop"
+   ]
   },
   "Wilbur Soot": {
    "title": "Wilbur Soot",
@@ -11183,7 +12773,12 @@ window.BIG_ABOUT = {
      "UC1n_PfsVqxllCcnMPlxBIjw",
      "UCU4dU07ZfRopBQroeYdpWIA"
     ]
-   }
+   },
+   "tags": [
+    "Comedy",
+    "Gaming",
+    "Minecraft"
+   ]
   },
   "Will Smith": {
    "title": "Will Smith",
@@ -11212,7 +12807,11 @@ window.BIG_ABOUT = {
      "UCHR5uCAuIDNbLfPLJcdScZw",
      "UCKuHFYu3smtrl2AwwMOXOlg"
     ]
-   }
+   },
+   "tags": [
+    "Films and series",
+    "Hip-hop"
+   ]
   },
   "Wiz Khalifa": {
    "title": "Wiz Khalifa",
@@ -11244,7 +12843,10 @@ window.BIG_ABOUT = {
      "UC3QmG1Jn9cE5fTMt14DLuZw",
      "UCVp3nfGRxmMadNDuVbJSk8A"
     ]
-   }
+   },
+   "tags": [
+    "Hip-hop"
+   ]
   },
   "XQc": {
    "title": "XQc",
@@ -11274,7 +12876,12 @@ window.BIG_ABOUT = {
     "x": [
      "xQc"
     ]
-   }
+   },
+   "tags": [
+    "Live streams",
+    "Gaming",
+    "Esports"
+   ]
   },
   "Xbox": {
    "title": "Xbox",
@@ -11298,7 +12905,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCjBp_7RuDBUYbd1LegWEJ8g"
     ]
-   }
+   },
+   "tags": [
+    "Gaming",
+    "Brands"
+   ]
   },
   "Xinhua News Agency": {
    "title": "Xinhua News Agency",
@@ -11322,7 +12933,10 @@ window.BIG_ABOUT = {
      "UCHBDXQDmqnaqIEPdEapEFVQ",
      "UClQX249svALik-k4fiWoJgQ"
     ]
-   }
+   },
+   "tags": [
+    "News"
+   ]
   },
   "Yash Raj Films": {
    "title": "Yash Raj Films",
@@ -11342,7 +12956,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCbTLwN10NoCU4WDzLf1JMOA"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Yogi Adityanath": {
    "title": "Yogi Adityanath",
@@ -11367,7 +12984,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCLbKTE8DJz-Yay2WqtQg65Q"
     ]
-   }
+   },
+   "tags": [
+    "Politics"
+   ]
   },
   "YouTube": {
    "title": "YouTube",
@@ -11388,7 +13008,10 @@ window.BIG_ABOUT = {
     "tiktok": [
      "youtube"
     ]
-   }
+   },
+   "tags": [
+    "Social media"
+   ]
   },
   "Younes Zarou": {
    "title": "Younes Zarou",
@@ -11411,7 +13034,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UClR74BSOFXxMOKtuaaPu91Q"
     ]
-   }
+   },
+   "tags": [
+    "Live streams"
+   ]
   },
   "Zach King": {
    "title": "Zach King",
@@ -11440,7 +13066,10 @@ window.BIG_ABOUT = {
      "UCq8DICunczvLuJJq414110A",
      "UCz1QsQ8muaV49t_7SqR4CLw"
     ]
-   }
+   },
+   "tags": [
+    "Visual effects"
+   ]
   },
   "Zara (retailer)": {
    "title": "Zara (retailer)",
@@ -11469,7 +13098,11 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCa8RD6FJLllG4nBskvhOGZw"
     ]
-   }
+   },
+   "tags": [
+    "Brands",
+    "Fashion"
+   ]
   },
   "Zara Larsson": {
    "title": "Zara Larsson",
@@ -11501,7 +13134,10 @@ window.BIG_ABOUT = {
      "UC6MfFxrAK-e4HcgJROvDJDg",
      "UCjNRJBlxvvS0UXAT2Ack-QQ"
     ]
-   }
+   },
+   "tags": [
+    "Pop"
+   ]
   },
   "Zayn Malik": {
    "title": "Zayn Malik",
@@ -11533,7 +13169,11 @@ window.BIG_ABOUT = {
      "UC3PdiRW5dUA4V70ueeR1eHA",
      "UCy5FUarBYUHFpPtYVuvzgcA"
     ]
-   }
+   },
+   "tags": [
+    "R&B",
+    "Pop"
+   ]
   },
   "Zee Music Company": {
    "title": "Zee Music Company",
@@ -11553,7 +13193,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCFFbwnve3yF62-tVXkTyHqg"
     ]
-   }
+   },
+   "tags": [
+    "Record label"
+   ]
   },
   "Zee TV": {
    "title": "Zee TV",
@@ -11577,7 +13220,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCppHT7SZKKvar4Oc9J4oljQ"
     ]
-   }
+   },
+   "tags": [
+    "TV"
+   ]
   },
   "Zendaya": {
    "title": "Zendaya",
@@ -11605,7 +13251,10 @@ window.BIG_ABOUT = {
     "youtube": [
      "UCKjrT7t9h6GsSkzhFe0ccDA"
     ]
-   }
+   },
+   "tags": [
+    "Films and series"
+   ]
   },
   "Zlatan Ibrahimović": {
    "title": "Zlatan Ibrahimović",
@@ -11630,8 +13279,12 @@ window.BIG_ABOUT = {
     "x": [
      "Ibra_official"
     ]
-   }
+   },
+   "tags": [
+    "Football"
+   ]
   }
  },
- "shows": {}
+ "shows": {},
+ "tagged": true
 };

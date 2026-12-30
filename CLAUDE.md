@@ -19,6 +19,10 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   Disney+ and Apple TV. It never matches on a name: everything hangs on the same checked page. Accounts and most shows come from
   Wikidata (free). A show Wikidata misses is added by hand as `"shows"` in `accounts.json`, only after reading the service's own page.
   Isaac asked for this on 29 December 2026.
+- **Tags** (inside Learn more) say what somebody makes: genres for musicians, otherwise things like Gaming, Football or Comedy. Pressing one shows
+  everybody else in BIG with that tag, each person once. They belong to the checked page, never to a name. `tags.json` says which Wikidata genre,
+  sport or job becomes which tag, and holds the tags chosen by hand after reading the Wikipedia page (these win). Free. No page means no tags.
+  Isaac asked for this on 30 December 2026.
 - **Most viewed video / most played song** (inside Learn more, with its thumbnail). YouTube: the official API's search, free, but only
   100 searches a day, so the robot does 45 channels a run and each channel again after a week. Spotify: the song with the most plays
   in the artist's popular list, which comes with the weekly answer we already pay for. TikTok, X and Twitch: 1 SociaVault credit
@@ -42,6 +46,7 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `update.py` | Gets the numbers and writes `data.json` and `data.js`, and the most viewed videos and most played songs in `top.js` |
 | `top.js` | The most viewed video per YouTube channel and most played song per Spotify artist. Loaded when somebody presses Learn more |
 | `about.py` | Gets the Learn more descriptions and pictures from Wikipedia, and the other accounts and shows for "Also on" from Wikidata (all free), and writes `about.js`, once a week or when somebody new is on a list |
+| `tags.json` | Which Wikidata codes become which tag, and the tags chosen by hand per Wikipedia page |
 | `about.js` | The descriptions. Loaded when somebody presses Learn more |
 | `data.json`, `data.js` | The lists. `data.js` is the same data, for opening the page by double-click |
 | `history.js` | Older numbers for Analytics: 9 days of YouTube, 35 days of the others. `update.py` writes it |

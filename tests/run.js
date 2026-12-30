@@ -47,6 +47,21 @@ Object.keys(people).forEach(p => {
   check('also on: Wikidata fills in where we have nobody', lines('tiktok', lists.tiktok[1]).join() === 'YouTube|number 1, 9000000 subscribers|https://y/UCa,YouTube|Ann Plays, number 2, 5000000 subscribers|https://y/UCb,X|@AnnX|https://x/AnnX,Netflix|Ann Show|https://n/1,|and 2 more shows|');
   check('also on: nothing without a checked page, even with the same name', lines('tiktok', lists.tiktok[0]).length === 0 && JSON.stringify(lines('youtube', lists.youtube[2])) === '["Netflix|Alone|"]');
 }
+{
+  const rules = JSON.parse(read('tags.json')), names = Object.values(rules.pages).flat().concat(Object.keys(rules.music), Object.keys(rules.other)), all = [...new Set(names)];
+  check('no tag is written in two ways', new Set(all.map(t => t.toLowerCase())).size === all.length);
+  check('tags use real Wikidata codes', Object.values({ ...rules.music, ...rules.other }).every(c => c.length && c.every(q => /^Q\d+$/.test(q))));
+  Object.entries(rules.pages).forEach(([t, l]) => check('tags by hand of ' + t, Array.isArray(l) && l.length <= 4 && new Set(l).size === l.length && l.every(x => typeof x === 'string' && x)));
+  Object.values(about.pages).forEach(a => check('tags of ' + a.title, a.tags === undefined || a.tags.length > 0 && a.tags.length <= 4 && a.tags.every(t => all.includes(t))));
+  check('the tags are there', Object.values(about.pages).filter(a => a.tags).length > 300);
+  const P = [{ id: 'youtube' }, { id: 'x' }], ann = { tags: ['Pop', 'Dance'] }, bob = { tags: ['Pop'] }, cat = { tags: ['Films'] }, dan = { tags: ['Pop'] };
+  const lists = { youtube: [{ id: 'c', count: 9 }, { id: 'a', count: 8 }, { id: 'none', count: 7 }, { id: 'd', count: 6 }], x: [{ id: 'b', count: 5 }, { id: 'd2', count: 4 }, { id: 'a2', count: 3 }] };
+  const facts = { accounts: { youtube: { a: 'Ann', c: 'Cat', d: 'Dan', none: null }, x: { b: 'Bob', a2: 'Ann', d2: 'Dan' } }, pages: { Ann: ann, Bob: bob, Cat: cat, Dan: dan } };
+  const withTag = new Function('P', 'entry', html.match(/  function pageOf\(.*\n/)[0] + html.match(/  function withTag\([\s\S]*?\n  }\n/)[0] + 'return withTag;')(P, q => ({ list: lists[q.id] }));
+  const got = (t, not) => withTag(facts, t, not).map(o => o.map(x => x.a.id + x.rank).join('+')).join();
+  check('a tag shows everybody else once, the highest place first', got('Pop', ann) === 'b1,d22+d4' && got('Pop') === 'b1,a2+a23,d22+d4');
+  check('a tag that nobody else has', got('Dance', ann) === '' && got('Films', ann) === 'c1');
+}
 const topBox = {}; new Function('window', read('top.js'))(topBox); const top = topBox.BIG_TOP;
 const topLink = /^https:\/\/(www\.youtube\.com\/watch\?v=[\w-]+|open\.spotify\.com\/track\/\w+|www\.tiktok\.com\/@[\w.]+\/video\/\d+|x\.com\/\w+\/status\/\d+|www\.twitch\.tv\/videos\/\d+)$/, tried = top.tried || {};
 check('top.js only has platforms we know', Object.keys(top).every(p => p === 'tried' || ['youtube', 'spotify', 'tiktok', 'x', 'twitch'].includes(p)) && Object.entries(tried).every(([p, t]) => people[p] && Date.parse(t)));
@@ -101,7 +116,7 @@ const manifest = JSON.parse(read('manifest.webmanifest'));
 manifest.icons.concat({ src: 'icons/apple-touch-icon.png', sizes: '180x180' }).forEach(i => {
   const png = fs.readFileSync(path.join(root, i.src)); check(i.src + ' is ' + i.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20) === i.sizes);
 });
-const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'data.json', 'history.js', 'top.js', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
+const files = ['index.html', 'voice-test/index.html', 'update.py', 'about.py', 'accounts.json', 'tags.json', 'data.json', 'history.js', 'top.js', '.github/workflows/daily.yml', 'CLAUDE.md', 'TODO.md', 'SOURCES.md', 'manifest.webmanifest'];
 files.forEach(f => { const t = read(f); check('no key in ' + f, !/AIza[\w-]{20}|sk_live_\w/.test(t)); if (!/^(data.json|history.js|top.js)$/.test(f)) check('no emojis in ' + f, !/\p{Extended_Pictographic}/u.test(t)); });
 check('the list itself cannot get the white outline', !/<main[^>]*tabindex/.test(html));
 check('page never uses innerHTML', !/innerHTML/.test(html));

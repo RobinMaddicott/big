@@ -72,6 +72,12 @@
   .best a.bare { grid-template-columns: minmax(0, 1fr); } .best img { display: block; width: 112px; height: auto; max-height: 112px; object-fit: cover; }
   .best .title { display: block; font-weight: 750; line-height: 1.25; overflow-wrap: anywhere; } .best .views { display: block; margin-top: 4px; color: var(--yellow); font-weight: 800; }
   @media (hover: hover) { .best a:hover { background: var(--blue); } }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; } .tags:empty { display: none; }
+  .story .tags p { width: 100%; margin: 0; color: var(--pale); font-size: .95rem; }
+  .tags button { min-height: 44px; padding: 0 14px; border: 2px solid var(--yellow); background: none; color: var(--yellow); font: inherit; font-weight: 750; cursor: pointer; touch-action: manipulation; }
+  @media (hover: hover) { .tags button:hover, .people button:hover { background: var(--blue); } }
+  .people { gap: 4px; margin-top: 16px; } .people button { display: block; width: 100%; min-height: 56px; padding: 9px 14px; border: 0; background: var(--night); color: #fff; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
+  .same { padding-top: 70px; } .same h2:focus { outline: none; } .back { position: absolute; top: 10px; left: 10px; min-height: 44px; padding: 0 16px; border: 0; background: var(--night); color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
   .story h3 { margin: 20px 0 6px; color: var(--yellow); font-size: 1.05rem; font-weight: 850; }
   .also > * { display: block; margin-top: 4px; padding: 11px 14px; background: var(--night); color: #fff; text-decoration: none; overflow-wrap: anywhere; } .also b { color: var(--yellow); font-weight: 800; }
   @media (hover: hover) { .also a:hover { background: var(--blue); } }
@@ -96,6 +102,7 @@
     <p>We compare at least 120 very big accounts on each platform, and show the top 100. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
     <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
     <p>Learn more: the descriptions come from Wikipedia. A picture is loaded from Wikipedia or from the platform when you open it. "Also on" comes from Wikidata, which links accounts and shows to the same person, and from a few shows we checked ourselves. It can miss things.</p>
+    <p>Tags: the music genres, sports and jobs come from Wikidata, and many tags were chosen by us after reading the Wikipedia page. Somebody without a Wikipedia page has no tags yet.</p>
     <p>Most viewed video, post and most played song: looked up once a week. On YouTube it is the video that YouTube's search puts on top for that channel. On Spotify it is the most played one in the artist's list of popular songs. On TikTok and X it is the best of the popular ones the platform shows, and on X only newer posts have a number of views. On Twitch it is the most viewed video that is still there: old live streams are deleted. A picture is loaded from the platform when you open it.</p>
     <p>Analytics: BIG works out these numbers itself, from the totals it got on each date. They are not official numbers of the platforms. The button is only there when there is something to show.</p>
     <p>Say a number: BIG listens on your own device, and your voice is not sent anywhere. The microphone goes off after two minutes, or when you leave BIG. The listener is <a href="https://github.com/ccoreilly/vosk-browser">Vosk</a>, and it stays on your device after the first download.</p>
@@ -200,6 +207,35 @@
     if (page.moreShows) found.push({ where: '', text: 'and ' + page.moreShows + ' more ' + (page.moreShows > 1 ? 'shows' : 'show'), url: '' });
     return found;
   }
+  function pageOf(all, p, a) { var title = (all.accounts[p.id] || {})[a.id]; return title && all.pages[title] || null; }
+  // Everybody in our lists with this tag, each person once, with all the places where they are. The highest place comes first.
+  function withTag(all, tag, not) {
+    var people = [], known = new Map();
+    P.forEach(function (p) {
+      entry(p).list.forEach(function (a, i) {
+        var page = pageOf(all, p, a); if (!page || page === not || (page.tags || []).indexOf(tag) < 0) return;
+        var one = known.get(page), place = { p: p, a: a, rank: i + 1 };
+        if (one) one.push(place); else { known.set(page, one = [place]); people.push(one); }
+      });
+    });
+    people.forEach(function (one) { one.sort(function (x, y) { return x.rank - y.rank; }); });
+    return people.sort(function (x, y) { return x[0].rank - y[0].rank || y[0].a.count - x[0].a.count; });
+  }
+  function showTag(all, tag, p, a, rank) {
+    open++;
+    var close = el('button', 'close', 'Close'), back = el('button', 'back', 'Back'), story = el('div', 'story same'), head = el('h2', '', 'Tag: ' + tag), list = el('ol', 'people');
+    var people = withTag(all, tag, pageOf(all, p, a));
+    close.type = back.type = 'button'; head.id = 'more-name'; head.tabIndex = -1;
+    close.addEventListener('click', function () { more.close(); }); back.addEventListener('click', function () { learn(p, a, rank); });
+    back.setAttribute('aria-label', 'Back to ' + a.name);
+    people.forEach(function (one) {
+      var li = el('li'), b = el('button'), best = one[0]; b.type = 'button';
+      b.append(el('span', 'name', best.a.name), el('span', 'where', one.map(function (x) { return 'number ' + x.rank + ' on ' + x.p.name; }).join(', ').replace(/^n/, 'N')));
+      b.addEventListener('click', function () { learn(best.p, best.a, best.rank); }); li.append(b); list.append(li);
+    });
+    story.append(head, el('p', 'place', people.length ? people.length + (people.length === 1 ? ' other' : ' others') + ' in BIG, besides ' + a.name : 'Only ' + a.name + ' has this tag in BIG.'), list);
+    more.replaceChildren(back, close, story); more.scrollTop = 0; head.focus();
+  }
   function learn(p, a, rank) {
     var mine = ++open, close = el('button', 'close', 'Close'), face = el('div', 'face'), story = el('div', 'story'), name = el('h2', '', a.name);
     close.type = 'button'; close.addEventListener('click', function () { more.close(); });
@@ -208,9 +244,10 @@
     var first = el('span', '', letter[0].toUpperCase()); first.setAttribute('aria-hidden', 'true'); face.append(first);
     var text = el('p', '', 'Loading...'), go = out('Open on ' + p.name, p.url + encodeURIComponent(a.id)); go.className = 'go';
     text.setAttribute('role', 'status');
-    story.append(name, el('p', 'place', 'Number ' + rank + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit), text, go);
+    var tagRow = el('div', 'tags');
+    story.append(name, el('p', 'place', 'Number ' + rank + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit), tagRow, text, go);
     var spot = el('div', 'best'); story.insertBefore(spot, go);
-    more.replaceChildren(close, face, story); more.showModal(); more.scrollTop = 0;
+    more.replaceChildren(close, face, story); if (!more.open) more.showModal(); more.scrollTop = 0;
     getTops(function (all) {
       var b = mine === open && more.open && mostViewed(all, p, a); if (!b) return;
       var link = out('', b.url), words = el('span'), views = el('span', 'views', b.views); views.title = b.exact;
@@ -226,6 +263,11 @@
       var title = all && all.accounts[p.id] && all.accounts[p.id][a.id], page = title && all.pages[title];
       text.textContent = page ? page.text : all ? 'We do not have a description of ' + a.name + ' yet. You can see what they make on ' + p.name + '.'
         : 'The description did not load. Check your internet connection and try again.';
+      if (page && page.tags) tagRow.append(el('p', '', 'Tags'));
+      if (page) (page.tags || []).forEach(function (tag) {
+        var b = el('button', '', tag); b.type = 'button'; b.setAttribute('aria-label', tag + ', show others with this tag');
+        b.addEventListener('click', function () { showTag(all, tag, p, a, rank); }); tagRow.append(b);
+      });
       if (page) { var from = el('p', 'from', 'Text: '); from.append(out('Wikipedia', page.link), ', shortened (', out('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'), ').'); story.append(from); }
       var also = all ? alsoOn(all, p, a) : [];
       if (also.length) {
