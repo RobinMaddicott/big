@@ -78,6 +78,18 @@ We compare 120 accounts on each platform (more on YouTube, which is free) and sh
 - All of this was read in the services' manuals on 29 December 2026. The keys only live at GitHub, so the first real answers
   come from the robot.
 
+## Started, first video and first single (30 December 2026)
+- YouTube: `snippet.publishedAt` of the channel, and the uploads list (`playlistItems`, 1 unit per 50 videos) read to the end. We take the oldest video that is still
+  public. YouTube shows at most 20,000 videos of a channel, so a bigger channel gets no first video. Every 25 days we look if the video is still there.
+- X, TikTok and Facebook: `core.created_at`, `user.createTime` and `creationDate` in the answers we already pay for (read in the manual, not seen for real yet).
+- X and Twitch before that: the start date (P580) that Wikidata has at the exact account name, only when it is one exact day. 88 on X and 45 on Twitch.
+- Spotify does not tell when an artist joined. First single: read by hand on the English Wikipedia page of the song or the artist, mostly where it says "debut single".
+  For some the first release was an EP, a mixtape or an album. When only the year was sure, only the year is shown. Artists we were not sure about have none.
+  Trying it automatically went wrong: MusicBrainz gave Eminem a leaked tape and missed "One Time" for Justin Bieber, and Wikidata dates covers by the old song.
+- Covers: Cover Art Archive.
+- Not possible: first posts. Instagram gives only the newest posts, X about 100 popular ones, and on TikTok we would pay for every page back.
+  TikTok's `max_cursor` looks like a time, so jumping straight to the first videos may work. That needs a paid test, so Dad's yes first.
+
 ## Say a number (28 December 2026)
 - Tool: vosk-browser 0.0.8 (Apache 2.0) with `vosk-model-small-en-us-0.15` from alphacephei.com. Together about 47 MB. The sound stays on the phone.
 - `get-files.sh` downloads them when the website is made, and refuses a file that is not exactly the one we checked.

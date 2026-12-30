@@ -13,6 +13,7 @@ Run: python update.py            (what is due today)
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -52,6 +53,8 @@ SOCIAVAULT = {
 # Where each platform's answer has the profile picture. Instagram is not here: it does not let other websites show its pictures.
 PICTURE = {"spotify": "data.visuals.avatarImage.sources", "tiktok": "data.user.avatarMedium", "twitch": "data.profileImageURL",
            "x": "data.avatar.image_url", "facebook": "data.profilePicLarge"}
+# Where the answer has the day the account started. It comes with the answer we already pay for. The others do not tell.
+STARTED = {"tiktok": "data.user.createTime", "x": "data.core.created_at", "facebook": "data.creationDate"}
 ORDER = ["youtube", "spotify", "tiktok", "instagram", "twitch", "x", "facebook"]
 
 
@@ -90,6 +93,20 @@ def number(value):
     return value if isinstance(value, int) and value > 0 else None
 
 
+def started(value):
+    """{"since": "2012-02-20"}, or nothing: the day an account started, in the different ways the platforms write it."""
+    try:
+        if isinstance(value, int) and not isinstance(value, bool):  # TikTok: seconds since 1970
+            day = datetime.fromtimestamp(value, timezone.utc)
+        elif re.fullmatch(r"\d{4}-\d\d-\d\dT.*", value):          # YouTube
+            day = datetime.fromisoformat(value)
+        else:                                                      # X, and then Facebook
+            day = datetime.strptime(value, "%B %d, %Y" if "," in value else "%a %b %d %H:%M:%S %z %Y")
+    except (TypeError, ValueError, OverflowError, OSError):
+        return {}
+    return {"since": day.date().isoformat()} if 2003 < day.year <= datetime.now(timezone.utc).year else {}
+
+
 def picture(value):
     """{"pic": address}, or nothing. A picture is only an extra: without one the account still counts."""
     if isinstance(value, list):  # Spotify gives a few sizes
@@ -125,7 +142,7 @@ def ask_youtube(accounts, key, get, wait):
         stats = item.get("statistics", {})
         count = None if stats.get("hiddenSubscriberCount") else number(stats.get("subscriberCount"))
         if count:
-            found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count, "views": number(stats.get("viewCount")), **picture(dig(item, "snippet.thumbnails.medium.url"))})
+            found.append({"id": item["id"], "name": item["snippet"]["title"], "count": count, "views": number(stats.get("viewCount")), **picture(dig(item, "snippet.thumbnails.medium.url")), **started(dig(item, "snippet.publishedAt"))})
     return found
 
 
@@ -336,7 +353,7 @@ def ask_sociavault(platform, account, key, get=fetch, wait=time.sleep):
     name = dig(reply, name_at) if name_at else None
     song = top_song(reply) if platform == "spotify" else None  # comes with the answer we already pay for
     return {"id": account["id"], "name": name.strip() if isinstance(name, str) and name.strip() else account["name"], "count": count,
-            **picture(dig(reply, PICTURE.get(platform, "none"))), **({"top": song} if song else {})}
+            **picture(dig(reply, PICTURE.get(platform, "none"))), **started(dig(reply, STARTED.get(platform, "none"))), **({"top": song} if song else {})}
 
 
 def sociavault(platform, accounts, key, get=fetch, wait=time.sleep):

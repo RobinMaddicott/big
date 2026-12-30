@@ -23,6 +23,10 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   everybody else in BIG with that tag, each person once. They belong to the checked page, never to a name. `tags.json` says which Wikidata genre,
   sport or job becomes which tag, and holds the tags chosen by hand after reading the Wikipedia page (these win). Free. No page means no tags.
   Isaac asked for this on 30 December 2026.
+- **Started and first video / single** (inside Learn more, Isaac asked on 30 December 2026). "On X since ..." comes from the platform's own answer (YouTube, and from
+  the weekly answers TikTok, X and Facebook) or from Wikidata (X and Twitch). First video: YouTube only, the oldest one still on the channel, read by `first.py` from
+  the official API (free, 2,000 pages a run at most). First single: Spotify, checked by hand on Wikipedia, `"first"` in `accounts.json`. Do not automate it: MusicBrainz
+  and Wikidata both gave wrong ones. No first posts on Instagram, X and TikTok: the service cannot give them cheaply. X gets a link to somebody's first year.
 - **Three buttons under the title** (Isaac asked for them on 30 December 2026). *Tags*: every tag with how many people have it. *Favourites*: the star in
   Learn more, saved in `localStorage` (`big-favourites`) on the device only. *Climbers*: who gained (5) and lost (3) the most in a week per platform, worked
   out from `history.js`. No YouTube there, because its rules are unclear. The button is hidden until there is a real week of numbers.
@@ -48,6 +52,8 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `accounts.json` | The accounts we compare on each platform |
 | `update.py` | Gets the numbers and writes `data.json` and `data.js`, and the most viewed videos and most played songs in `top.js` |
 | `top.js` | The most viewed video per YouTube channel and most played song per Spotify artist. Loaded when somebody presses Learn more |
+| `first.py` | Gets the first video of each YouTube channel and the start dates from Wikidata, copies the first singles from `accounts.json`, and writes `first.js` |
+| `first.js` | First videos, first singles and start dates. Loaded when somebody presses Learn more |
 | `about.py` | Gets the Learn more descriptions and pictures from Wikipedia, and the other accounts and shows for "Also on" from Wikidata (all free), and writes `about.js`, once a week or when somebody new is on a list |
 | `tags.json` | Which Wikidata codes become which tag, and the tags chosen by hand per Wikipedia page |
 | `about.js` | The descriptions. Loaded when somebody presses Learn more |
@@ -58,7 +64,7 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `voice-test/` | The page where Isaac tested the listener on his iPhone (10 out of 10). BIG does not need it |
 | `manifest.webmanifest`, `icons/` | Lets a phone install BIG on the home screen |
 | `SOURCES.md` | How the accounts and services were checked, and why Threads is not in it |
-| `tests/test_update.py`, `tests/test_about.py`, `tests/run.js` | Automatic tests |
+| `tests/test_update.py`, `tests/test_about.py`, `tests/test_first.py`, `tests/run.js` | Automatic tests |
 
 ## Session commands (used by /start-session and /close-session)
 - Test: `node tests/run.js` (must end with `ALL OK`). It also runs the Python tests when Python is installed (or set
@@ -68,4 +74,4 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 - Start extras: none
 - Close extras: none
 - GitHub: `RobinMaddicott/big` (public). One branch per task, PR, Isaac tests and merges. Only
-  the daily robot saves `data.json`, `data.js`, `about.js`, `history.js` and `top.js` straight to `main`.
+  the daily robot saves `data.json`, `data.js`, `about.js`, `history.js`, `top.js` and `first.js` straight to `main`.

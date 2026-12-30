@@ -68,6 +68,7 @@
   .face img.whole { object-fit: contain; padding: 24px; background: #fff; }
   .story { padding: 18px 20px 20px; } .story h2 { margin: 0; font-size: 1.6rem; font-weight: 850; line-height: 1.15; overflow-wrap: anywhere; }
   .story p { margin: 12px 0 0; } .story .place { margin-top: 4px; color: var(--yellow); font-weight: 650; }
+  .story .began { margin-top: 2px; color: var(--pale); }
   .story .go { display: block; margin-top: 18px; padding: 13px 16px; background: var(--yellow); color: var(--night); font-weight: 800; text-align: center; text-decoration: none; }
   .story .from { color: var(--pale); font-size: .85rem; overflow-wrap: anywhere; } .story .from a { color: #fff; }
   .best a { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 12px; align-items: center; padding: 10px; background: var(--night); color: #fff; text-decoration: none; }
@@ -110,6 +111,7 @@
     <p>Learn more: the descriptions come from Wikipedia. A picture is loaded from Wikipedia or from the platform when you open it. "Also on" comes from Wikidata, which links accounts and shows to the same person, and from a few shows we checked ourselves. It can miss things.</p>
     <p>Tags: the music genres, sports and jobs come from Wikidata, and many tags were chosen by us after reading the Wikipedia page. Somebody without a Wikipedia page has no tags yet.</p>
     <p>Most viewed video, post and most played song: looked up once a week. On YouTube it is the video that YouTube's search puts on top for that channel. On Spotify it is the most played one in the artist's list of popular songs. On TikTok and X it is the best of the popular ones the platform shows, and on X only newer posts have a number of views. On Twitch it is the most viewed video that is still there: old live streams are deleted. A picture is loaded from the platform when you open it.</p>
+    <p>First video and first song: on YouTube it is the oldest video that is still on the channel. A few channels have so many videos that YouTube does not show the oldest. For Spotify artists it is the first single (or EP, mixtape or album) under their own name, which we checked by hand on Wikipedia. The day somebody joined comes from the platform, or from Wikidata. Spotify, Instagram and some others do not tell.</p>
     <p>Analytics: BIG works out these numbers itself, from the totals it got on each date. They are not official numbers of the platforms. The button is only there when there is something to show.</p>
     <p>Say a number: BIG listens on your own device, and your voice is not sent anywhere. The microphone goes off after two minutes, or when you leave BIG. The listener is <a href="https://github.com/ccoreilly/vosk-browser">Vosk</a>, and it stays on your device after the first download.</p>
   </footer>
@@ -182,6 +184,39 @@
     s.onload = function () { tops = window.BIG_TOP || {}; s.remove(); done(tops); };
     s.onerror = function () { s.remove(); done({}); };
     document.body.append(s);
+  }
+  // The first video or release, and since when somebody is on X or Twitch. Also only for Learn more.
+  var firsts = null;
+  function getFirsts(done) {
+    if (firsts) return done(firsts);
+    var s = el('script'); s.src = 'first.js?' + encodeURIComponent(entry(P[0]).updated || '');
+    s.onload = function () { firsts = window.BIG_FIRST || {}; s.remove(); done(firsts); };
+    s.onerror = function () { s.remove(); done({}); };
+    document.body.append(s);
+  }
+  // "2009" stays 2009, "2009-07" becomes July 2009, and a whole date becomes 7 July 2009.
+  function when(text) {
+    if (!/^\d{4}(-\d\d){0,2}$/.test(text)) return '';
+    var n = text.split('-').length;
+    return n === 1 ? text : new Date(text + (n === 2 ? '-01' : '') + 'T12:00:00Z').toLocaleDateString('en-GB', n === 2 ? { month: 'long', year: 'numeric' } : { day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  function firstOne(all, p, a) {
+    var t = (all[p.id] || {})[a.id], yt = p.id === 'youtube'; if (!t || !/youtube|spotify/.test(p.id) || typeof t.title !== 'string' || !t.title || !when(t.date)) return null;
+    if (yt ? !/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+$/.test(t.url) : !/^https:\/\/en\.wikipedia\.org\/wiki\/[^\s]+$/.test(t.link)) return null;
+    return { head: yt ? 'First video' : t.kind === 'Single' ? 'First single' : 'First release', title: t.title, line: (yt ? '' : t.kind === 'Single' ? 'Single, ' : t.kind + ', ') + when(t.date), pic: /^https:\/\/[\w.-]+\//.test(t.pic) ? t.pic : '',
+      url: yt ? t.url : 'https://open.spotify.com/search/' + encodeURIComponent(a.name + ' ' + t.title), source: yt ? '' : t.link };
+  }
+  // We cannot get the very first post on X, but X itself can search in somebody's first year.
+  function firstYear(id, day) { return 'https://x.com/search?f=live&q=' + encodeURIComponent('from:' + id + ' since:' + day + ' until:' + (Number(day.slice(0, 4)) + 1) + day.slice(4).replace('-02-29', '-02-28')); }
+  // A picture with a title and one line under it.
+  function card(url, pic, title, line, exact) {
+    var link = out('', url), words = el('span'), under = el('span', 'views', line); if (exact) under.title = exact;
+    words.append(el('span', 'title', title), under); link.append(words);
+    if (pic) {
+      var thumb = new Image(); thumb.alt = ''; thumb.referrerPolicy = 'no-referrer';
+      thumb.onerror = function () { thumb.remove(); link.className = 'bare'; }; thumb.src = pic; link.prepend(thumb);
+    } else link.className = 'bare';
+    return link;
   }
   // What we may show of it, or null. The link must really go to that platform.
   function mostViewed(all, p, a) {
@@ -345,17 +380,24 @@
     text.setAttribute('role', 'status');
     var tagRow = el('div', 'tags');
     story.append(name, el('p', 'place', 'Number ' + rank + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit), starButton(p, a), tagRow, text, go);
-    var spot = el('div', 'best'); story.insertBefore(spot, go);
+    var began = el('p', 'began'); began.hidden = true; story.insertBefore(began, story.querySelector('.star'));
+    var spot = el('div', 'best'), firstSpot = el('div', 'best'); story.insertBefore(firstSpot, go); story.insertBefore(spot, go);
     more.replaceChildren(close, face, story); if (back) more.prepend(backButton(back, 'the list')); if (!more.open) more.showModal(); more.scrollTop = 0;
+    getFirsts(function (all) {
+      if (mine !== open || !more.open) return;
+      var day = when(a.since || ((all.since || {})[p.id] || {})[a.id] || ''), f = firstOne(all, p, a);
+      if (day) { began.textContent = 'On ' + p.name + ' since ' + day; began.hidden = false; }
+      if (p.id === 'x' && day) {
+        var early = out('Their first year on X', firstYear(a.id, a.since || all.since.x[a.id])); early.className = 'bare';
+        firstSpot.append(el('h3', '', 'Oldest posts'), early); early.append(el('span', 'views', 'Opens X. You may have to log in there.'));
+      }
+      if (!f) return;
+      firstSpot.append(el('h3', '', f.head), card(f.url, f.pic, f.title, f.line));
+      var from = el('p', 'from', f.head + ': '); if (f.source) from.append(out('Wikipedia', f.source), f.pic ? ', checked by us. Cover: Cover Art Archive.' : ', checked by us.'); else from.append('YouTube, the oldest video that is still on the channel.'); story.append(from);
+    });
     getTops(function (all) {
       var b = mine === open && more.open && mostViewed(all, p, a); if (!b) return;
-      var link = out('', b.url), words = el('span'), views = el('span', 'views', b.views); views.title = b.exact;
-      words.append(el('span', 'title', b.title), views); link.append(words);
-      if (b.pic) {
-        var thumb = new Image(); thumb.alt = ''; thumb.referrerPolicy = 'no-referrer';
-        thumb.onerror = function () { thumb.remove(); link.className = 'bare'; }; thumb.src = b.pic; link.prepend(thumb);
-      } else link.className = 'bare';
-      spot.append(el('h3', '', b.head), link); story.append(el('p', 'from', b.from));
+      spot.append(el('h3', '', b.head), card(b.url, b.pic, b.title, b.views, b.exact)); story.append(el('p', 'from', b.from));
     });
     getAbout(function (all) {
       if (mine !== open || !more.open) return;
