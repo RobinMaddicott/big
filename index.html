@@ -73,6 +73,7 @@
   .best .title { display: block; font-weight: 750; line-height: 1.25; overflow-wrap: anywhere; } .best .views { display: block; margin-top: 4px; color: var(--yellow); font-weight: 800; }
   @media (hover: hover) { .best a:hover { background: var(--blue); } }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; } .tags:empty { display: none; }
+  .story .tags p { width: 100%; margin: 0; color: var(--pale); font-size: .95rem; }
   .tags button { min-height: 44px; padding: 0 14px; border: 2px solid var(--yellow); background: none; color: var(--yellow); font: inherit; font-weight: 750; cursor: pointer; touch-action: manipulation; }
   @media (hover: hover) { .tags button:hover, .people button:hover { background: var(--blue); } }
   .people { gap: 4px; margin-top: 16px; } .people button { display: block; width: 100%; min-height: 56px; padding: 9px 14px; border: 0; background: var(--night); color: #fff; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
@@ -222,7 +223,7 @@
   }
   function showTag(all, tag, p, a, rank) {
     open++;
-    var close = el('button', 'close', 'Close'), back = el('button', 'back', 'Back'), story = el('div', 'story same'), head = el('h2', '', tag), list = el('ol', 'people');
+    var close = el('button', 'close', 'Close'), back = el('button', 'back', 'Back'), story = el('div', 'story same'), head = el('h2', '', 'Tag: ' + tag), list = el('ol', 'people');
     var people = withTag(all, tag, pageOf(all, p, a));
     close.type = back.type = 'button'; head.id = 'more-name'; head.tabIndex = -1;
     close.addEventListener('click', function () { more.close(); }); back.addEventListener('click', function () { learn(p, a, rank); });
@@ -262,6 +263,7 @@
       var title = all && all.accounts[p.id] && all.accounts[p.id][a.id], page = title && all.pages[title];
       text.textContent = page ? page.text : all ? 'We do not have a description of ' + a.name + ' yet. You can see what they make on ' + p.name + '.'
         : 'The description did not load. Check your internet connection and try again.';
+      if (page && page.tags) tagRow.append(el('p', '', 'Tags: what they are known for. Press one to see who else has it.'));
       if (page) (page.tags || []).forEach(function (tag) {
         var b = el('button', '', tag); b.type = 'button'; b.setAttribute('aria-label', tag + ', show others with this tag');
         b.addEventListener('click', function () { showTag(all, tag, p, a, rank); }); tagRow.append(b);
