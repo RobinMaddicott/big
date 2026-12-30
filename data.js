@@ -1,6 +1,6 @@
 window.BIG_DATA = {
  "youtube": {
-  "updated": "2026-12-30T12:51:23+00:00",
+  "updated": "2026-12-30T16:19:40+00:00",
   "list": [
    {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -443,7 +443,7 @@ window.BIG_DATA = {
    {
     "id": "UC9CoOnJkIBMdeijd9qYoT_g",
     "name": "Ariana Grande",
-    "count": 58500000,
+    "count": 58600000,
     "pic": "https://yt3.ggpht.com/hK5f1t-mCu2WrNg3WPSrS5rySMl-wT0z3wNZuIWvC3gPtM4glWNszP0LthUxBcZVxgWVs6rq=s240-c-k-c0x00ffffff-no-rj"
    },
    {
@@ -604,7 +604,7 @@ window.BIG_DATA = {
    }
   ],
   "failed": false,
-  "tried": "2026-12-30T12:51:23+00:00"
+  "tried": "2026-12-30T16:19:40+00:00"
  },
  "spotify": {
   "updated": "2026-12-27T18:23:27+00:00",
