@@ -9,6 +9,9 @@
 - Around 4 January 2027: check that the Analytics buttons appear, first on YouTube. The other platforms get theirs after their weekly update,
   and the line charts around 11 January.
 - Check that the daily robot keeps coming every day.
+- First video: look in the robot's log how many YouTube channels were found, and if the rest comes in the next runs.
+- Start dates of TikTok and Facebook: should appear after the weekly update around 3 January 2027.
+- Ask Dad: may Claude spend a few SociaVault credits to test if TikTok can jump to somebody's first video?
 - Climbers: the button should appear by itself after the weekly update around 3 January 2027. Check the numbers then.
 - Check that the SociaVault credits last: about 4,400 a month since the most viewed videos and posts.
 - Dad: watch for emails from YouTube or Google about the views per week (see Analytics in `CLAUDE.md`).
