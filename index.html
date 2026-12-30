@@ -263,7 +263,7 @@
       var title = all && all.accounts[p.id] && all.accounts[p.id][a.id], page = title && all.pages[title];
       text.textContent = page ? page.text : all ? 'We do not have a description of ' + a.name + ' yet. You can see what they make on ' + p.name + '.'
         : 'The description did not load. Check your internet connection and try again.';
-      if (page && page.tags) tagRow.append(el('p', '', 'Tags: what they are known for. Press one to see who else has it.'));
+      if (page && page.tags) tagRow.append(el('p', '', 'Tags'));
       if (page) (page.tags || []).forEach(function (tag) {
         var b = el('button', '', tag); b.type = 'button'; b.setAttribute('aria-label', tag + ', show others with this tag');
         b.addEventListener('click', function () { showTag(all, tag, p, a, rank); }); tagRow.append(b);
