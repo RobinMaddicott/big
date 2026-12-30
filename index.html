@@ -19,6 +19,8 @@
   header { padding-top: max(10px, env(safe-area-inset-top)); overflow: hidden; }
   h1 { margin: 0 0 0 -.045em; color: var(--yellow); font-size: min(46vw, 340px); line-height: .84; letter-spacing: -.075em; padding-top: .06em; }
   header p { margin: 14px 0 18px; font-size: 1.12rem; font-weight: 650; text-wrap: balance; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; } nav button { min-height: 48px; padding: 0 16px; border: 0; background: var(--night); color: var(--yellow); font: inherit; font-weight: 750; cursor: pointer; touch-action: manipulation; } nav button[hidden] { display: none; }
+  @media (hover: hover) { nav button:hover { background: var(--yellow); color: var(--night); } }
   .sticky { position: sticky; top: 0; z-index: 2; margin: 0 -16px; padding: max(10px, env(safe-area-inset-top)) 16px 10px; background: var(--blue); }
   input { width: 100%; min-height: 50px; padding: 0 18px; border: 3px solid var(--yellow); border-radius: 0; background: var(--night); color: #fff; font: inherit; font-size: 1.05rem; }
   input::placeholder { color: var(--pale); opacity: 1; }
@@ -60,7 +62,7 @@
   @media (hover: hover) { .more:hover { background: var(--yellow); color: var(--night); } li.first .more:hover { background: var(--blue); color: #fff; } }
   dialog { width: min(480px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 4px solid var(--yellow); background: var(--deep); color: #fff; overflow: auto; overscroll-behavior: contain; }
   dialog::backdrop { background: rgba(6, 15, 82, .82); }
-  .close { position: absolute; top: 10px; right: 10px; z-index: 1; min-height: 44px; padding: 0 16px; border: 0; background: var(--night); color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
+  .close { position: absolute; top: 10px; right: 10px; z-index: 1; min-height: 44px; padding: 0 16px; border: 0; background: var(--night); color: #fff; font: inherit; font-weight: 750; cursor: pointer; } .back { z-index: 1; }
   .face { position: relative; display: grid; place-items: center; height: min(340px, 36vh); height: min(340px, 36dvh); background: var(--yellow); color: var(--blue); overflow: hidden; font: 900 9rem/1 "Arial Black", "Helvetica Neue", Roboto, system-ui, sans-serif; }
   .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; background: var(--night); }
   .face img.whole { object-fit: contain; padding: 24px; background: #fff; }
@@ -77,6 +79,9 @@
   .tags button { min-height: 44px; padding: 0 14px; border: 2px solid var(--yellow); background: none; color: var(--yellow); font: inherit; font-weight: 750; cursor: pointer; touch-action: manipulation; }
   @media (hover: hover) { .tags button:hover, .people button:hover { background: var(--blue); } }
   .people { gap: 4px; margin-top: 16px; } .people button { display: block; width: 100%; min-height: 56px; padding: 9px 14px; border: 0; background: var(--night); color: #fff; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
+  .many { color: #fff; } .story .when { margin-top: 0; color: var(--pale); } .gone { position: relative; padding: 9px 120px 9px 14px; background: var(--night); } .people .gone button { position: absolute; top: 6px; right: 6px; width: auto; min-height: 44px; background: var(--blue); }
+  .star { display: flex; align-items: center; gap: 9px; min-height: 44px; margin-top: 12px; padding: 0 14px 0 11px; border: 0; background: var(--night); color: #fff; font: inherit; font-weight: 750; cursor: pointer; touch-action: manipulation; }
+  .star svg { width: 22px; height: 22px; fill: none; stroke: var(--yellow); stroke-width: 2; stroke-linejoin: round; } .star.on svg { fill: var(--yellow); }
   .same { padding-top: 70px; } .same h2:focus { outline: none; } .back { position: absolute; top: 10px; left: 10px; min-height: 44px; padding: 0 16px; border: 0; background: var(--night); color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
   .story h3 { margin: 20px 0 6px; color: var(--yellow); font-size: 1.05rem; font-weight: 850; }
   .also > * { display: block; margin-top: 4px; padding: 11px 14px; background: var(--night); color: #fff; text-decoration: none; overflow-wrap: anywhere; } .also b { color: var(--yellow); font-weight: 800; }
@@ -92,7 +97,8 @@
 </head>
 <body>
 <div class="wrap">
-  <header><h1>BIG</h1><p>The biggest accounts in the world, platform by platform.</p></header>
+  <header><h1>BIG</h1><p>The biggest accounts in the world, platform by platform.</p>
+    <nav aria-label="More lists"><button type="button" id="go-tags">Tags</button><button type="button" id="go-favs">Favourites</button><button type="button" id="go-climb" hidden>Climbers</button></nav></header>
   <div class="sticky">
     <input type="search" id="search" placeholder="Search for a name" aria-label="Search for a name" autocomplete="off" enterkeyhint="search">
     <div role="tablist" aria-label="Platforms" id="tabs"></div>
@@ -100,7 +106,7 @@
   <main id="panel" role="tabpanel"></main>
   <footer>
     <p>We compare at least 120 very big accounts on each platform, and show the top 100. An account that suddenly became huge can be missing. YouTube and Facebook round their numbers.</p>
-    <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself saves nothing about you.</p>
+    <p>BIG is not made by or connected to any of these platforms. YouTube numbers come from the YouTube API: <a href="https://www.youtube.com/t/terms">YouTube terms</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>. BIG itself collects nothing about you. Your favourites are only saved on your own device.</p>
     <p>Learn more: the descriptions come from Wikipedia. A picture is loaded from Wikipedia or from the platform when you open it. "Also on" comes from Wikidata, which links accounts and shows to the same person, and from a few shows we checked ourselves. It can miss things.</p>
     <p>Tags: the music genres, sports and jobs come from Wikidata, and many tags were chosen by us after reading the Wikipedia page. Somebody without a Wikipedia page has no tags yet.</p>
     <p>Most viewed video, post and most played song: looked up once a week. On YouTube it is the video that YouTube's search puts on top for that channel. On Spotify it is the most played one in the artist's list of popular songs. On TikTok and X it is the best of the popular ones the platform shows, and on X only newer posts have a number of views. On Twitch it is the most viewed video that is still there: old live streams are deleted. A picture is loaded from the platform when you open it.</p>
@@ -221,22 +227,115 @@
     people.forEach(function (one) { one.sort(function (x, y) { return x.rank - y.rank; }); });
     return people.sort(function (x, y) { return x[0].rank - y[0].rank || y[0].a.count - x[0].a.count; });
   }
-  function showTag(all, tag, p, a, rank) {
+  // An empty window with a title. Back only when there is something to go back to. Returns the place for the rest.
+  function sheet(title, back, backName) {
     open++;
-    var close = el('button', 'close', 'Close'), back = el('button', 'back', 'Back'), story = el('div', 'story same'), head = el('h2', '', 'Tag: ' + tag), list = el('ol', 'people');
-    var people = withTag(all, tag, pageOf(all, p, a));
-    close.type = back.type = 'button'; head.id = 'more-name'; head.tabIndex = -1;
-    close.addEventListener('click', function () { more.close(); }); back.addEventListener('click', function () { learn(p, a, rank); });
-    back.setAttribute('aria-label', 'Back to ' + a.name);
-    people.forEach(function (one) {
-      var li = el('li'), b = el('button'), best = one[0]; b.type = 'button';
-      b.append(el('span', 'name', best.a.name), el('span', 'where', one.map(function (x) { return 'number ' + x.rank + ' on ' + x.p.name; }).join(', ').replace(/^n/, 'N')));
-      b.addEventListener('click', function () { learn(best.p, best.a, best.rank); }); li.append(b); list.append(li);
-    });
-    story.append(head, el('p', 'place', people.length ? people.length + (people.length === 1 ? ' other' : ' others') + ' in BIG, besides ' + a.name : 'Only ' + a.name + ' has this tag in BIG.'), list);
-    more.replaceChildren(back, close, story); more.scrollTop = 0; head.focus();
+    var close = el('button', 'close', 'Close'), story = el('div', 'story same'), head = el('h2', '', title);
+    close.type = 'button'; close.addEventListener('click', function () { more.close(); });
+    head.id = 'more-name'; head.tabIndex = -1; story.append(head);
+    more.replaceChildren(close, story); if (back) more.prepend(backButton(back, backName));
+    if (!more.open) more.showModal(); more.scrollTop = 0; head.focus(); return story;
   }
-  function learn(p, a, rank) {
+  function backButton(back, name) {
+    var b = el('button', 'back', 'Back'); b.type = 'button'; if (name) b.setAttribute('aria-label', 'Back to ' + name);
+    b.addEventListener('click', back); return b;
+  }
+  // One person in a list. again: how to come back to this list.
+  function personRow(x, text, again) {
+    var li = el('li'), b = el('button'); b.type = 'button'; b.append(el('span', 'name', x.a.name), el('span', 'where', text));
+    b.addEventListener('click', function () { learn(x.p, x.a, x.rank, again); }); li.append(b); return li;
+  }
+  function showTag(all, tag, who, back) {
+    var people = withTag(all, tag, who && pageOf(all, who.p, who.a)), list = el('ol', 'people'), n = people.length;
+    var story = sheet('Tag: ' + tag, back, who ? who.a.name : 'all tags');
+    function again() { showTag(all, tag, who, back); }
+    people.forEach(function (one) { list.append(personRow(one[0], one.map(function (x) { return 'number ' + x.rank + ' on ' + x.p.name; }).join(', ').replace(/^n/, 'N'), again)); });
+    story.append(el('p', 'place', !who ? n + (n === 1 ? ' account' : ' accounts') + ' in BIG' : n ? n + (n === 1 ? ' other' : ' others') + ' in BIG, besides ' + who.a.name : 'Only ' + who.a.name + ' has this tag in BIG.'), list);
+  }
+  // Every tag in our lists with how many have it, the biggest first. Somebody on more platforms counts once.
+  function countTags(all) {
+    var seen = new Set(), count = new Map();
+    P.forEach(function (p) {
+      entry(p).list.forEach(function (a) {
+        var page = pageOf(all, p, a); if (!page || seen.has(page)) return;
+        seen.add(page); (page.tags || []).forEach(function (t) { count.set(t, (count.get(t) || 0) + 1); });
+      });
+    });
+    return Array.from(count).sort(function (x, y) { return y[1] - x[1] || x[0].localeCompare(y[0]); });
+  }
+  function browseTags() {
+    var story = sheet('Tags'), text = el('p', 'place', 'Loading...'), mine = open; text.setAttribute('role', 'status'); story.append(text);
+    getAbout(function (all) {
+      if (mine !== open || !more.open) return;
+      var tags = all ? countTags(all) : [], row = el('div', 'tags');
+      text.textContent = tags.length ? 'Pick one to see who has it.' : 'The tags did not load. Check your internet connection and try again.';
+      tags.forEach(function (t) {
+        var b = el('button', '', t[0] + ' '); b.type = 'button'; b.append(el('span', 'many', t[1])); b.setAttribute('aria-label', t[0] + ', ' + t[1]);
+        b.addEventListener('click', function () { showTag(all, t[0], null, browseTags); }); row.append(b);
+      });
+      story.append(row);
+    });
+  }
+  // --- Favourites: saved on this device only, as [{ p: platform, id: account, name: for when it leaves the list }].
+  var favs = null;
+  function getFavs() {
+    if (!favs) {
+      try { favs = JSON.parse(localStorage.getItem('big-favourites')); } catch (e) { favs = null; }
+      favs = (Array.isArray(favs) ? favs : []).filter(function (f) { return f && typeof f.id === 'string' && typeof f.name === 'string' && P.some(function (p) { return p.id === f.p; }); });
+    }
+    return favs;
+  }
+  function isFav(p, id) { return getFavs().some(function (f) { return f.p === p.id && f.id === id; }); }
+  function setFav(p, id, name, on) {
+    favs = getFavs().filter(function (f) { return f.p !== p.id || f.id !== id; }); if (on) favs.push({ p: p.id, id: id, name: name });
+    try { localStorage.setItem('big-favourites', JSON.stringify(favs)); } catch (e) { /* then they stay until BIG closes */ }
+  }
+  function starButton(p, a) {
+    var b = el('button', 'star'), pic = svg('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }), word = el('span');
+    pic.append(svg('path', { d: 'M12 2.6l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6-5.9-3.2-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9z' })); b.type = 'button'; b.append(pic, word);
+    function show() { var on = isFav(p, a.id); b.classList.toggle('on', on); word.textContent = on ? 'Remove from favourites' : 'Add to favourites'; }
+    b.addEventListener('click', function () { setFav(p, a.id, a.name, !isFav(p, a.id)); show(); }); show(); return b;
+  }
+  function showFavs() {
+    var story = sheet('Favourites'), list = el('ol', 'people'), all = getFavs();
+    story.append(el('p', 'place', all.length ? 'Only saved on this device.' : 'Nobody yet. Press Learn more on somebody, and then Add to favourites.'), list);
+    all.forEach(function (f) {
+      var p = P.find(function (x) { return x.id === f.p; }), at = entry(p).list.findIndex(function (a) { return a.id === f.id; }), a = entry(p).list[at];
+      if (a) return list.append(personRow({ p: p, a: a, rank: at + 1 }, 'Number ' + (at + 1) + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit, showFavs));
+      var li = el('li', 'gone'), b = el('button', '', 'Remove'); b.type = 'button'; b.setAttribute('aria-label', 'Remove ' + f.name);
+      b.addEventListener('click', function () { setFav(p, f.id, f.name, false); showFavs(); });
+      li.append(el('span', 'name', f.name), el('span', 'where', 'Not in the ' + p.name + ' list right now'), b); list.append(li);
+    });
+  }
+  // --- Climbers: who gained and lost the most in the last week. Not for YouTube: its rules are not clear about that.
+  function climbers(p) {
+    if (p.id === 'youtube' || !past) return [];
+    var before = {};
+    function placeThen(id, time) {
+      if (!before[time]) {
+        var then = []; Object.keys(past[p.id] || {}).forEach(function (i) { past[p.id][i].forEach(function (r) { if (r[0] === time) then.push([i, r[1]]); }); });
+        before[time] = then.sort(function (x, y) { return y[1] - x[1]; }).map(function (x) { return x[0]; });
+      }
+      return before[time].indexOf(id) + 1;
+    }
+    return entry(p).list.map(function (a, i) {
+      var w = week(p, a); return w && { p: p, a: a, rank: i + 1, by: w.by, places: placeThen(a.id, w.from) - i - 1, from: w.from, to: w.to };
+    }).filter(Boolean).sort(function (x, y) { return y.by - x.by; });
+  }
+  function climbText(x) {
+    var n = Math.abs(x.places);
+    return (x.by > 0 ? 'Gained ' : 'Lost ') + short(Math.abs(x.by)) + ' ' + x.p.unit + ', ' + (n ? (x.places > 0 ? 'up ' : 'down ') + n + (n === 1 ? ' place' : ' places') + ' to' : 'still') + ' number ' + x.rank;
+  }
+  function showClimbers() {
+    var story = sheet('Climbers'); story.append(el('p', 'place', 'Who gained and lost the most in a week.'));
+    P.forEach(function (p) {
+      var all = climbers(p), up = all.filter(function (x) { return x.by > 0; }).slice(0, 5), down = all.filter(function (x) { return x.by < 0; }).reverse().slice(0, 3); if (!all.length) return;
+      story.append(el('h3', '', p.name), el('p', 'when', date(all[0].from) + ' to ' + date(all[0].to)));
+      var list = el('ol', 'people'); up.concat(down).forEach(function (x) { list.append(personRow(x, climbText(x), showClimbers)); }); story.append(list);
+    });
+    story.append(el('p', 'from', 'BIG works this out from the totals it got on each date. YouTube is not in it. Spotify counts everyone who listened in the last 28 days.'));
+  }
+  function learn(p, a, rank, back) {
     var mine = ++open, close = el('button', 'close', 'Close'), face = el('div', 'face'), story = el('div', 'story'), name = el('h2', '', a.name);
     close.type = 'button'; close.addEventListener('click', function () { more.close(); });
     name.id = 'more-name';
@@ -245,9 +344,9 @@
     var text = el('p', '', 'Loading...'), go = out('Open on ' + p.name, p.url + encodeURIComponent(a.id)); go.className = 'go';
     text.setAttribute('role', 'status');
     var tagRow = el('div', 'tags');
-    story.append(name, el('p', 'place', 'Number ' + rank + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit), tagRow, text, go);
+    story.append(name, el('p', 'place', 'Number ' + rank + ' on ' + p.name + ', ' + short(a.count) + ' ' + p.unit), starButton(p, a), tagRow, text, go);
     var spot = el('div', 'best'); story.insertBefore(spot, go);
-    more.replaceChildren(close, face, story); if (!more.open) more.showModal(); more.scrollTop = 0;
+    more.replaceChildren(close, face, story); if (back) more.prepend(backButton(back, 'the list')); if (!more.open) more.showModal(); more.scrollTop = 0;
     getTops(function (all) {
       var b = mine === open && more.open && mostViewed(all, p, a); if (!b) return;
       var link = out('', b.url), words = el('span'), views = el('span', 'views', b.views); views.title = b.exact;
@@ -266,7 +365,7 @@
       if (page && page.tags) tagRow.append(el('p', '', 'Tags'));
       if (page) (page.tags || []).forEach(function (tag) {
         var b = el('button', '', tag); b.type = 'button'; b.setAttribute('aria-label', tag + ', show others with this tag');
-        b.addEventListener('click', function () { showTag(all, tag, p, a, rank); }); tagRow.append(b);
+        b.addEventListener('click', function () { showTag(all, tag, { p: p, a: a }, function () { learn(p, a, rank, back); }); }); tagRow.append(b);
       });
       if (page) { var from = el('p', 'from', 'Text: '); from.append(out('Wikipedia', page.link), ', shortened (', out('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'), ').'); story.append(from); }
       var also = all ? alsoOn(all, p, a) : [];
@@ -299,7 +398,7 @@
   var DAY = 86400000, past = null;
   function getPast() {
     var s = el('script'); s.src = 'history.js?' + encodeURIComponent(entry(P[0]).updated || '');
-    s.onload = function () { s.remove(); past = window.BIG_HISTORY || null; Array.prototype.forEach.call(panel.querySelectorAll('li'), function (li) { li.addAnalytics(); }); };
+    s.onload = function () { s.remove(); past = window.BIG_HISTORY || null; Array.prototype.forEach.call(panel.querySelectorAll('li'), function (li) { li.addAnalytics(); }); climb.hidden = !P.some(function (p) { return climbers(p).length; }); };
     s.onerror = function () { s.remove(); };  // without it BIG works too, only without the Analytics buttons
     document.body.append(s);
   }
@@ -568,6 +667,10 @@
     });
     tabs.append(t);
   });
+  var climb = document.getElementById('go-climb');
+  document.getElementById('go-tags').addEventListener('click', browseTags);
+  document.getElementById('go-favs').addEventListener('click', showFavs);
+  climb.addEventListener('click', showClimbers);
   search.addEventListener('input', draw);
 
   function ready(d) { data = d; draw(); getPast(); }

@@ -99,6 +99,26 @@ check('no button when nothing changed or nobody is there', tell('x', [[ago(7), 1
 check('views in a week', tell('youtube', [[ago(7), 5, 1000], [ago(0), 5, 1700]]).views === 700 && tell('youtube', [[ago(7), 5], [ago(0), 6, 1700]]) === null);
 check('views per day', JSON.stringify(calc.viewsPerDay([[ago(7), 1, 1000], [ago(6), 1, 1500], [ago(4), 1, 2500], [ago(3), 1, 2400], [ago(2.5), 1, 2500]]).map(v => [v.n, v.days])) === '[[500,1],[500,2],[200,1]]');
 check('numbers at the dots', calc.names([133372134, 133638878]).join() === '133.3M,133.6M' && calc.names([161e6, 162e6]).join() === '161M,162M' && calc.names([5, 5]).join() === '5,5');
+{
+  const P = [{ id: 'youtube' }, { id: 'x', unit: 'followers', name: 'X' }], lists = { youtube: [{ id: 'a', count: 5 }], x: [{ id: 'b', count: 300 }, { id: 'a', count: 200 }, { id: 'c', count: 90 }, { id: 'new', count: 80 }] }, from = ago(7), to = ago(0);
+  const old = { youtube: { a: [[from, 4, 1000], [to, 5, 2000]] }, x: { a: [[from, 210], [to, 200]], b: [[from, 100], [to, 300]], c: [[from, 90], [to, 90]], new: [[to, 80]], left: [[from, 150], [to, 10]] } };
+  const make = new Function('P', 'entry', 'past', 'short', 'var DAY = 86400000, YOUTUBE_CHANGES = true;' + html.match(/  function days\(.*\n/)[0] + ['lastWeek', 'week', 'climbers', 'climbText'].map(take).join('') + 'return { climbers, climbText };');
+  const c = make(P, q => ({ list: lists[q.id] }), old, String), x = c.climbers(P[1]);
+  check('climbers: the biggest gain first, with the places', JSON.stringify(x.map(y => [y.a.id, y.by, y.places, y.rank])) === '[["b",200,2,1],["a",-10,-1,2]]');
+  check('climbers: the words', c.climbText(x[0]) === 'Gained 200 followers, up 2 places to number 1' && c.climbText(x[1]) === 'Lost 10 followers, down 1 place to number 2' && c.climbText({ ...x[0], places: 0 }) === 'Gained 200 followers, still number 1');
+  check('climbers: never YouTube, and nothing without older numbers', c.climbers(P[0]).length === 0 && make(P, q => ({ list: lists[q.id] }), null, String).climbers(P[1]).length === 0 && make(P, q => ({ list: lists[q.id] }), { x: { a: [[to, 200]] } }, String).climbers(P[1]).length === 0);
+  const facts = { accounts: { youtube: { a: 'Ann' }, x: { a: 'Ann', b: 'Bob', c: 'Cat', new: null } }, pages: { Ann: { tags: ['Pop', 'Dance'] }, Bob: { tags: ['Pop'] }, Cat: {} } };
+  const count = new Function('P', 'entry', html.match(/  function pageOf\(.*\n/)[0] + take('countTags') + 'return countTags;')(P, q => ({ list: lists[q.id] }));
+  check('all tags with how many people, each person once', JSON.stringify(count(facts)) === '[["Pop",2],["Dance",1]]');
+  let saved = '[{"p":"x","id":"a","name":"Ann"},{"p":"gone","id":"b","name":"B"},null,7]', broken = false;
+  const store = { getItem: () => { if (broken) throw new Error(); return saved; }, setItem: (k, v) => { if (broken) throw new Error(); saved = v; } };
+  const fav = () => new Function('P', 'localStorage', 'var favs = null;' + take('getFavs') + html.match(/  function isFav\(.*\n/)[0] + take('setFav') + 'return { getFavs, isFav, setFav };')(P, store);
+  let f = fav(); check('favourites: strange saved things are skipped', f.getFavs().length === 1 && f.isFav(P[1], 'a') && !f.isFav(P[0], 'a'));
+  f.setFav(P[1], 'b', 'Bob', true); f.setFav(P[1], 'b', 'Bob', true); f.setFav(P[1], 'a', 'Ann', false);
+  check('favourites: add and remove, and still there next time', saved === '[{"p":"x","id":"b","name":"Bob"}]' && fav().isFav(P[1], 'b'));
+  saved = 'not json'; check('favourites: broken data does not stop BIG', fav().getFavs().length === 0);
+  broken = true; f = fav(); f.setFav(P[1], 'a', 'Ann', true); check('favourites: without storage they work until BIG closes', f.isFav(P[1], 'a'));
+}
 const spoken = new Function(html.match(/function spokenNumber[\s\S]*?\n  }\n/)[0] + 'return spokenNumber;')();
 const small = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const big = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');

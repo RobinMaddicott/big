@@ -9,6 +9,7 @@
 - Around 4 January 2027: check that the Analytics buttons appear, first on YouTube. The other platforms get theirs after their weekly update,
   and the line charts around 11 January.
 - Check that the daily robot keeps coming every day.
+- Climbers: the button should appear by itself after the weekly update around 3 January 2027. Check the numbers then.
 - Check that the SociaVault credits last: about 4,400 a month since the most viewed videos and posts.
 - Dad: watch for emails from YouTube or Google about the views per week (see Analytics in `CLAUDE.md`).
 - iPhone: check that the white box around the list is gone, and that Say a number works after leaving BIG and coming back.

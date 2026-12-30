@@ -23,6 +23,9 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
   everybody else in BIG with that tag, each person once. They belong to the checked page, never to a name. `tags.json` says which Wikidata genre,
   sport or job becomes which tag, and holds the tags chosen by hand after reading the Wikipedia page (these win). Free. No page means no tags.
   Isaac asked for this on 30 December 2026.
+- **Three buttons under the title** (Isaac asked for them on 30 December 2026). *Tags*: every tag with how many people have it. *Favourites*: the star in
+  Learn more, saved in `localStorage` (`big-favourites`) on the device only. *Climbers*: who gained (5) and lost (3) the most in a week per platform, worked
+  out from `history.js`. No YouTube there, because its rules are unclear. The button is hidden until there is a real week of numbers.
 - **Most viewed video / most played song** (inside Learn more, with its thumbnail). YouTube: the official API's search, free, but only
   100 searches a day, so the robot does 45 channels a run and each channel again after a week. Spotify: the song with the most plays
   in the artist's popular list, which comes with the weekly answer we already pay for. TikTok, X and Twitch: 1 SociaVault credit
