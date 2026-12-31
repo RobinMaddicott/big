@@ -1,0 +1,1 @@
+{ "name": "big-trailer", "private": true, "type": "module", "description": "Only for making the trailer. BIG itself does not need it", "devDependencies": { "mp4-muxer": "5.2.2" } }

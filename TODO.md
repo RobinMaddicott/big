@@ -27,6 +27,7 @@
 - Take away the page `voice-test/`, because BIG does not need it.
 
 ## Done
+- 31 December 2026: a trailer, in `trailer/`.
 - 28 December 2026: Learn more, Say a number with its own listener, and BIG refreshes itself.
 - 28 December 2026: Analytics, one sentence and one chart about the last week.
 - 29 December 2026: Also on (other accounts and streaming shows), and the most viewed video, post or song in Learn more.
