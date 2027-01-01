@@ -1,6 +1,6 @@
 {
  "youtube": {
-  "updated": "2026-12-31T13:07:06+00:00",
+  "updated": "2027-01-01T13:39:56+00:00",
   "list": [
    {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -138,7 +138,7 @@
    {
     "id": "UCPuEAY09CtdTzFNWuqVZgDw",
     "name": "Topper Guild",
-    "count": 96700000,
+    "count": 96800000,
     "pic": "https://yt3.ggpht.com/Ce8Rj4Kb89F0zNpA1961oezAXskNSJ9WV_k7fWUAAxRcCzQRUVmwW4S8FhIjwwa4xDpapFJ5Mw=s240-c-k-c0x00ffffff-no-rj",
     "since": "2014-07-09"
    },
@@ -159,14 +159,14 @@
    {
     "id": "UCY1kMZp36IQSyNx_9h4mpCg",
     "name": "Mark Rober",
-    "count": 89900000,
+    "count": 90000000,
     "pic": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj",
     "since": "2011-10-20"
    },
    {
     "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
     "name": "Fede Vigevani",
-    "count": 87400000,
+    "count": 87500000,
     "pic": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj",
     "since": "2009-06-17"
    },
@@ -271,7 +271,7 @@
    {
     "id": "UCt4t-jeY85JegMlZ-E5UWtA",
     "name": "Aaj Tak",
-    "count": 75700000,
+    "count": 75800000,
     "pic": "https://yt3.ggpht.com/e8YzAY8Y5P2a068WGiccAx5gJVZjHtVDnJdKoEkp6vMNSy_LzV8kN7Bn8gRIdOf57y8puxwqOpM=s240-c-k-c0x00ffffff-no-rj",
     "since": "2009-08-27"
    },
@@ -285,7 +285,7 @@
    {
     "id": "UCP6uH_XlsxrXwZQ4DlqbqPg",
     "name": "Shemaroo Filmi Gaane",
-    "count": 75200000,
+    "count": 75300000,
     "pic": "https://yt3.ggpht.com/kjtZtA7VdnPHCfZ3UYqxhYF5zV7sVFoDcmA8TNHoXH6BIx8yTDllqEvICbIiws_TLws80S2L9PQ=s240-c-k-c0x00ffffff-no-rj",
     "since": "2010-06-11"
    },
@@ -306,7 +306,7 @@
    {
     "id": "UCbTLwN10NoCU4WDzLf1JMOA",
     "name": "YRF",
-    "count": 73300000,
+    "count": 73400000,
     "pic": "https://yt3.ggpht.com/ukiLOR2xcRjb4vEfv_DvcTU-5WgGyhwL3w1jQxvTBVdMbBlrtDopxKwg8Scs66C8nFgXu-cl=s240-c-k-c0x00ffffff-no-rj",
     "since": "2006-06-07"
    },
@@ -467,7 +467,7 @@
    {
     "id": "UCjaxmdb_gTWbz9XF5rzvgGg",
     "name": "Natan por Aí",
-    "count": 60500000,
+    "count": 60600000,
     "pic": "https://yt3.ggpht.com/IZzK9T0YHjOBEwmdWlCoLW3uB5Eqx1ZYFUzpeqHUSoL-iIKfA5JsLQOG6V3lqFULewa9MO8D=s240-c-k-c0x00ffffff-no-rj",
     "since": "2017-02-12"
    },
@@ -626,6 +626,13 @@
     "since": "2017-11-06"
    },
    {
+    "id": "UCuz_0MPcY5O0vsIfFPKFpGg",
+    "name": "Lucan Pevidor",
+    "count": 54500000,
+    "pic": "https://yt3.ggpht.com/dr0_2_JblFcTUiV7YyGrnYRbv6FippzoLj6ok1V47beNQkflxiDEpLf4ycIreksjxaxEf9AZ=s240-c-k-c0x00ffffff-no-rj",
+    "since": "2021-10-27"
+   },
+   {
     "id": "UCSiDGb0MnHFGjs4E2WKvShw",
     "name": "MR. INDIAN HACKER",
     "count": 54500000,
@@ -638,13 +645,6 @@
     "count": 54400000,
     "pic": "https://yt3.ggpht.com/bzwZa2MXC9ZEyfYPSsLvg-LOUTQ2Q8E0QnTs512qmy6adr7Vm8thj8Ri05OEB6Hz_Nmso05CidM=s240-c-k-c0x00ffffff-no-rj",
     "since": "2019-07-24"
-   },
-   {
-    "id": "UCuz_0MPcY5O0vsIfFPKFpGg",
-    "name": "Lucan Pevidor",
-    "count": 54400000,
-    "pic": "https://yt3.ggpht.com/dr0_2_JblFcTUiV7YyGrnYRbv6FippzoLj6ok1V47beNQkflxiDEpLf4ycIreksjxaxEf9AZ=s240-c-k-c0x00ffffff-no-rj",
-    "since": "2021-10-27"
    },
    {
     "id": "UCX8pnu3DYUnx8qy8V_c6oHg",
@@ -704,7 +704,7 @@
    }
   ],
   "failed": false,
-  "tried": "2026-12-31T13:07:06+00:00"
+  "tried": "2027-01-01T13:39:56+00:00"
  },
  "spotify": {
   "updated": "2026-12-27T18:23:27+00:00",
