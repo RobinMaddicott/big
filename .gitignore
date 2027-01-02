@@ -6,3 +6,5 @@ Thumbs.db
 .env
 .claude/settings.local.json
 voice-files/
+trailer/out/
+node_modules/

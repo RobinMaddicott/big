@@ -66,6 +66,7 @@ A phone-first web app: the 100 biggest accounts on YouTube, Spotify, TikTok, Ins
 | `voice-test/` | The page where Isaac tested the listener on his iPhone (10 out of 10). BIG does not need it |
 | `manifest.webmanifest`, `icons/` | Lets a phone install BIG on the home screen |
 | `SOURCES.md` | How the accounts and services were checked, and why Threads is not in it |
+| `trailer/` | The trailer (34 seconds, upright), filmed in the real app with the real lists: `stage.html` is what you see and hear, `make.mjs` films it (`stills` = pictures, `sound` = only new music). BIG itself does not need it. No photos of people, no YouTube numbers (those may not be kept longer than 30 days), and the date of the numbers is on the last picture |
 | `tests/test_update.py`, `tests/test_about.py`, `tests/test_first.py`, `tests/run.js` | Automatic tests |
 
 ## Session commands (used by /start-session and /close-session)
